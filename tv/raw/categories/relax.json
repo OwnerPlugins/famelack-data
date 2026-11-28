@@ -1,11 +1,12 @@
 [
   {
     "nanoid": "lxtnwZjaAVKkTo",
-    "name": "10 Bold",
-    "stream_urls": [
-      "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "name": "10 Bold Adelaide",
+    "sources": {
+      "streams": [
+        "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -41,6 +42,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hDKihfnR1gIzAi",
+    "name": "MyZen TV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "eng",
+      "fra",
+      "rus",
+      "spa",
+      "tur"
+    ],
+    "country": "fr",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "1xUrLLfAVjsUaN",
     "name": "Screen Dreams",
     "sources": {
@@ -72,15 +92,13 @@
   {
     "nanoid": "NpJ5K3Avxx4otV",
     "name": "WildEarth",
-    "stream_urls": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8",
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungse/playlist.m3u8",
-      "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
-      "https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8",
-      "https://wildearth-xumo.amagi.tv/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://wildearth-xumo.amagi.tv/master.m3u8",
+        "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],

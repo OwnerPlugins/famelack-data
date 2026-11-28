@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dKvffVf67Ibo9n",
-    "name": "Acustik TV",
-    "sources": {
-      "streams": [
-        "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "6AYObDCpHjAFK9",
     "name": "ADN 40",
     "sources": {
@@ -98,20 +84,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "L4rlrnY8qxe1Zl",
-    "name": "Azteca Deportes Network",
-    "sources": {
-      "streams": [
-        "https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "49nmeVhY8qIuOA",
     "name": "Azteca Internacional",
     "sources": {
@@ -168,8 +140,8 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qhvLdupfMqmZsq",
-    "name": "Canal 5 TV Cozumel",
+    "nanoid": "GYpj19hD6m2qFh",
+    "name": "California Medios TV",
     "sources": {
       "streams": [
         "https://s5.mexside.net:1936/medios/medios/playlist.m3u8"
@@ -228,22 +200,9 @@
     "name": "Canal 23 Televisa Ensenada",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/CaDF4uxbkE8"
+        "https://www.youtube-nocookie.com/embed/xgFFWX5Stls"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "v6b78NmVD9WnBy",
-    "name": "Canal 23 Televisa Ensenada",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/RwFVpujPnGY"
-    ],
     "languages": [
       "spa"
     ],
@@ -294,6 +253,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mCYSTDjXapnUpp",
+    "name": "Canal del Congreso 45.1",
+    "sources": {
+      "streams": [
+        "https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "fVxLAFBPcON8yi",
     "name": "Canal Once",
     "sources": {
@@ -312,21 +285,7 @@
     "name": "Canal Parlamento del Congreso de Jalisco",
     "sources": {
       "streams": [
-        "https://video.cdmx.gob.mx/redes/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kcUlTpEd2EjJLo",
-    "name": "Capital 21",
-    "sources": {
-      "streams": [
-        "https://video.cdmx.gob.mx/redes/stream.m3u8"
+        "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -395,34 +354,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0v8d7EFpyejD8F",
-    "name": "Eclipse TV",
-    "sources": {
-      "streams": [
-        "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dE1MtHTFsxve60",
-    "name": "CreaLaTV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/trlAbCevSi4"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "7B5TL7KhdmamWP",
     "name": "El Chavo del 8",
     "sources": {
@@ -441,7 +372,7 @@
     "name": "El Chavo TV",
     "sources": {
       "streams": [
-        "https://live20.bozztv.com/giatvplayout7/giatv-211465/playlist.m3u8"
+        "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8"
       ]
     },
     "languages": [
@@ -494,11 +425,12 @@
   },
   {
     "nanoid": "duaSLomE9AQYzs",
-    "name": "Golden",
-    "stream_urls": [
-      "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "name": "Golden TV",
+    "sources": {
+      "streams": [
+        "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -508,10 +440,39 @@
   {
     "nanoid": "tsY7Oi70RUlWEA",
     "name": "Icrtv Colima",
-    "stream_urls": [
-      "https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
-    "youtube_urls": [],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VVjqj96dpDuWW3",
+    "name": "IERTBCS Canal 8.2",
+    "sources": {
+      "streams": [
+        "https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9NYf5msdVIxgC1",
+    "name": "ILCE Canal 15 Summa Saberes",
+    "sources": {
+      "streams": [
+        "https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -521,10 +482,25 @@
   {
     "nanoid": "yk5LuaS8jCla7l",
     "name": "Imagen Multicast",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/GnoqxyqBQ7g"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/K-sxR-3kSkg"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H2v2IuCk1UWQxA",
+    "name": "Imagen TV",
+    "sources": {
+      "streams": [
+        "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -536,10 +512,12 @@
     "name": "Imagen TV+",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/yd1vj7VxecY"
+        "https://www.youtube-nocookie.com/embed/jG4mPeU6F_s"
       ]
     },
-    "languages": [],
+    "languages": [
+      "spa"
+    ],
     "country": "mx",
     "isGeoBlocked": false
   },
@@ -586,6 +564,48 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "diPsy4AGEIVys9",
+    "name": "Las Estrellas Latin America",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d438mBcRd40K2c",
+    "name": "Lifetime Latin America Mexico",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/LIFETIME/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sGZGN77ULu3I6y",
+    "name": "Lobo TV",
+    "sources": {
+      "streams": [
+        "https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OsHq1e2oxRPhKX",
     "name": "Maria Vision",
     "sources": {
@@ -614,13 +634,16 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sAyztZkhaIZEgY",
-    "name": "Milenio Televisión",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/tQ941SU5UR0"
+    "nanoid": "Q8QxpvIPg5iVsc",
+    "name": "Milenio Television",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/oPy8a-TCjzA"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
-    "languages": [],
     "country": "mx",
     "isGeoBlocked": false
   },
@@ -644,6 +667,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/SM864ZgPpG8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4i2dbm12cF2ARa",
+    "name": "Nayarit Comunica",
+    "sources": {
+      "streams": [
+        "https://live.iplanay.gob.mx/hls/nayarittv.m3u8"
       ]
     },
     "languages": [
@@ -681,33 +718,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "eg1gONSWrKSqw4",
-    "name": "PSN",
-    "stream_urls": [
-      "https://srspsn.live/live/livestream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rGCqu82AwJbUrk",
-    "name": "PSN Canal 45.2",
-    "stream_urls": [
-      "https://srspsn2.live/live/livestream.m3u8"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rGCqu82AwJbUrk",
-    "name": "PSN Canal 45.2",
+    "nanoid": "9fFngorHQ4qnSy",
+    "name": "Popcorn Central",
     "sources": {
       "streams": [
-        "https://srspsn2.live/live/livestream.m3u8"
+        "https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8"
       ]
     },
     "languages": [
@@ -717,11 +732,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rGCqu82AwJbUrk",
-    "name": "PSN Canal 45.2",
+    "nanoid": "DKHLUT1IqpMkXM",
+    "name": "Presumiendo Mexico",
     "sources": {
       "streams": [
-        "https://srspsn2.live/live/livestream.m3u8"
+        "https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -745,6 +760,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "rGCqu82AwJbUrk",
+    "name": "PSN Canal 45.2",
+    "sources": {
+      "streams": [
+        "https://srspsn2.live/live/livestream.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "DTP0PlieY1RyjA",
     "name": "RCG TV",
     "sources": {
@@ -759,11 +788,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iQxS2QFaXpg5Nd",
-    "name": "RTG",
+    "nanoid": "NUNEvvcYt2iZOI",
+    "name": "RTQ Queretaro",
     "sources": {
       "streams": [
-        "https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8"
+        "https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -781,19 +810,6 @@
         "https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "inKpcU1CFpY4af",
-    "name": "SIPSE TV 8.1",
-    "stream_urls": [
-      "https://webprod.sipse.com.mx:8080/show/merida.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],
@@ -843,47 +859,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "xRMBdM0z9ZQY8t",
-    "name": "SIZART Canal 24 (XHZHZ-TDT)",
-    "stream_urls": [
-      "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bWHBTSEbyYf27m",
-    "name": "Super Channel 12",
-    "sources": {
-      "streams": [
-        "https://servilive.com:3263/live/channel12live.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "irSoF8eTXd3jkl",
-    "name": "Tele Saltillo",
-    "sources": {
-      "streams": [
-        "https://servilive.com:3879/live/telesaltillolive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "c0t3w9rs29fRKj",
     "name": "Tele UV",
     "sources": {
@@ -914,10 +889,11 @@
   {
     "nanoid": "248WyVmGTSntgh",
     "name": "Telediario Guadalajara",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Deq11TMPVgc"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/XDo_FvBYvUI"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -955,38 +931,12 @@
   {
     "nanoid": "CV0J6mHYbHQoth",
     "name": "Teleplay Sureste",
-    "stream_urls": [
-      "https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8",
-      "https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CV0J6mHYbHQoth",
-    "name": "Teleplay Sureste",
-    "stream_urls": [
-      "https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8",
-      "https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CjylGBv72H1pko",
-    "name": "Televisa Ciudad Juarez",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/X9H16eO9JDA"
-    ],
+    "sources": {
+      "streams": [
+        "https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8",
+        "https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -998,7 +948,7 @@
     "name": "Televisa Ciudad Juarez",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aYpUafxTe3Y"
+        "https://www.youtube-nocookie.com/embed/Izs6vj8TYXs"
       ]
     },
     "languages": [
@@ -1010,10 +960,11 @@
   {
     "nanoid": "JNd0iWsZawqpeO",
     "name": "Televisa Del Bajio",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ta2bOnlkmTw"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/x73HVfDt7gY"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1023,49 +974,11 @@
   {
     "nanoid": "EDHdYFZTyUWlzE",
     "name": "Televisa Del Golfo",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/I4vripT6Qss"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MFKuXvwOZbfP2b",
-    "name": "Televisa Guadalajara",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/YNcmkKp9eus"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "V9bf7FdY5Rbg5t",
-    "name": "Televisa Guerrero",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/j-sy9zVWTvA"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "V9bf7FdY5Rbg5t",
-    "name": "Televisa Guerrero",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/nXPQoPB0ti4"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/dYiokonPF9A"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1077,7 +990,7 @@
     "name": "Televisa Guadalajara",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1jdbzMcU2jo"
+        "https://www.youtube-nocookie.com/embed/KqNfD816OEM"
       ]
     },
     "languages": [
@@ -1091,7 +1004,7 @@
     "name": "Televisa Guerrero",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4y6yRrhENA0"
+        "https://www.youtube-nocookie.com/embed/8ik1LDu-7z8"
       ]
     },
     "languages": [
@@ -1103,10 +1016,11 @@
   {
     "nanoid": "pTFEVIhFVG7hq3",
     "name": "Televisa Laguna",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/xKlJjTwK_jU"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/9CaBjssAUgc"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1114,12 +1028,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pTFEVIhFVG7hq3",
-    "name": "Televisa Laguna",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ysbrswZdn90"
-    ],
+    "nanoid": "ZvTqK9RkV2bYWz",
+    "name": "Televisa Mexicali",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/cfo_ikHAf7w"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1131,7 +1046,7 @@
     "name": "Televisa Monterrey",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0jWEee5j27U"
+        "https://www.youtube-nocookie.com/embed/Us1VflVuODg"
       ]
     },
     "languages": [
@@ -1143,23 +1058,11 @@
   {
     "nanoid": "Jiv0dDh9RrbAvZ",
     "name": "Televisa Piedras Negras",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/JSkW2Viiwn0"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jiv0dDh9RrbAvZ",
-    "name": "Televisa Piedras Negras",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/CfOysFZCkWg"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xFWadkXSBbE"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1169,36 +1072,11 @@
   {
     "nanoid": "wD23SQp1LmAaeS",
     "name": "Televisa Puebla",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/_-yYd3ISBP8"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OqUk1Slt9fsdYN",
-    "name": "Televisa Monterrey",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/6563K_V2w8I"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jiv0dDh9RrbAvZ",
-    "name": "Televisa Piedras Negras",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/lNA7l1zeL08"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/ncLGwoAwL0U"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1208,10 +1086,11 @@
   {
     "nanoid": "nASLS2roa0P0yB",
     "name": "Televisa Querétaro",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/asVIG3RnQfk"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Yacdy8XVBtw"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1223,7 +1102,7 @@
     "name": "Televisa Sinaloa",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IrsY-HytZQk"
+        "https://www.youtube-nocookie.com/embed/RS7w0bS-Mn4"
       ]
     },
     "languages": [
@@ -1237,7 +1116,7 @@
     "name": "Televisa Sonora",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/w0P2uM7jH_c"
+        "https://www.youtube-nocookie.com/embed/M7XHAS3HN8s"
       ]
     },
     "languages": [
@@ -1249,10 +1128,11 @@
   {
     "nanoid": "CYVWTZuNQ67W3k",
     "name": "Televisa Tijuana",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/zGMwuFZYVGI"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/0vkyduZ1BzY"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1264,7 +1144,7 @@
     "name": "Televisa Univision Saltillo",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/72MpuMY_0UE"
+        "https://www.youtube-nocookie.com/embed/f9CHPISRKoQ"
       ]
     },
     "languages": [
@@ -1276,22 +1156,13 @@
   {
     "nanoid": "wxWI34kwK6mekY",
     "name": "Televisa Veracruz",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/iCL8BVQS4pM"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/dIVql_cmsxs"
+      ]
+    },
     "languages": [
       "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wxWI34kwK6mekY",
-    "name": "Televisa Veracruz",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/dDs1B5sokdY"
     ],
     "country": "mx",
     "isGeoBlocked": false
@@ -1325,19 +1196,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nvgVlQtD4CwYJb",
-    "name": "Televisa Zacatecas",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/yrhcdtrb-Ik"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "OI8K21MAbP4kpP",
     "name": "Televisión de Galicia",
     "sources": {
@@ -1352,24 +1210,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6duVJSjDym0PKb",
-    "name": "Transmedia Television Morelia",
-    "stream_urls": [
-      "https://5ca3e84a76d30.streamlock.net/tmtv/videotmtv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XOxYoEJxY8dEWb",
-    "name": "TUDN",
+    "nanoid": "LIcwsfed7X4ZRx",
+    "name": "TRC TV",
     "sources": {
       "streams": [
-        "https://streamer.metronethn.com/TUDN/index.m3u8"
+        "https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1379,51 +1224,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6duVJSjDym0PKb",
-    "name": "Transmedia Television Morelia",
-    "stream_urls": [
-      "https://5ca3e84a76d30.streamlock.net/tmtv/videotmtv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "LIcwsfed7X4ZRx",
-    "name": "TRC TV",
-    "stream_urls": [
-      "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BqjUF0ZKQE6ngg",
-    "name": "TV Cuatro 4.1",
-    "stream_urls": [
-      "https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gc9aeOkbQG1vYx",
     "name": "Turistik TV",
-    "stream_urls": [
-      "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1515,19 +1322,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DCzhAOMfIMF2kt",
-    "name": "TV Nuevo León Canal 28 (XHMNL-TDT)",
-    "stream_urls": [
-      "https://s5.mexside.net:1936/canal28/canal28/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "g7YtvRUN199O67",
     "name": "TV UG",
     "sources": {
@@ -1575,20 +1369,6 @@
     "sources": {
       "streams": [
         "https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qPMJMAbibR0k8d",
-    "name": "TVP Obregon",
-    "sources": {
-      "streams": [
-        "https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1738,80 +1518,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CIkEFZcLn9ruGH",
-    "name": "XHPBZC-TDT1",
+    "nanoid": "73XssOK3RAP6Kw",
+    "name": "XHTTG-TDT",
     "sources": {
       "streams": [
-        "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MvxVdnZ8G06Wbd",
-    "name": "XHPBZC-TDT2",
-    "sources": {
-      "streams": [
-        "https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CIkEFZcLn9ruGH",
-    "name": "XHPBZC-TDT1",
-    "sources": {
-      "streams": [
-        "https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MvxVdnZ8G06Wbd",
-    "name": "XHPBZC-TDT2",
-    "sources": {
-      "streams": [
-        "https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "47o1HNzoeOQk95",
-    "name": "XHUNES-TDT",
-    "stream_urls": [
-      "https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "47o1HNzoeOQk95",
-    "name": "XHUNES-TDT",
-    "sources": {
-      "streams": [
-        "https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8"
+        "https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8"
       ]
     },
     "languages": [

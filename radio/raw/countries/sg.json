@@ -9,7 +9,9 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5aG5PO4DLFXxLL",
@@ -21,31 +23,24 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lok9bpHW6PkUDo",
     "name": "973FM: Blasts That Last",
-    "stream_urls": [
-      "https://c16.radioboss.fm:8115/autodj",
-      "https://c16.radioboss.fm:18115/stream"
-    ],
-    "country": "sg",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "4y2s0iWYqCFx80",
-    "name": "987FM",
     "sources": {
       "streams": [
-        "https://14033.live.streamtheworld.com/987FM_SC"
+        "https://c16.radioboss.fm:8115/autodj",
+        "https://c16.radioboss.fm:18115/stream"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dul2tKVbXXuzse",
@@ -57,7 +52,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rMljb7Vx1dGlqK",
@@ -70,7 +67,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "r8BY8xreeDleHX",
@@ -82,7 +81,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KXGsZ5lEvKmYV5",
@@ -94,7 +95,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y96W4g8oiKIBCT",
+    "name": "CNA (Channel News Asia)",
+    "sources": {
+      "streams": [
+        "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UQQToyRkOREm6D",
@@ -102,25 +119,15 @@
     "sources": {
       "streams": [
         "https://22403.live.streamtheworld.com/938NOW_PREM_SC",
-        "https://28333.live.streamtheworld.com/938NOW_PREM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac"
+        "https://22893.live.streamtheworld.com/938NOW_PREM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOWAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "GwJhya1PpQmXPS",
-    "name": "Gold 905",
-    "sources": {
-      "streams": [
-        "https://22403.live.streamtheworld.com/GOLD905_SC"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CxqUrsIz2Tru1A",
@@ -139,27 +146,32 @@
   {
     "nanoid": "cKsDwmsayH0ZmW",
     "name": "Kiss92",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac"
-    ],
-    "country": "sg",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vmTnRt2nmMsVSM",
     "name": "Money FM 89.3",
     "sources": {
       "streams": [
-        "https://22243.live.streamtheworld.com/MONEY_893AAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac",
+        "https://22243.live.streamtheworld.com/MONEY_893AAC.aac"
       ]
     },
     "languages": [
-      "zho"
-    ]
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H10XVLFs9jdJuQ",
@@ -171,17 +183,19 @@
       ]
     },
     "languages": [
-      "eng"
-    ]
+      "tam"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wA8Fv4r432JW7U",
     "name": "One FM 91.3",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913_SC",
         "https://22283.live.streamtheworld.com/ONE_FM_913AAC_SC",
-        "https://22243.live.streamtheworld.com/ONE_FM_913AAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac"
       ]
     },
     "languages": [
@@ -200,44 +214,23 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "4AkDUUkpfp88sS",
-    "name": "Ria 897",
-    "sources": {
-      "streams": [
-        "https://22393.live.streamtheworld.com/RIA897FM_SC"
-      ]
-    },
-    "languages": [
-      "msa"
-    ]
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qlZx3KhYvbBeaI",
     "name": "UFM 100.3",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac",
-        "https://28093.live.streamtheworld.com/UFM_1003AAC.aac"
+        "https://28093.live.streamtheworld.com/UFM_1003AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac"
       ]
     },
     "languages": [
       "zho"
-    ]
-  },
-  {
-    "nanoid": "cYGS4MtYI1wrJI",
-    "name": "YES 933",
-    "stream_urls": [
-      "https://22893.live.streamtheworld.com/YES933_SC",
-      "https://22903.live.streamtheworld.com/YES933AAC_SC",
-      "https://28453.live.streamtheworld.com/YES933AAC.aac"
     ],
     "country": "sg",
-    "languages": [
-      "zho"
-    ]
+    "isGeoBlocked": false
   }
 ]

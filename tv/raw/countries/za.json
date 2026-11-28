@@ -1,11 +1,12 @@
 [
   {
-    "nanoid": "iuNSMpuWO5aIm5",
-    "name": "947 Joburg",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/n-MpySr4UN4"
-    ],
+    "nanoid": "iTbSyptSI7ovhK",
+    "name": "1KZN TV",
+    "sources": {
+      "streams": [
+        "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -13,12 +14,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EME4N9khfw88cn",
-    "name": "AnewZ",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Y3Hng_fVj1s"
+    "nanoid": "iuNSMpuWO5aIm5",
+    "name": "947 Joburg",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/n-MpySr4UN4"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jx16M3Ax3MMQIW",
+    "name": "AFSOC 360",
+    "sources": {
+      "streams": [
+        "https://stream-hls.castr.net/66a8e23ab0c0cb0dea59faf0/live_2a83b670835111f0b3527dc3e528545a/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -57,10 +73,11 @@
   {
     "nanoid": "IsHsuTjDtTUjjX",
     "name": "Cartoon Network Africa",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/5lCDK0nZjt8"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/kpsn8vhqZEI"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -72,7 +89,7 @@
     "name": "CNBC Africa",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/U5khnRDNfNk"
+        "https://www.youtube-nocookie.com/embed/pKqpK_E1Vb8"
       ]
     },
     "languages": [
@@ -142,10 +159,11 @@
   {
     "nanoid": "7jEArNkQzaNNSe",
     "name": "Kfm 94.5",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/YAQtn-kfDEM"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Sr_rVhIfv2o"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -183,10 +201,11 @@
   {
     "nanoid": "7wQenWxLsYgdwu",
     "name": "Redemption Television Ministry",
-    "stream_urls": [
-      "https://live.nixsat.com/play/rtm/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -245,10 +264,11 @@
   {
     "nanoid": "oLnLTQ4nnHeCAZ",
     "name": "Soweto TV",
-    "stream_urls": [
-      "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -256,11 +276,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OFNCxJwQlhXnh3",
-    "name": "Tshwane TV",
+    "nanoid": "NNZoTrNIt96y7c",
+    "name": "SportsCast Africa",
     "sources": {
       "streams": [
-        "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8"
+        "https://delivery.broadsmart-streaming.co.za/sportscast/index.m3u8"
       ]
     },
     "languages": [
@@ -286,15 +306,13 @@
   {
     "nanoid": "NpJ5K3Avxx4otV",
     "name": "WildEarth",
-    "stream_urls": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8",
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungse/playlist.m3u8",
-      "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
-      "https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8",
-      "https://wildearth-xumo.amagi.tv/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://wildearth-xumo.amagi.tv/master.m3u8",
+        "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],

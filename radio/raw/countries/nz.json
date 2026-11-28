@@ -1,17 +1,5 @@
 [
   {
-    "nanoid": "JWPxoXWNlIxGWT",
-    "name": "8K.NZ",
-    "sources": {
-      "streams": [
-        "https://radio8k.out.airtime.pro:8000/radio8k_a"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
     "nanoid": "Uozf9hXtraG8hM",
     "name": "91.2 FM Oamaru",
     "sources": {
@@ -21,21 +9,39 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "epJ5CiAF4biBMM",
     "name": "95bFM",
-    "stream_urls": [
-      "https://streams.95bfm.com/stream95",
-      "https://streams.95bfm.com/stream128",
-      "https://streams.95bfm.com/stream95",
-      "https://streams.95bfm.com/stream112"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://streams.95bfm.com/stream128",
+        "https://streams.95bfm.com/stream95",
+        "https://streams.95bfm.com/stream112"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SHDH8UShKopCtn",
+    "name": "Access Radio Taranaki 104.4 FM",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Taranaki.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LGBuIki4AplPDn",
@@ -47,7 +53,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ayMHnH3EsxRPAa",
@@ -59,7 +67,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gsn5Db69UgFLZF",
+    "name": "Arrow FM 92.7",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/ArrowFM.stream_aac/playlist.m3u8",
+        "https://live.accessmedia.nz/ArrowFM.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fTX6Hvh6sjgkyz",
@@ -71,7 +96,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uDJ14VWT6gNnbN",
@@ -83,7 +110,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7e20xUp77BS9jX",
@@ -95,7 +124,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j0ZOWuw6dl9u6T",
@@ -106,9 +137,11 @@
       ]
     },
     "languages": [
-      "hin",
-      "eng"
-    ]
+      "eng",
+      "hin"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ADTVWU6gzHEMG6",
@@ -120,7 +153,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1YVZXnn3igKE2E",
+    "name": "Brian FM 105.6",
+    "sources": {
+      "streams": [
+        "https://ais-sa1.streamon.fm/7358_128k.aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7dNMc8FQvaNbCu",
@@ -146,7 +195,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hrrAr2pPRNI4oE",
@@ -158,7 +209,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RTAOeK3qutgl8u",
+    "name": "Coast Access Radio 104.7 FM",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Coast.stream/playlist.m3u8",
+        "https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IxdjkOWt497Lo8",
+    "name": "Coast FM",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_07AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pg8neIWm68gvig",
@@ -170,30 +252,80 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U4x54BzKeJmnMT",
     "name": "East FM",
-    "stream_urls": [
-      "https://listen.eastfm.nz/stream.aac",
-      "https://listen.eastfm.nz/stream-aac-64"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://listen.eastfm.nz/stream.aac",
+        "https://listen.eastfm.nz/stream-aac-64"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ii1nixrGt8GBWY",
+    "name": "Free FM 89",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/FreeFM.stream_aac/chunklist_w1448621681.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g3HglOGFBZBxlB",
+    "name": "Fresh FM",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Fresh.stream_aac/chunklist_w1462567576.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jL3q1RV2FeJqPd",
+    "name": "Gaia FM 106.9",
+    "sources": {
+      "streams": [
+        "https://s2.stationplaylist.com:9000/gaiafm.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "koo3aQCxPXn3bd",
     "name": "Galaxy 107 FM",
-    "stream_urls": [
-      "https://s39.myradiostream.com:14858/;listen.mp3"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://s39.myradiostream.com:14858/;listen.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UiTOjaqCzJ7ZB2",
@@ -205,7 +337,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kAivv9GPF01uqt",
+    "name": "Gold Sport",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_06AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2lzSxLf3L0liD0",
@@ -217,7 +365,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wJP2lDMMlEROvl",
@@ -229,7 +379,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LfnBJfU3qCYufs",
@@ -242,19 +394,23 @@
     "languages": [
       "eng",
       "hin"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "0AWeYkP8bCRRuo",
-    "name": "Jake Music",
+    "nanoid": "xtmU8GoGafJQwW",
+    "name": "iHeartCountry",
     "sources": {
       "streams": [
-        "https://camera.jakebriggs.com/jakemusic"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_09AAC.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wl5GQPteQ6SQAm",
@@ -266,7 +422,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yd9V8nCSqdsevm",
@@ -278,7 +436,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KpRyVR8dkoWVU5",
@@ -290,7 +450,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vucgg12sduUy4f",
@@ -302,19 +464,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "uPBNT9vb5XUK5a",
-    "name": "Life FM",
-    "sources": {
-      "streams": [
-        "https://rhema-radio.streamguys1.com/rhema-lifefm.aac"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uPBNT9vb5XUK5a",
@@ -340,7 +492,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FKBhPq5CUGHh9a",
@@ -352,7 +506,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xW361Czoa17Dve",
@@ -365,7 +521,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wTI7AxfOXa8KpF",
@@ -377,19 +535,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "SI5BXbmxZ05VH4",
-    "name": "Mix FM 87.9",
-    "sources": {
-      "streams": [
-        "https://stream.mixfm.nz/"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SI5BXbmxZ05VH4",
@@ -415,7 +563,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QmKIF1tf27QTUG",
@@ -427,7 +577,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j93w3xfQoFRKjZ",
+    "name": "MPR Manawatu People's Radio",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/MPR.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L8iu5iQzjdmtWt",
@@ -439,7 +605,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uw3y3bDuA3rpVV",
@@ -451,7 +619,9 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T3z1rxtgUtfMmu",
@@ -470,25 +640,60 @@
   {
     "nanoid": "9aZ0SylzyKtDWi",
     "name": "Newstalk ZB",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.aac"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_01AAC.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SFor0fpXuXgdk5",
     "name": "Niu FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TBAC3Z2z5vFEGD",
+    "name": "OAR FM Dunedin 105.4",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Otago.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZeSQcPnpKrxa5w",
+    "name": "OAR FM Otago Access Radio",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FXVHVwHDHxafGb",
@@ -500,7 +705,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8RrE24eHV9zSVb",
@@ -512,7 +719,39 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B0sIa73PQDclBQ",
+    "name": "Plains FM 96.9",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/plains.stream_aac/playlist.m3u8",
+        "https://live.accessmedia.nz/plains.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3yG8aLkrRHJ7tr",
+    "name": "Planet FM 104.6",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8",
+        "https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mnLwDKxXJARTFC",
@@ -524,7 +763,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D0hEvY0Fm7xRcO",
@@ -542,7 +783,9 @@
       "mri",
       "smo",
       "ton"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "syjqWsrqXsQpL9",
@@ -554,7 +797,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XIa7OOOdAvYBmJ",
@@ -566,7 +811,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L6rAAdZdNFxSLf",
@@ -577,9 +824,11 @@
       ]
     },
     "languages": [
-      "zho",
-      "eng"
-    ]
+      "eng",
+      "zho"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zzQBNiLmt7q30G",
@@ -592,18 +841,51 @@
     "languages": [
       "eng",
       "mri"
-    ]
-  },
-  {
-    "nanoid": "hSdUFZCB9iUAKM",
-    "name": "Radio Hydra",
-    "stream_urls": [
-      "https://streaming.radio.co/sed9109681/listen"
     ],
     "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p9627g7Gii7J2K",
+    "name": "Radio Hauraki",
+    "sources": {
+      "streams": [
+        "https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VgwqWhQwYW9KMf",
+    "name": "Radio Hawke's Bay",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R8fBsc0InCDVZd",
+    "name": "Radio Kidnappers",
+    "sources": {
+      "streams": [
+        "https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7kiYuoFexPgTu0",
@@ -615,7 +897,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "17p9fw2PpnQMh4",
@@ -627,7 +911,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2CjN8foinBzqTI",
@@ -639,20 +925,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "bWjRIdsRLNHBDZ",
-    "name": "Radio Samoa 1593 AM",
-    "sources": {
-      "streams": [
-        "https://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k"
-      ]
-    },
-    "languages": [
-      "eng",
-      "smo"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bWjRIdsRLNHBDZ",
@@ -679,20 +954,9 @@
     },
     "languages": [
       "hin"
-    ]
-  },
-  {
-    "nanoid": "T39F2PCWeuPaiM",
-    "name": "Radio Spice 88.0",
-    "stream_urls": [
-      "https://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3"
     ],
     "country": "nz",
-    "languages": [
-      "pan",
-      "hin",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T39F2PCWeuPaiM",
@@ -720,7 +984,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jVN3HUuzsyojq5",
@@ -732,7 +998,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qsbVS97LH2HWji",
@@ -744,7 +1012,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ToYcnFobxyYJa5",
@@ -758,7 +1028,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SEZCoiauMhRojh",
@@ -770,7 +1042,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j9IN8JLmm1IZd2",
@@ -782,7 +1056,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FW8xAZRTWaKA8R",
@@ -795,7 +1071,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "12rVDUfjAVNrC2",
@@ -808,7 +1086,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iXhFQbRwZGcrZo",
@@ -820,7 +1100,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vkVF9s1OKupnov",
@@ -832,20 +1114,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "AaCLBdt11EFHnR",
-    "name": "SayHiFM",
-    "sources": {
-      "streams": [
-        "https://play.radioking.io/sayhifm"
-      ]
-    },
-    "languages": [
-      "eng",
-      "tgl"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EgF5LqeXyEmgv2",
@@ -871,7 +1142,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mw7wiuRNmJvVya",
@@ -883,7 +1156,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nhuV8s6KkqtJBM",
@@ -895,7 +1170,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CggJ0eZpmKMwLf",
@@ -907,18 +1184,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ITS0zZsxzeg0lT",
-    "name": "Southern Cross Country",
-    "stream_urls": [
-      "https://sxcountry.radioca.st/stream"
     ],
     "country": "nz",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qqZXBlBD6pWZqt",
@@ -930,7 +1198,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KfivZuffe90PSI",
+    "name": "Switch FM 97.9",
+    "sources": {
+      "streams": [
+        "https://s8.myradiostream.com:56886/listen.m4a"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "psxMeBPKPRtNHA",
@@ -942,7 +1226,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pb6lb7fdjjfRHt",
@@ -954,7 +1240,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CVJfsdRECGySzJ",
@@ -967,19 +1255,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lTN1KgNkb8WM2W",
     "name": "The Generator FM",
-    "stream_urls": [
-      "https://s1.myradiostream.com/:14268/;",
-      "https://s1.myradiostream.com/14268/stream/1/"
-    ],
-    "country": "nz",
+    "sources": {
+      "streams": [
+        "https://s1.myradiostream.com/:14268/;",
+        "https://s1.myradiostream.com/14268/stream/1/"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A9sQGrXGCllvEa",
+    "name": "The Hits",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fD5cKAQB1UMbqF",
@@ -991,7 +1298,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5vrcg9rYL82HSt",
@@ -1003,7 +1312,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2W43blIcgLVf0J",
@@ -1015,7 +1326,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BK4gB9SKX9aDES",
@@ -1027,19 +1340,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "eVuxm21LwfO0eb",
-    "name": "TYFM",
-    "sources": {
-      "streams": [
-        "https://radio.parkplacesounds.co.nz/listen/tyfm/apps/mtr"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ee2qOYeVf5iBU9",
@@ -1051,7 +1354,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nUkM9bzOgOQXIQ",
@@ -1063,7 +1368,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z4xKbpDYn3KnVW",
@@ -1075,7 +1382,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xt9HoaoF4a2i26",
@@ -1087,7 +1396,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xfbhqiaLRgbZJS",
@@ -1099,19 +1410,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "rfncxUgMtd9ZKU",
-    "name": "World FM 88.2",
+    "nanoid": "i3FgIfD272ZN7n",
+    "name": "Wellington Access Radio",
     "sources": {
       "streams": [
-        "https://www.worldfm.co.nz:8882/worldfm.aac"
+        "https://live.accessmedia.nz/Wellington.stream/playlist.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "opnx25HPz3OGtr",
@@ -1123,6 +1438,22 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FONivwWvZLjOWF",
+    "name": "ZM Wellington",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_33AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
   }
 ]

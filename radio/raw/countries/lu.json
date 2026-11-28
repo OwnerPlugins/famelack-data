@@ -9,7 +9,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SZgoNLYKcXo5Ya",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dTLMrnl4Oflg65",
@@ -33,7 +37,9 @@
     },
     "languages": [
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2rkIiEvIkNG9nB",
@@ -47,20 +53,26 @@
     "languages": [
       "ltz",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FRghqIUdcac235",
     "name": "Eldoradio Chill",
-    "stream_urls": [
-      "https://sc.bce.lu/eldochill",
-      "https://shoutcast.rtl.lu/eldochill"
-    ],
-    "country": "lu",
+    "sources": {
+      "streams": [
+        "https://sc.bce.lu/eldochill",
+        "https://shoutcast.rtl.lu/eldochill",
+        "https://eldo-streaming.eldo.lu/radio/eldochill/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ltz",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Yavk9EA2e0A3fo",
@@ -72,7 +84,9 @@
     },
     "languages": [
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RDBwEMlrnXglqn",
@@ -84,21 +98,43 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wkeFF48saoGDWb",
     "name": "Free Radio Luxembourg",
-    "stream_urls": [
-      "https://www.radioking.com/play/rfm-luxembourg/137599",
-      "https://listen.radioking.com/radio/66160/stream/137599"
+    "sources": {
+      "streams": [
+        "https://listen.radioking.com/radio/66160/stream/137599",
+        "https://www.radioking.com/play/rfm-luxembourg/137599"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ltz",
+      "lub"
     ],
     "country": "lu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lAk6FoZOR0XPIo",
+    "name": "Generation Dance",
+    "sources": {
+      "streams": [
+        "https://generationdance.lu/radio/8030/hd",
+        "https://generationdance.lu/radio/8030/mobile"
+      ]
+    },
     "languages": [
-      "ltz",
       "eng",
+      "fra",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3alsjb8weIfHxD",
@@ -111,7 +147,9 @@
     "languages": [
       "fra",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sdhVUFN8i2wqmd",
@@ -130,19 +168,21 @@
   {
     "nanoid": "tTgontwEamSflU",
     "name": "Radio 100,7",
-    "stream_urls": [
-      "https://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3",
-      "https://stream.100komma7.lu/100komma7/live/aac/48/stream.aac",
-      "https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3",
-      "https://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3"
+    "sources": {
+      "streams": [
+        "https://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3",
+        "https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3",
+        "https://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
+      "ltz",
+      "lub"
     ],
     "country": "lu",
-    "languages": [
-      "ltz",
-      "eng",
-      "lub",
-      "fra"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3jSf1TQY6kUiMJ",
@@ -155,7 +195,9 @@
     "languages": [
       "ltz",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nly9jpOHuGK1QV",
@@ -166,21 +208,27 @@
       ]
     },
     "languages": [
-      "srp",
-      "ltz"
-    ]
+      "ltz",
+      "srp"
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Kj8QBqVs1saK9k",
     "name": "RTL Gold",
-    "stream_urls": [
-      "https://shoutcast.rtl.lu/rtlgold"
-    ],
-    "country": "lu",
+    "sources": {
+      "streams": [
+        "https://shoutcast.rtl.lu/rtlgold",
+        "https://live-edge.rtl.lu/radio/rtlgold/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ltz",
       "lub"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AgREmnfsVMxwtb",
@@ -193,31 +241,54 @@
       ]
     },
     "languages": [
-      "lub",
-      "deu"
-    ]
+      "deu",
+      "lub"
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5KPGoW1QFE9Zap",
     "name": "RTL Radio - Die besten Hits",
-    "stream_urls": [
-      "https://stream.rtlradio.de/rtl-de-beste-hits/aac-64",
-      "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192"
-    ],
-    "country": "lu",
+    "sources": {
+      "streams": [
+        "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192",
+        "https://stream.rtlradio.de/rtl-de-beste-hits/aac-64"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y3qWme1KZiKAiU",
+    "name": "RTL Radio Lëtzebuerg",
+    "sources": {
+      "streams": [
+        "https://rtlradio-streaming.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8",
+        "https://live-edge.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ltz"
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KXl0CPP90yBNcj",
     "name": "RTL Schlagerliebe",
-    "stream_urls": [
-      "https://stream.rtlradio.de/schlagerliebe/mp3-192/"
-    ],
-    "country": "lu",
+    "sources": {
+      "streams": [
+        "https://stream.rtlradio.de/schlagerliebe/mp3-192"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "lu",
+    "isGeoBlocked": false
   }
 ]

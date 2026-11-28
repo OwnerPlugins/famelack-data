@@ -2,11 +2,14 @@
   {
     "nanoid": "tkL0TBYrfm8EKG",
     "name": "Ananda Marga Haiti",
-    "stream_urls": [
-      "https://stream-152.zeno.fm/vm8mgn3eewzuv"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream-152.zeno.fm/vm8mgn3eewzuv"
+      ]
+    },
+    "languages": [],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "InZ3AzKBD174U8",
@@ -18,36 +21,52 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oGnxIqtHB3Ixkv",
     "name": "Caraïbes FM",
-    "stream_urls": [
-      "https://stream-21.zeno.fm/avr8uenbm1duv",
-      "https://stream.zeno.fm/54k0v7x14neuv"
+    "sources": {
+      "streams": [
+        "https://stream-21.zeno.fm/avr8uenbm1duv",
+        "https://stream.zeno.fm/54k0v7x14neuv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oZ2Gv0BRZTyV9N",
     "name": "Jazz Christmas",
-    "stream_urls": [
-      "https://jazzchristmas.stream.laut.fm/jazzchristmas"
-    ],
+    "sources": {
+      "streams": [
+        "https://jazzchristmas.stream.laut.fm/jazzchristmas"
+      ]
+    },
+    "languages": [],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DOBACroLUBFKJm",
     "name": "Konpa Mix Radio",
-    "stream_urls": [
-      "https://ais-edge08-live365-dal02.cdnstream.com/a15951",
-      "https://streaming.live365.com/a15951"
+    "sources": {
+      "streams": [
+        "https://ais-edge08-live365-dal02.cdnstream.com/a15951",
+        "https://streaming.live365.com/a15951"
+      ]
+    },
+    "languages": [
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dci2FSiTLgIr0j",
@@ -59,63 +78,95 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EwWnuuLUvocUav",
     "name": "Radio 4VEH",
-    "stream_urls": [
-      "https://stream.zeno.fm/0zef35h1my5tv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/0zef35h1my5tv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g1zoW5ZqKG7ddk",
     "name": "Radio BBC News Haiti",
-    "stream_urls": [
-      "https://stream.zeno.fm/hpdayz31vd0uv"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/hpdayz31vd0uv"
+      ]
+    },
+    "languages": [],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hi7rA1iqRoIpDQ",
     "name": "Radio Bonpounou Gospel",
-    "stream_urls": [
-      "https://centova.wlservices.org/proxy/wiszuaec/stream/"
-    ],
-    "country": "ht",
+    "sources": {
+      "streams": [
+        "https://centova.wlservices.org/proxy/wiszuaec/stream"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KVYZ0vP2qGSbUE",
     "name": "Radio Boursiquot's FM 101.7",
-    "stream_urls": [
-      "https://stream.zeno.fm/yoz610evcpltv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/yoz610evcpltv"
+      ]
+    },
+    "languages": [
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2dLAVOcKdjAndn",
     "name": "Radio Haiti Amerique Internationale",
-    "stream_urls": [
-      "https://stream-165.zeno.fm/mbd2kns9m5zuv"
+    "sources": {
+      "streams": [
+        "https://stream-165.zeno.fm/mbd2kns9m5zuv"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Hsq2a4ufjmyW2w",
     "name": "Radio Intermix 93.1 FM",
-    "stream_urls": [
-      "https://studio.sitegenial.com/9310/stream"
+    "sources": {
+      "streams": [
+        "https://studio.sitegenial.com/9310/stream"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T8gHaBEVU5R0BQ",
@@ -127,25 +178,40 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zw77O6rxMu00UY",
     "name": "Radio Jeanvonvon",
-    "stream_urls": [
-      "https://stream-152.zeno.fm/28zya4hubwzuv"
+    "sources": {
+      "streams": [
+        "https://stream-152.zeno.fm/28zya4hubwzuv"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JxuLLB3LxaJQAe",
     "name": "Radio Kiskeya",
-    "stream_urls": [
-      "https://stream.zeno.fm/82q102t62neuv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/82q102t62neuv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7XgSHnrDi7Q1St",
@@ -157,16 +223,24 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jbYE2CJB5aby9J",
     "name": "Radio Macaya",
-    "stream_urls": [
-      "https://stream.zeno.fm/e7s1qpe5d4duv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/e7s1qpe5d4duv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uZjJPBTSvIFOFc",
@@ -186,11 +260,16 @@
   {
     "nanoid": "HUPveWqzPto2w5",
     "name": "Radio Pentecôtiste de Bérée",
-    "stream_urls": [
-      "https://stream.zeno.fm/b2gdfme2ctzuv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/b2gdfme2ctzuv"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6dUTlFDjhaaNxc",
@@ -210,29 +289,17 @@
   {
     "nanoid": "Uu0SdA2A3y7n7Y",
     "name": "Radio St Charles FM",
-    "stream_urls": [
-      "https://stream.zeno.fm/fd9kyc28dchvv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/fd9kyc28dchvv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
-  },
-  {
-    "nanoid": "vKFRDKBH9ywxjw",
-    "name": "Radio Television Supreme",
-    "stream_urls": [
-      "https://stream.zeno.fm/bdkwbv3rt98uv"
-    ],
-    "country": "ht",
-    "languages": []
-  },
-  {
-    "nanoid": "iqWsLTA8YhO9zd",
-    "name": "Radio Télé Humilité",
-    "stream_urls": [
-      "https://stream.zeno.fm/qhlllaz21cmuv"
-    ],
-    "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "biAfX49dSyo2zj",
@@ -244,16 +311,54 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iqWsLTA8YhO9zd",
+    "name": "Radio Télé Humilité",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/qhlllaz21cmuv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vKFRDKBH9ywxjw",
+    "name": "Radio Television Supreme",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/bdkwbv3rt98uv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8DIJHNWqLoUjNA",
     "name": "Radio Vision 2000 Sud Est",
-    "stream_urls": [
-      "https://stream.zeno.fm/xmyroy1iu80uv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/xmyroy1iu80uv"
+      ]
+    },
+    "languages": [
+      "fra",
+      "hat"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q12LYeuzw2YmiM",
@@ -265,24 +370,36 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ht",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QAi4NQY4JIMPLB",
     "name": "RFI Monde",
-    "stream_urls": [
-      "https://rfimonde-96k.ice.infomaniak.ch/rfimonde-96k.mp3"
+    "sources": {
+      "streams": [
+        "https://rfimonde-96k.ice.infomaniak.ch/rfimonde-96k.mp3"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XwkGK4gitksH73",
     "name": "Scoop FM 107.7",
-    "stream_urls": [
-      "https://studio.sitegenial.com/8006/stream"
+    "sources": {
+      "streams": [
+        "https://studio.sitegenial.com/8006/stream"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "ht",
-    "languages": []
+    "isGeoBlocked": false
   }
 ]

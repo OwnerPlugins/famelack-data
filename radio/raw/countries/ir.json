@@ -10,7 +10,9 @@
     "languages": [
       "eng",
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DnGEHS5dRg4ew5",
@@ -31,13 +33,15 @@
     "name": "Iran International",
     "sources": {
       "streams": [
-        "https://stream.radiojar.com/iintl_c",
-        "https://radio.iraninternational.app/iintl_c"
+        "https://radio.iraninternational.app/iintl_c",
+        "https://stream.radiojar.com/iintl_c"
       ]
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G33RIRkfefORQx",
@@ -48,19 +52,6 @@
       ]
     },
     "languages": [
-      "fas"
-    ]
-  },
-  {
-    "nanoid": "9J83okK6IWTImV",
-    "name": "IRIB Radio Talavat",
-    "sources": {
-      "streams": [
-        "https://s2.cdn3.iranseda.ir/liveedge/radio-talavat/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
       "fas"
     ],
     "country": "ir",
@@ -76,7 +67,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "00VkYiggT84v9c",
@@ -88,7 +81,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "75ptiFq69DNkUF",
@@ -100,7 +95,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2l1pY4L3GdYCU1",
@@ -112,7 +109,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dsE44jzNBzSuVD",
@@ -124,7 +123,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4dXXAMz0aZTbDh",
@@ -136,19 +137,24 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MpUtg7EdhEDJXC",
     "name": "Radio Simorgh",
-    "stream_urls": [
-      "https://stream.zeno.fm/jl8n7thgcdftv",
-      "https://stream.zeno.fm/9svfnobkrxrvv"
-    ],
-    "country": "ir",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/9svfnobkrxrvv",
+        "https://stream.zeno.fm/jl8n7thgcdftv"
+      ]
+    },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "atnNDDJqSZHz2n",
@@ -160,7 +166,9 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XB9ZY25FkmHoMK",
@@ -172,6 +180,8 @@
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
   }
 ]

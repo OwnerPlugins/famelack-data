@@ -87,6 +87,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "xk5yIuyyO46fZW",
+    "name": "24 Horas",
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OR5Sc38TWBS2JN",
     "name": "A Punt",
     "sources": {
@@ -138,7 +152,7 @@
         "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vjRNYL_QEEA"
+        "https://www.youtube-nocookie.com/embed/HRGr6hykS14"
       ]
     },
     "languages": [
@@ -178,10 +192,11 @@
   {
     "nanoid": "Qfv5oZJyTVO7ql",
     "name": "Clan Internacional",
-    "stream_urls": [
-      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -203,13 +218,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qrNDt0itJuOiuA",
+    "nanoid": "h9xUZ9qtOT3ejC",
     "name": "El 33",
-    "stream_urls": [
-      "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
-      "https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://directes-tv-cat.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+        "https://directes-tv-cat.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
+      ]
+    },
     "languages": [
       "cat"
     ],
@@ -217,18 +233,19 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "kNGlVwY9GvBOjR",
-    "name": "Esport3",
-    "stream_urls": [
-      "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "pILTgjKOONeKEW",
+    "name": "El 33 Originals",
+    "sources": {
+      "streams": [
+        "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+        "https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
+      ]
+    },
     "languages": [
       "cat"
     ],
     "country": "es",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cF058Sx0L9pwW3",
@@ -246,15 +263,29 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "cF058Sx0L9pwW3",
-    "name": "Esport3",
-    "stream_urls": [
-      "https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "https://directes-tv-cat.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "UwOjLzXnioCc12",
+    "name": "ETB 1",
+    "sources": {
+      "streams": [
+        "https://cdn1.etbon.eus/etb1/index.m3u8"
+      ]
+    },
     "languages": [
-      "cat"
+      "eus"
+    ],
+    "country": "es",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "Z9Fl1El6fiaKQC",
+    "name": "ETB 2",
+    "sources": {
+      "streams": [
+        "https://cdn1.etbon.eus/etb2/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": true
@@ -317,30 +348,19 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "254O8QVRoi3Ec6",
-    "name": "La 2",
-    "stream_urls": [
-      "https://ztnr.rtve.es/ztnr/1688885.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "pIMH6WPwb6VNHf",
+    "name": "SX3",
+    "sources": {
+      "streams": [
+        "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
+        "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8"
+      ]
+    },
     "languages": [
-      "spa"
+      "cat"
     ],
     "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MtvAPbtuZZyeOW",
-    "name": "La 2 Canarias",
-    "stream_urls": [
-      "https://ztnr.rtve.es/ztnr/5468585.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "HhUtzRJjCR6lUu",

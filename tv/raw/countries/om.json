@@ -31,11 +31,12 @@
   {
     "nanoid": "qSQscGfm4RMVJ1",
     "name": "Oman TV",
-    "stream_urls": [
-      "https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8",
-      "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],

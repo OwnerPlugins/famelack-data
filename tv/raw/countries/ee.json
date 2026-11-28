@@ -70,12 +70,57 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "FYDzTh0N4duFas",
+    "name": "ETV",
+    "sources": {
+      "streams": [
+        "https://sb.err.ee/live/etv.m3u8"
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "w1TyAWzZva88k1",
+    "name": "ETV 2",
+    "sources": {
+      "streams": [
+        "https://sb.err.ee/live/etv2.m3u8"
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g3tSCZ3A6RSOUd",
+    "name": "ETV+",
+    "sources": {
+      "streams": [
+        "https://sb.err.ee/live/etvpluss.m3u8"
+      ]
+    },
+    "languages": [
+      "est",
+      "rus"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "SY6JGWv0oWKy6h",
     "name": "Life TV",
-    "stream_urls": [
-      "https://lifetv.bitflip.ee/live/stream1.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://lifetv.bitflip.ee/live/stream1.m3u8",
+        "https://lifetv.bitflip.ee/live/stream1_1/index.m3u8"
+      ]
+    },
     "languages": [
       "rus"
     ],
@@ -97,60 +142,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "r2gF8oZvggcaZG",
-    "name": "Vantage Dance",
+    "nanoid": "ET5aXCpL16C7nE",
+    "name": "Taevas TV7",
     "sources": {
       "streams": [
-        "https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8"
+        "https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "est"
     ],
     "country": "ee",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KFaKfUjRuHlz4N",
-    "name": "Vantage Music",
-    "sources": {
-      "streams": [
-        "https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8",
-        "https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8",
-        "https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ee",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "6GLl0eCnvKpLx9",
-    "name": "Vantage Music UK",
-    "stream_urls": [
-      "https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "ee",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ayJ81MgKRadKk0",
-    "name": "Vantage Rock",
-    "sources": {
-      "streams": [
-        "https://hls.vantagetv.ee/vrock_stream/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ee",
-    "isGeoBlocked": true
   }
 ]

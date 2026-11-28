@@ -1,42 +1,14 @@
 [
   {
-    "nanoid": "BQggbJ446aTHBa",
-    "name": "4 Afghanistan",
-    "stream_urls": [
-      "https://4afghls.persiana.live/hls/stream.m3u8",
-      "https://4afghls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "svGY8beXjWs2oE",
+    "name": "6ter",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "prd",
-      "pus"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Iqtr57Efzru1VH",
-    "name": "4 Music",
-    "stream_urls": [
-      "https://musichls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "NlGmVQfm7AEuIn",
-    "name": "4Kurd",
-    "stream_urls": [
-      "https://4kuhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas",
-      "kur"
+      "fra"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -47,6 +19,34 @@
     "sources": {
       "streams": [
         "https://live-20minutestv.digiteka.com/1961167769/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AMeDIN6ZalOnOD",
+    "name": "AB1",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AlRpkiRABso6U6",
+    "name": "Action",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -112,14 +112,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "T8F8msAqpFqWfG",
+    "nanoid": "Gmuy6SpwOogHJz",
     "name": "Africanews English",
-    "stream_urls": [
-      "https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/NQjabLGdP5g"
-    ],
+    "sources": {
+      "streams": [
+        "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
+        "https://mumbai-edge.smartplaytv.in/AfricaNews/index.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/NQjabLGdP5g"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -169,11 +172,55 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MV7j6dHcEiwyvr",
-    "name": "Antenne Reunion",
+    "nanoid": "sqyRj6w6s9a5QQ",
+    "name": "Animaux",
     "sources": {
       "streams": [
-        "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VMCmeG0FLaHmw1",
+    "name": "arte",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
+        "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "JnFnH1wjym57lB",
+    "name": "Automoto la chaine",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
+      "tur"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SFsrKozwjoLj8R",
+    "name": "B SMART",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/L_v2sHkaPco"
       ]
     },
     "languages": [
@@ -185,11 +232,14 @@
   {
     "nanoid": "cGjSaev20uBBta",
     "name": "Banijay Mr Bean Animé",
-    "stream_urls": [
-      "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -201,7 +251,9 @@
         "https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -213,7 +265,122 @@
         "https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZtRuovvoPbor1F",
+    "name": "BFM Alsace",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D2NSPfcewUnhFP",
+    "name": "BFM Business",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE",
+        "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DDHvr3WgGOizR0",
+    "name": "BFM Cote d'Azur",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zkM4VXMgzSDMPu",
+    "name": "BFM DICI Alpes du Sud",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QtM3ILpKuNXe1a",
+    "name": "BFM DICI Haute-Provence",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WucjCDNL3FGULj",
+    "name": "BFM Grand Lille",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KVXvrmoKjSKBbq",
+    "name": "BFM Grand Littoral",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "em6QeVMfYDr0B0",
+    "name": "BFM Grands Reportages",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -224,6 +391,78 @@
       "streams": [
         "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE",
         "https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c1JGnuOB8pCEI9",
+    "name": "BFM Marseille",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cUhHOnv9aj6JeQ",
+    "name": "BFM Normandie",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oMWoXuzyayZcUr",
+    "name": "BFM Tech & Co",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "su9d0YBQVTBx5Z",
+    "name": "BFM TV",
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE",
+        "https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9Y7R2SqI8bBKlS",
+    "name": "BFM Var",
+    "sources": {
+      "streams": [
+        "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE"
       ]
     },
     "languages": [
@@ -262,6 +501,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "e6zUF4j3Utw6KG",
+    "name": "C Star",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "bOhMEpvHNwuNr8",
     "name": "Caillou",
     "sources": {
@@ -276,25 +529,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "LKw5dooNM64sYJ",
-    "name": "Canal 32",
+    "nanoid": "tiXtRLicL19CEx",
+    "name": "Cannes Lerins TV",
     "sources": {
       "streams": [
-        "https://event.vedge.infomaniak.com/livecast/ik:canal32_4/manifest.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Rao826EJExOvWU",
-    "name": "Canal J",
-    "sources": {
-      "streams": [
-        "https://41.205.77.102/CANALJ/index.m3u8"
+        "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8"
       ]
     },
     "languages": [
@@ -313,6 +552,23 @@
     },
     "languages": [
       "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SyDvJ95qRIEQ4K",
+    "name": "Chasse & Peche",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "fra",
+      "rus",
+      "tur"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -346,6 +602,49 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "NpadzRZ0giqp6N",
+    "name": "CNews",
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "qYSMSKqnZIIWoO",
+    "name": "Comedy Central",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DS99eDY5bUGp15",
+    "name": "Crime District",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4TFbQdQIR6USV5",
     "name": "DBM TV",
     "sources": {
@@ -367,7 +666,9 @@
         "https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -462,6 +763,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "a08lgTdLkTtCWW",
+    "name": "Eurosport 1 France",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pj8Cu8HZKsbPpj",
+    "name": "Eurosport 2 France",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "obM4Ta9tHLJdKA",
     "name": "Evandis Gospel TV",
     "sources": {
@@ -511,7 +840,9 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -523,7 +854,9 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -535,7 +868,9 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883083"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -547,7 +882,9 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -559,62 +896,113 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "kUPfKpGmxXWYT4",
-    "name": "France 24",
-    "stream_urls": [
-      "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8",
-      "https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8",
-      "https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8",
-      "https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8",
-      "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
-      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
-      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8",
-      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_900.m3u8",
-      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8",
-      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8",
-      "https://liveh12.vtvprime.vn/hls/FRANCE24/03.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/l8PMl7tUDIE"
-    ],
+    "nanoid": "DMMYPqh1G7X36E",
+    "name": "France 2",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "ara",
-      "eng",
-      "fra",
-      "spa"
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WVnPxYrlL5L2g0",
+    "name": "France 3 Cote d'Azur",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b65bQWE2gboaEl",
+    "name": "France 3 National",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x4BIIx4CJ3TF95",
+    "name": "France 4",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BHz2nmyP4OPXlU",
+    "name": "France 5",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S9vpRWeeHUeMAA",
+    "name": "France 24 Arabic",
+    "sources": {
+      "streams": [
+        "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8",
+        "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8",
+        "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oTQxI54nBGEd6Z",
+    "name": "France 24 English",
+    "sources": {
+      "streams": [
+        "https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8",
+        "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+        "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/HvZt-nh9sGg"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -646,7 +1034,28 @@
         "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4CWVkfpOd7mDjB",
+    "name": "France 24 French",
+    "sources": {
+      "streams": [
+        "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+        "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
+        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/a47ckXKZjxI"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -654,6 +1063,9 @@
     "nanoid": "H49EeQ4bvodyQ7",
     "name": "Franceinfo",
     "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/NG7ZX42nZKc"
       ]
@@ -679,11 +1091,39 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OgCZtD8wAAsw56",
-    "name": "HANDICAP TV",
+    "nanoid": "NXr5JJCUZWuMub",
+    "name": "Generations TV",
     "sources": {
       "streams": [
-        "https://srv.webtvmanager.fr:3697/stream/play.m3u8"
+        "https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BHktLaXb4NGD72",
+    "name": "Gong",
+    "sources": {
+      "streams": [
+        "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OXrSvXG0IZZsyw",
+    "name": "Gulli",
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -698,6 +1138,20 @@
     "sources": {
       "streams": [
         "https://srv.webtvmanager.fr:3697/stream/play.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qy7biBh2F9TZO6",
+    "name": "Histoire TV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -714,7 +1168,23 @@
         "https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Grm4rZFIs5yHyN",
+    "name": "ILTV",
+    "sources": {
+      "streams": [
+        "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -733,19 +1203,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GgL7dKNGFEId1k",
-    "name": "Iran Nama",
-    "stream_urls": [
-      "https://iran613hls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qu8fNM6wQkTJJ8",
     "name": "ITV Un Village Français",
     "sources": {
@@ -753,7 +1210,9 @@
         "https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -762,7 +1221,22 @@
     "name": "L'Equipe",
     "sources": {
       "streams": [
-        "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8"
+        "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Usy4T1oPrjqvlr",
+    "name": "LCI",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -776,6 +1250,7 @@
     "name": "LCP",
     "sources": {
       "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8",
         "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8"
       ]
     },
@@ -808,7 +1283,9 @@
         "https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -820,7 +1297,9 @@
         "https://amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdelatvrealite-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -832,7 +1311,9 @@
         "https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -844,17 +1325,6 @@
         "https://amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv/playlist/amg02393-awpg-lessecretsdenosregions-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rOt2GRHARiewoL",
-    "name": "Littoral FM TV",
-    "stream_urls": [
-      "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "fra"
     ],
@@ -864,10 +1334,11 @@
   {
     "nanoid": "fZyKRU2kHKETIx",
     "name": "Lou!",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/JgbG_q1WtP8"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/YSJCJ__kKgo"
+      ]
+    },
     "languages": [
       "fra"
     ],
@@ -875,11 +1346,81 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5oNNwRbeufUj8K",
-    "name": "Monte Carlo Digital Television",
+    "nanoid": "ah6i9XG9UQU47N",
+    "name": "M6",
     "sources": {
       "streams": [
-        "https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8"
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0M7xmXUsMBfaoK",
+    "name": "M6 Music",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vMgWGkw75a08Mt",
+    "name": "Mangas",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tZGs9rIPSzUbKH",
+    "name": "Maurienne TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/5ARTNKq49WY"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nx3JzTzrNYk3dh",
+    "name": "Melody",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BMUX82mxnWd5Ru",
+    "name": "Mezzo",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/Mezzo/index.m3u8"
       ]
     },
     "languages": [
@@ -893,7 +1434,7 @@
     "name": "Mosaïk Cristal",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4u1JWH05H64"
+        "https://www.youtube-nocookie.com/embed/vjO9KNFrfdw"
       ]
     },
     "languages": [
@@ -910,7 +1451,23 @@
         "https://rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakutenAA-fastmedia-motuslachaine-rakuten/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CpZZCNRPTXaipO",
+    "name": "MTV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -922,7 +1479,9 @@
         "https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -931,7 +1490,7 @@
     "name": "MyZen TV",
     "sources": {
       "streams": [
-        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -946,13 +1505,72 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "9skZE5NCmBDvbB",
-    "name": "Nature Time France",
-    "stream_urls": [
-      "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8"
+    "nanoid": "SbCVyIRCGshv9Z",
+    "name": "Nature Time",
+    "sources": {
+      "streams": [
+        "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
-    "youtube_urls": [],
-    "languages": [],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Rnin2I584VXva5",
+    "name": "Nickelodeon",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L4ZFZP7ttfYScY",
+    "name": "Nickelodeon Junior",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Uf5MZTNANqgUUi",
+    "name": "Nicktoons",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kTuIaBZvnaLqV1",
+    "name": "NOVO19",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -961,7 +1579,7 @@
     "name": "OGGY",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pxmIY1oPW6w"
+        "https://www.youtube-nocookie.com/embed/IEYoMSDOiaA"
       ]
     },
     "languages": [
@@ -985,102 +1603,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uBePy3wp59U5KQ",
-    "name": "Persiana Cinema",
-    "stream_urls": [
-      "https://cinehls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rD66Oim1zZv8fD",
-    "name": "Persiana Comedy",
-    "stream_urls": [
-      "https://comedyhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JGg2rFfUUHYtg9",
-    "name": "Persiana Docs",
-    "stream_urls": [
-      "https://scihls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5j0y9VV2S7iUDo",
-    "name": "Persiana Family",
-    "stream_urls": [
-      "https://familyhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4R8avfl25GTImU",
-    "name": "Persiana Fight",
-    "stream_urls": [
-      "https://fighthls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "B1U2GUqPDMNDTF",
-    "name": "Persiana Folk",
-    "stream_urls": [
-      "https://sonhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "uPEIrA2cPEvQW9",
-    "name": "Persiana Iranian",
-    "stream_urls": [
-      "https://irhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EXvskphL1UFUHC",
-    "name": "Persiana Junior",
+    "nanoid": "ob7l4YVLO2YOhX",
+    "name": "Paris Premiere",
     "sources": {
       "streams": [
-        "https://junhls.persiana.live/hls/stream.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qa2TkurpEPA9Uh",
+    "name": "Persiana China",
+    "sources": {
+      "streams": [
+        "https://chinahls.persiana.live/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -1090,41 +1631,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6Bhtf9J05J5UhT",
-    "name": "Persiana Korea",
-    "stream_urls": [
-      "https://korhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas",
-      "kor"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7PMZ6t6t8ns7mp",
-    "name": "Persiana Latino",
-    "stream_urls": [
-      "https://latinohls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas",
-      "spa"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vRZkwBTMbPAvOm",
-    "name": "Persiana Medical",
-    "stream_urls": [
-      "https://phd2hls.persiana.live/hls/stream.m3u8",
-      "https://tfnhls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "oZsxPrEzz4rgql",
+    "name": "Persiana Music",
+    "sources": {
+      "streams": [
+        "https://musichls.persiana.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -1132,12 +1645,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "odbTAV6ttz1zzI",
-    "name": "Persiana Nostalgia",
-    "stream_urls": [
-      "https://noshls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "NzExxCJopnh2RO",
+    "name": "Persiana Podcast",
+    "sources": {
+      "streams": [
+        "https://podhls.persiana.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -1145,12 +1659,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2JHawHHot0z5wU",
-    "name": "Persiana Plus",
-    "stream_urls": [
-      "https://euhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "YtM6FfHGe1sGb4",
+    "name": "Persiana SetMix",
+    "sources": {
+      "streams": [
+        "https://setmixhls.persiana.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -1158,55 +1673,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "kA1hesNyoEPp4H",
-    "name": "Persiana Series",
-    "stream_urls": [
-      "https://onehls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "5PUbpFZXErBkAG",
+    "name": "Persiana Voyage",
+    "sources": {
+      "streams": [
+        "https://voyhls.persiana.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7LcHaMDpOJVzWM",
-    "name": "Persiana Teen",
-    "stream_urls": [
-      "https://kphls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5msM6foGDOq3Uf",
-    "name": "Persiana Travel",
-    "stream_urls": [
-      "https://mardomhls.wns.live/hls/stream.m3u8",
-      "https://ptravelhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ORrsSA6EuT5G2P",
-    "name": "Persiana Turkiye",
-    "stream_urls": [
-      "https://turkhls.persiana.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas",
-      "tur"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -1226,6 +1701,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6yK7rD2LKikhPv",
+    "name": "Puissance TV",
+    "sources": {
+      "streams": [
+        "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GBee4ruMbEkHYx",
     "name": "Qui Veut Gagner Des Millions La Chaîne",
     "sources": {
@@ -1233,7 +1722,9 @@
         "https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -1255,38 +1746,17 @@
   {
     "nanoid": "PGDjufEBywGkq1",
     "name": "Qwest TV Jazz & Beyond",
-    "stream_urls": [
-      "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8",
+        "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
     "country": "fr",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "phice2bsfFKDLs",
-    "name": "Rakuten TV Séries Crime",
-    "stream_urls": [
-      "https://1ffd245e4d30495e9b006502a155479e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6214/master.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dK7Tr0arpe0iTb",
-    "name": "Rakuten TV Top Films France",
-    "sources": {
-      "streams": [
-        "https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8"
-      ]
-    },
-    "languages": [],
-    "country": "fr",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "K1cCEN7WNbjDun",
@@ -1296,16 +1766,22 @@
         "https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
   {
     "nanoid": "fsqc3tbNlosErK",
     "name": "RFI",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/XtwNWKkOc-w"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/OAoLGxrlBPY"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -1315,6 +1791,7 @@
     "name": "RMC Decouverte",
     "sources": {
       "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8",
         "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8"
       ]
     },
@@ -1329,6 +1806,7 @@
     "name": "RMC Life",
     "sources": {
       "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8",
         "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8"
       ]
     },
@@ -1343,7 +1821,8 @@
     "name": "RMC Story",
     "sources": {
       "streams": [
-        "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8"
+        "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8",
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1368,6 +1847,21 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "Y81dwdN6U6jLTj",
+    "name": "Science & Vie TV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
+      "tur"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "neBVvLlUGu8wG8",
     "name": "ScreamIN",
     "sources": {
@@ -1382,11 +1876,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "HxDRtI7qB3nKcF",
+    "name": "Serie Club",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "e2QKMdwgfK4Vxo",
     "name": "Simon Super Lapin",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/O_lDHikFUoY"
+        "https://www.youtube-nocookie.com/embed/wiwRy5bsEhI"
       ]
     },
     "languages": [
@@ -1458,10 +1966,39 @@
   {
     "nanoid": "PNF9zodERQr3Zm",
     "name": "SQOOL TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/PL8Aol-Sxmc"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/9KylB59Z4is"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "udLn1zDTD0OKwz",
+    "name": "T18",
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DIQj5GvQgI2CXv",
+    "name": "Tebeo TV",
+    "sources": {
+      "streams": [
+        "https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8"
+      ]
+    },
     "languages": [
       "fra"
     ],
@@ -1483,6 +2020,63 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "0vj7h7luvbbLt2",
+    "name": "Teva",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cvs2ilPo1TRIwQ",
+    "name": "TF1",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SGCez0VJRFjGUW",
+    "name": "TF1 Series Films",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xr9GORhfEbIqas",
+    "name": "TFX",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "LPPYKgzOw76HUC",
     "name": "The '80s Guy: Darksynth FM",
     "sources": {
@@ -1495,6 +2089,20 @@
     ],
     "country": "fr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OwRjemCVXEtTBy",
+    "name": "TMC",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "lyqsis1AvWCgnl",
@@ -1511,40 +2119,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iznqZt4QDsmnlv",
-    "name": "Trace Africa",
+    "nanoid": "qvCfeLbkgMYghi",
+    "name": "Toute l'Histoire",
     "sources": {
       "streams": [
-        "https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mWE4kH6ibcq6b4",
-    "name": "Trace Afrikora",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0NnzYHacRaT04R",
-    "name": "Trace Ayiti",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1556,10 +2135,12 @@
   {
     "nanoid": "URBHUsZAHdGmEN",
     "name": "Trace Brazuca",
-    "stream_urls": [
-      "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8",
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
+      ]
+    },
     "languages": [
       "por"
     ],
@@ -1567,98 +2148,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "yLCxHzKZ8frJd2",
-    "name": "Trace Caribbean",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "70sX04jX14d4dB",
-    "name": "Trace Gospel",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Y4qPq23OdBqrZm",
-    "name": "Trace Gospel Nigeria and East Africa",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qlnlzIINox50mW",
-    "name": "Trace Gospel Southern Africa",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Y5SbJctYBPjs3D",
-    "name": "Trace Jama",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GOL0LeAC5fNTzD",
-    "name": "Trace Kitoko",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "RcxxzdMu6ZS2Ab",
     "name": "Trace Latina",
-    "stream_urls": [
-      "https://amg01131-tracetv-amg01131c3-stirr-us-4391.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8",
-      "https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg01131-tracetv-amg01131c3-stirr-us-4391.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8"
+      ]
+    },
     "languages": [
       "fra"
     ],
@@ -1668,11 +2166,13 @@
   {
     "nanoid": "8sJgzboMg4ThSQ",
     "name": "Trace Sport Stars",
-    "stream_urls": [
-      "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8",
-      "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8",
+        "https://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8",
+        "https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8"
+      ]
+    },
     "languages": [
       "eng",
       "fra"
@@ -1683,18 +2183,13 @@
   {
     "nanoid": "wIUeNDlNNSx9pm",
     "name": "Trace Urban",
-    "stream_urls": [
-      "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8",
-      "https://amg01131-tracetv-amg01131c1-stirr-us-4393.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8",
-      "https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8",
-      "https://amg01131-tracetv-traceurbanse-samsungse-ov22d.amagi.tv/playlist/amg01131-tracetv-traceurbanse-samsungse/playlist.m3u8",
-      "https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8",
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8",
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurbanit-samsungit/playlist.m3u8",
-      "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8",
+        "https://amg01131-tracetv-amg01131c1-stirr-us-4393.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng",
       "fra",
@@ -1704,67 +2199,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "eNC1h7N1CurUSa",
-    "name": "Trace Urban Africa Franco",
+    "nanoid": "uNiW23bNJSGJKa",
+    "name": "TV Breizh",
     "sources": {
       "streams": [
-        "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ikUOfTTqyRQA06",
-    "name": "Trace Urban Caribbean and Indian Ocean",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jXgccKBeTddkaK",
-    "name": "Trace Urban International",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4aWG7gXKEliA0U",
-    "name": "Trace Urban Southern Africa",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZPDEacVJIZ5Ext",
-    "name": "Trace Vanilla Islands",
-    "sources": {
-      "streams": [
-        "https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1816,11 +2255,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zN9p9PFYpIjE0W",
-    "name": "TV5Monde Europe",
+    "nanoid": "aHSXUJgDox9xlI",
+    "name": "TV5Monde France Belgium Switzerland Monaco",
     "sources": {
       "streams": [
-        "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8"
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "lyjTEIg00rkbLM",
+    "name": "TV5Monde Info",
+    "sources": {
+      "streams": [
+        "https://tvf-tvfm.otteravision.com/tvf/tvfm/tvfm_720.m3u8"
       ]
     },
     "languages": [
@@ -1844,6 +2297,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZHLUtVVbMDHZnf",
+    "name": "Ushuaia TV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Aza21fcjQwmAgZ",
     "name": "Vevo Hip-Hop et RnB",
     "sources": {
@@ -1851,7 +2318,10 @@
         "https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng",
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -1898,6 +2368,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5bJwOX7I30jGk6",
+    "name": "W9",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "8MY8QweXbIf30Y",
     "name": "Wasabi la chaîne anime",
     "sources": {
@@ -1905,7 +2389,9 @@
         "https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -1917,7 +2403,9 @@
         "https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fra"
+    ],
     "country": "fr",
     "isGeoBlocked": false
   },
@@ -1942,7 +2430,7 @@
     "name": "Zig & Sharko",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hWDQZeOraxs"
+        "https://www.youtube-nocookie.com/embed/1BhtFX8qMs0"
       ]
     },
     "languages": [

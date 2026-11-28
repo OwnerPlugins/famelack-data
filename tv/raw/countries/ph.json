@@ -55,20 +55,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "xO426KlalATtSy",
-    "name": "Dream TV Philippines",
-    "sources": {
-      "streams": [
-        "https://dreamtvph.itunerworldwide.workers.dev/master.live.m3u8"
-      ]
-    },
-    "languages": [
-      "tgl"
-    ],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "KutUbScYEcqvqz",
     "name": "Durian TV",
     "sources": {
@@ -85,10 +71,11 @@
   {
     "nanoid": "k1le9DNzsDpeDQ",
     "name": "DZRH News TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/6Nyc4xIUraQ"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/VzS75VuvLxs"
+      ]
+    },
     "languages": [
       "tgl"
     ],
@@ -96,13 +83,88 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9PIhXT4JQnRopv",
+    "name": "Hope Channel Philippines",
+    "sources": {
+      "streams": [
+        "https://jstre.am/live/jsl:nX5eC7gQvZb.m3u8"
+      ]
+    },
+    "languages": [
+      "ceb",
+      "eng",
+      "fil"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5ylmup4ChZMQ5g",
+    "name": "Hype TV",
+    "sources": {
+      "streams": [
+        "https://hypetvphbydtmmbs.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VsGOkYCrhM3lob",
+    "name": "INC Radio",
+    "sources": {
+      "streams": [
+        "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "tgl"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4kmi2bWEnJ5k7S",
+    "name": "INC TV",
+    "sources": {
+      "streams": [
+        "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "681XV5aGJin4Gd",
+    "name": "INTRAVEL Philippines",
+    "sources": {
+      "streams": [
+        "https://amg00861-amg00861c10-firetv-us-4726.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c22-stirr-us-8773.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "50fISDUbgXCYss",
     "name": "Living Asia Channel",
-    "stream_urls": [
-      "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
-      "https://streams.comclark.com/pknsd/lac/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng",
       "tgl"
@@ -150,6 +212,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XhRYQd0hvLulVb",
+    "name": "SDTV Network",
+    "sources": {
+      "streams": [
+        "https://sdtvnetworkph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl"
     ],
     "country": "ph",
     "isGeoBlocked": false
@@ -211,18 +287,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iy4DzSWvO3GYHT",
-    "name": "Teleradyo Serbisyo",
+    "nanoid": "rMoRf8GmgTzF1C",
+    "name": "TAP Sports",
     "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/rJUDQ0g81zc"
+      "streams": [
+        "https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8"
       ]
     },
     "languages": [
-      "tgl"
+      "eng"
     ],
     "country": "ph",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "hMNBoVmzvLJ9tI",

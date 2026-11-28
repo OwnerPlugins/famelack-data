@@ -9,7 +9,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kVOTrP4OlLBL2U",
@@ -21,18 +23,9 @@
     },
     "languages": [
       "ara"
-    ]
-  },
-  {
-    "nanoid": "PHpeHXyz1eAWgE",
-    "name": "Anghamy",
-    "stream_urls": [
-      "https://radio.avazfarsi.com:8010/radio.mp3"
     ],
     "country": "lb",
-    "languages": [
-      "ara"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PHpeHXyz1eAWgE",
@@ -53,7 +46,7 @@
     "name": "Beirut Nights",
     "sources": {
       "streams": [
-        "https://beirutnights.com/live.m3u"
+        "https://byblosnights.com:8443/relay"
       ]
     },
     "languages": [
@@ -74,7 +67,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SneFsDOFPTeF2f",
@@ -86,18 +81,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "jiBElfeGiDk8tc",
-    "name": "Jabal Lebnan Radio",
-    "stream_urls": [
-      "https://streaming.nrjaudio.fm/ousra9m4z85f"
     ],
     "country": "lb",
-    "languages": [
-      "ara"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jiBElfeGiDk8tc",
@@ -122,10 +108,12 @@
       ]
     },
     "languages": [
-      "eng",
       "ara",
+      "eng",
       "fra"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yyLGbMPUADY3pO",
@@ -138,19 +126,23 @@
     "languages": [
       "eng",
       "fra"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "QwgBH6GgOnzYSL",
-    "name": "Radio Albachaer",
+    "nanoid": "ugLRAeM1N9y868",
+    "name": "One FM",
     "sources": {
       "streams": [
-        "https://stream-169.zeno.fm/q3wqw4ahtuhvv"
+        "https://hms.pfs.gdn/v1/broadcast/onefmaudio/playlist.m3u8"
       ]
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QwgBH6GgOnzYSL",
@@ -176,20 +168,24 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hi1IsLlCwFTpaF",
     "name": "Radio Fairouziat",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/9vrahqqfuuhvv",
-        "https://stream-155.zeno.fm/9vrahqqfuuhvv"
+        "https://stream-155.zeno.fm/9vrahqqfuuhvv",
+        "https://stream.zeno.fm/9vrahqqfuuhvv"
       ]
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i3Gl9jEnsGRxGK",
@@ -201,7 +197,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CZrJOdrkNbNJpw",
@@ -213,7 +211,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HiIq9ehZW9eJj6",
@@ -225,7 +225,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XGiJfaMy37UBcN",
@@ -237,7 +239,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eOUh3M7HRsRE8T",
@@ -249,7 +253,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oAQnuxxAjQyWbo",
@@ -261,7 +267,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8VZNMiiLIwcAcW",
@@ -273,7 +281,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1pXX8XekoWk5Jw",
@@ -285,19 +295,23 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YHHWPV1P09z9Lu",
     "name": "Sawt El Ghad",
-    "stream_urls": [
-      "https://l3.itworkscdn.net/itwaudio/9030/stream",
-      "https://l3.itworkscdn.net/itwaudio/9030/stream/"
-    ],
-    "country": "lb",
+    "sources": {
+      "streams": [
+        "https://l3.itworkscdn.net/itwaudio/9030/stream"
+      ]
+    },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E2KSG3ePqhzOyd",
@@ -309,7 +323,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jykaeZy07Y8qBR",
@@ -322,19 +338,9 @@
     "languages": [
       "ara",
       "eng"
-    ]
-  },
-  {
-    "nanoid": "jykaeZy07Y8qBR",
-    "name": "Virgin Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/dwxw3p9vea0uv"
     ],
     "country": "lb",
-    "languages": [
-      "ara",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JL3oDUNXkY7SOm",
@@ -375,7 +381,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xEKdJ8OTzunaKr",
@@ -387,6 +395,8 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
   }
 ]

@@ -1,17 +1,78 @@
 [
   {
+    "nanoid": "TVn1U5T7v4zMLi",
+    "name": "A Haber Radyo",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/ahaberradyo/chunklist.m3u8",
+        "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kTr1NE22Zm8NZE",
+    "name": "A Para Radyo",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Evbh04klEcsMZz",
+    "name": "A Spor Radyo",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8",
+        "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "e6CKir7XvKvdBj",
     "name": "AFN Incirlik 107.1 FM",
     "sources": {
       "streams": [
-        "https://21633.live.streamtheworld.com/AFNE_ICK_SC",
-        "https://25503.live.streamtheworld.com/AFNE_ICK_SC",
+        "https://25443.live.streamtheworld.com/AFNE_ICK_SC",
+        "https://25703.live.streamtheworld.com/AFNE_ICK_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MWAdnxtOov8TJl",
+    "name": "Akra Radyo",
+    "sources": {
+      "streams": [
+        "https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8",
+        "https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m3jr5v4OZEAA0X",
@@ -29,26 +90,31 @@
   },
   {
     "nanoid": "kf6jB0W2ZfgBHo",
-    "name": "Alem FM",
-    "stream_urls": [
-      "https://edge1.radyotvonline.net/shoutcast/play/alemfm"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "fnU5Z9pKigs2p3",
-    "name": "Andromeda Radio",
+    "name": "Alem FM 89.3",
     "sources": {
       "streams": [
-        "https://radyo1.radyo-dinle.tc/andromedaradio/stream"
+        "https://turkmedya.radyotvonline.net/alemfmaac"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "I3TEtIqp66DhPy",
+    "name": "Altın Şarkılar",
+    "sources": {
+      "streams": [
+        "https://moondigitalmaster.radyotvonline.net/altinsarkilar/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "quFMlP56wAdr2M",
@@ -60,7 +126,51 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DgeeV8r9XZasWg",
+    "name": "Arabesk FM",
+    "sources": {
+      "streams": [
+        "https://yayin.arabeskfm.biz:8042/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xKpXWu91YEu3NO",
+    "name": "Arabeskin Merkezi FM 102.1",
+    "sources": {
+      "streams": [
+        "https://canli.arabeskinmerkezi.com:9180/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QWDkbS492ZZj79",
+    "name": "Aşk FM",
+    "sources": {
+      "streams": [
+        "https://stream.netradyom.com/radio/8000/radio.mp3"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "B8CRdN3SDH4jnn",
@@ -72,7 +182,9 @@
     },
     "languages": [
       "kur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b892vZbmYxDArd",
@@ -85,31 +197,53 @@
     "languages": [
       "kur",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GM3sLZj5SrmfIW",
     "name": "Baba Radyo",
-    "stream_urls": [
-      "https://officialbabaradyo.radyotvonline.net/babaofficial"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://officialbabaradyo.radyotvonline.net/babaofficial",
+        "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Edav4i9Aoo0p1a",
+    "name": "Babyland Radio",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h3EiaLEoYarVn7",
     "name": "Bayram FM",
     "sources": {
       "streams": [
-        "https://sslyayin.netyayin.net/3442/stream/;stream.mp3",
-        "https://sslyayin.netyayin.net:10962/320.mp3"
+        "https://sslyayin.netyayin.net:10962/320.mp3",
+        "https://sslyayin.netyayin.net/3442/stream/;stream.mp3"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gwh1mLoQfIan1Q",
@@ -121,7 +255,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7G3ONCQiyKXI3g",
@@ -203,7 +339,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PTShT5B6ljIhCB",
@@ -215,7 +353,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e8mZihDU459afy",
@@ -227,19 +367,37 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "X0Cig9GwX86QUe",
-    "name": "Dadaş FM",
+    "nanoid": "Zoi8oaxsiplZwf",
+    "name": "Classicland",
     "sources": {
       "streams": [
-        "https://sslyayin.netyayin.net:8084/stream/;stream.mp3"
+        "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "w1DBoNMJsxgGxZ",
+    "name": "CNN Türk Radyo",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X0Cig9GwX86QUe",
@@ -258,26 +416,33 @@
   {
     "nanoid": "6tkL8UKTvwl8fd",
     "name": "Damar Türk FM",
-    "stream_urls": [
-      "https://live.radyositesihazir.com:10997/stream",
-      "https://live.radyositesihazir.com:10997/;"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://live.radyositesihazir.com:10997/;",
+        "https://live.radyositesihazir.com:10997/stream"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D1QI88wQkjq5Ui",
     "name": "Danceland",
-    "stream_urls": [
-      "https://likeradiostream.com/danceland"
+    "sources": {
+      "streams": [
+        "https://likeradiostream.com/danceland",
+        "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "tur"
     ],
     "country": "tr",
-    "languages": [
-      "tur",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9J1hO1o5NjlYV0",
@@ -290,7 +455,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f5pSCLPURmj8zB",
@@ -302,7 +469,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bYhqBnJizbJ3Zy",
@@ -315,7 +484,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h36Kh3HeA1pLji",
@@ -328,7 +499,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BYHpJY908Fiias",
@@ -341,7 +514,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aDe2XyF1RkQzHX",
@@ -354,7 +529,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MD5L3IoDEKJhSI",
@@ -367,7 +544,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d0qzvH6sf4XpQs",
@@ -380,7 +559,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5qYecwJUjV9wpz",
@@ -393,7 +574,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BQQFoyzXKlVTjP",
@@ -406,7 +589,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LxJsn2Bo1WOQDS",
@@ -419,29 +604,95 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gKa4wxif3dh5Dq",
+    "name": "Discoland",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eLbYRchEmbL87h",
+    "name": "Diyanet Kur'an Radyo",
+    "sources": {
+      "streams": [
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qfM3u3Ws57NGUi",
     "name": "Diyanet Radyo",
-    "stream_urls": [
-      "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/mt.m3u8"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/mt.m3u8",
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YhrvbxxteBdr7i",
     "name": "Diyanet Risalet Radyo",
-    "stream_urls": [
-      "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/mt.m3u8"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/mt.m3u8",
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AL5hU6vYFOXus2",
+    "name": "Efsane 4lü",
+    "sources": {
+      "streams": [
+        "https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7FcAm0VkCyMqWI",
+    "name": "Ege Havaları",
+    "sources": {
+      "streams": [
+        "https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ft1g7SJNwWJK0z",
@@ -453,7 +704,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ox3WB9i8uQIHgd",
@@ -465,7 +718,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0aQ5hweYxjUzFd",
@@ -477,20 +732,24 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zFmjFdqpTyJCoF",
     "name": "Erkam Radyo",
     "sources": {
       "streams": [
-        "https://yayin2.canliyayin.org:10910/stream",
-        "https://api-tv5.yayin.com.tr:8002/mp3"
+        "https://api-tv5.yayin.com.tr:8002/mp3",
+        "https://yayin2.canliyayin.org:10910/stream"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ACtZXWXJYQqsPH",
@@ -502,7 +761,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J9AoLqALikgKPK",
@@ -514,18 +775,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0LKcefFGSXViBG",
     "name": "Fakir FM",
-    "stream_urls": [
-      "https://live.radyositesihazir.com/1025/stream/"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://live.radyositesihazir.com/1025/stream"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9yKgJbcX2WMn0b",
@@ -537,7 +803,37 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZrKcT50NLwjvYp",
+    "name": "Genç FM",
+    "sources": {
+      "streams": [
+        "https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "s4luaEDK76uBv6",
+    "name": "Göl Radyo",
+    "sources": {
+      "streams": [
+        "https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WSkj5nnEGmDVDZ",
@@ -549,26 +845,32 @@
     },
     "languages": [
       "kur"
-    ]
-  },
-  {
-    "nanoid": "s4luaEDK76uBv6",
-    "name": "Göl Radyo",
-    "stream_urls": [
-      "https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3"
     ],
     "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5OYGcxecG4QP2A",
+    "name": "Greekland",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8"
+      ]
+    },
     "languages": [
+      "ell",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gnfozPCVcSCMFC",
     "name": "Gundi FM",
     "sources": {
       "streams": [
-        "https://gundifm.ozelip.com:7830/stream",
-        "https://gundifm.ozelip.com:7830/;"
+        "https://gundifm.ozelip.com:7830/;",
+        "https://gundifm.ozelip.com:7830/stream"
       ]
     },
     "languages": [
@@ -588,7 +890,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QTCa1y1GBHmFPN",
@@ -600,7 +904,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1dJeGbHG4NgHSh",
@@ -612,7 +918,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uwKkJmZglS5FfD",
@@ -624,7 +932,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LYRSXPC9xN4T89",
@@ -636,7 +946,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8h0tqJEnOQungA",
@@ -648,7 +960,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TZt2SdApHOJ5cH",
+    "name": "Houseland",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3IGkC68BCxUNxX",
@@ -660,7 +988,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QXSgSDJW6HahW3",
@@ -672,7 +1002,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iMBcmwXbvPELC2",
@@ -684,7 +1016,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XF2CU8QzetrYo6",
@@ -696,18 +1030,38 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qoeRj8L0KWdleL",
     "name": "JoyTürk Rock",
-    "stream_urls": [
-      "https://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac",
+        "https://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oE0DgMRwas9uyT",
+    "name": "Kafa Radyo",
+    "sources": {
+      "streams": [
+        "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XN0rPAY2yRlM8w",
@@ -719,7 +1073,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PjnCNYN7hPecx6",
+    "name": "Karadeniz FM",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zneyvAplooqaPL",
@@ -731,7 +1101,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "l7Z9EfUwvmMPJD",
@@ -743,62 +1115,9 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "J2pNpq3bX8dorD",
-    "name": "Konya İsra FM",
-    "stream_urls": [
-      "https://yayin2.canliyayin.org:8210/;stream"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "YlvTB1ZC8zTzDK",
-    "name": "KralTürk FM",
-    "stream_urls": [
-      "https://live.radyositesihazir.com/8032/stream"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "J4X1DYJBshf4RB",
-    "name": "Kurd1",
-    "stream_urls": [
-      "https://www.radioking.com/play/kurd1-radyo"
-    ],
-    "country": "tr",
-    "languages": [
-      "kur"
-    ]
-  },
-  {
-    "nanoid": "6C5PvMTlwSaOlH",
-    "name": "Köroğlu FM",
-    "stream_urls": [
-      "https://yayin.turkhosted.com:6068/stream"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "ERrsdpjpKJuV3u",
-    "name": "Küpe FM",
-    "stream_urls": [
-      "https://icecast.netmedya.net/kupefm"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "unZP4rYRZiLwH7",
@@ -810,7 +1129,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tFoU2GMqk7Ocfz",
@@ -822,7 +1143,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GyQFd8i6hrO1U4",
@@ -835,7 +1158,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LvAAwRj59VKbE5",
@@ -974,7 +1299,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RMMHhermoIoufB",
@@ -986,7 +1313,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Or6JmUTm9cOUHb",
@@ -998,7 +1327,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EGMUZtufe8vyFs",
@@ -1010,7 +1341,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SSmQ4zmb8nwto5",
@@ -1022,7 +1355,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JFdc4rNcYlub98",
@@ -1035,18 +1370,23 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7JydGQgbZ5ECHE",
     "name": "Loops Radio: Techno",
-    "stream_urls": [
-      "https://ip179.ozelip.com/7688//asistan/stream/"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://ip179.ozelip.com/7688//asistan/stream"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gfLK99rexajvWd",
@@ -1058,7 +1398,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pe6ar3m6YxXk3G",
@@ -1071,7 +1413,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gA1noQ03nQwHS2",
@@ -1083,7 +1427,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cnTcdZ7PfkWq0e",
@@ -1095,7 +1441,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mE8rdon4hiby5B",
@@ -1107,7 +1455,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xh9pmZhUKsnNUl",
@@ -1120,7 +1470,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "idLz4GlTZGIWGb",
@@ -1133,7 +1485,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T3Oj0oQUlF1gff",
@@ -1145,18 +1499,9 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "UtcDULcg8tOKx4",
-    "name": "Mix A Mix FM",
-    "stream_urls": [
-      "https://radyo.yayin.com.tr:5998/stream/1/"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UtcDULcg8tOKx4",
@@ -1182,7 +1527,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xRRbLw4gBspxqZ",
@@ -1194,7 +1541,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vUgosnlyxAoBvH",
@@ -1206,7 +1555,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ib4SySTbZr8nt1",
@@ -1218,7 +1569,79 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b1EDEl5g26B9DR",
+    "name": "Özel FM",
+    "sources": {
+      "streams": [
+        "https://ozelfm.80.yayin.com.tr/;stream/1"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z5jD01dVhBoNew",
+    "name": "Pal FM",
+    "sources": {
+      "streams": [
+        "https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oCB1I6VJZuiRL1",
+    "name": "Pal FM 99.2",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BhreAwCc4ChM9e",
+    "name": "Pal Nostalji",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P2ytMTRuubEr7N",
+    "name": "Pal Station 106.0",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ny8rg9S1XydLqp",
@@ -1230,15 +1653,33 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OG9xyzuTOszDpA",
+    "name": "Popland",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PyA4Rlh1jNkIYz",
     "name": "Power Dance",
-    "stream_urls": [
-      "https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio",
+        "https://listen.powerapp.com.tr/powerdance/abr/powerdance/128/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
     ],
@@ -1251,21 +1692,6 @@
     "sources": {
       "streams": [
         "https://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PaEfNXc0A5SA1k",
-    "name": "Power FM",
-    "sources": {
-      "streams": [
-        "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8",
-        "https://listen.powerapp.com.tr/powerfm/abr/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1293,8 +1719,8 @@
     "name": "Power Love",
     "sources": {
       "streams": [
-        "https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8",
         "https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8",
+        "https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8",
         "https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8"
       ]
     },
@@ -1351,12 +1777,86 @@
     "name": "Power Türk",
     "sources": {
       "streams": [
-        "https://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio"
+        "https://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio",
+        "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7X8R48OZXB4T1f",
+    "name": "Power XL",
+    "sources": {
+      "streams": [
+        "https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CRIEmyF13kFCt1",
+    "name": "PowerTürk Akustik",
+    "sources": {
+      "streams": [
+        "https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qcJIPcplniTlrP",
+    "name": "PowerTürk Dans",
+    "sources": {
+      "streams": [
+        "https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8",
+        "https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CpjQWX98GRaBGp",
+    "name": "PowerTürk FM",
+    "sources": {
+      "streams": [
+        "https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dA6tpEmXy7QQlg",
+    "name": "PowerTürk R&B Hip-Hop",
+    "sources": {
+      "streams": [
+        "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P4liUjko6QFjCp",
@@ -1368,7 +1868,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gjVNcmBS5xvurZ",
@@ -1381,18 +1883,9 @@
     "languages": [
       "fas",
       "tur"
-    ]
-  },
-  {
-    "nanoid": "6fiYuv824StnFn",
-    "name": "Radio Glamorize",
-    "stream_urls": [
-      "https://live.radioglamorize.com/stream1"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6fiYuv824StnFn",
@@ -1418,7 +1911,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SeeHwKA2ytJJMX",
@@ -1430,7 +1925,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k3YtW1WPBq5Vc3",
@@ -1442,7 +1939,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mSzEh2gudLXeQE",
@@ -1454,7 +1953,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dSuKNrwkZFfeXw",
+    "name": "Radyo 7",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/radyo7/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1ZsKxyzmJCWpzW",
@@ -1466,7 +1981,65 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YVPaEf7AoThKu7",
+    "name": "Radyo 35",
+    "sources": {
+      "streams": [
+        "https://yayin.turkhosted.com/6012/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kDtjJH40fo7oWm",
+    "name": "Radyo 42",
+    "sources": {
+      "streams": [
+        "https://a8.asurahosting.com/hls/radyo_42_fm_medya_konya_pr_music/live.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "f5Uak0vtrbn0Eh",
+    "name": "Radyo 44",
+    "sources": {
+      "streams": [
+        "https://radyo44.80.yayin.com.tr/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r4yxoDicbrKfbR",
+    "name": "Radyo 45'lik",
+    "sources": {
+      "streams": [
+        "https://stream.radyo45lik.com:4545/"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QtmGNqke2z3lep",
@@ -1478,52 +2051,9 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "mHQFfSibL1BaMN",
-    "name": "Radyo 2000 90.6 FM",
-    "sources": {
-      "streams": [
-        "https://edge1.socialsmart.tv/radyo2000/bant1/icecast.audio"
-      ]
-    },
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "YVPaEf7AoThKu7",
-    "name": "Radyo 35",
-    "stream_urls": [
-      "https://yayin.turkhosted.com/6012/stream"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "f5Uak0vtrbn0Eh",
-    "name": "Radyo 44",
-    "stream_urls": [
-      "https://radyo44.80.yayin.com.tr/stream"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "r4yxoDicbrKfbR",
-    "name": "Radyo 45'lik",
-    "stream_urls": [
-      "https://stream.radyo45lik.com:4545/"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7J3tucWGl4THtt",
@@ -1535,7 +2065,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zo09g79tLgUE4G",
@@ -1547,19 +2079,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "7Ms6bh8yagV1XJ",
-    "name": "Radyo Bilkent",
+    "nanoid": "ZtC9V71Ck5XZwa",
+    "name": "Radyo Arabesk",
     "sources": {
       "streams": [
-        "https://stream.netradyom.com/listen/radyobilkent/radio.mp3"
+        "https://yayin.radyoarabesk.com.tr:8000/stream"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7Ms6bh8yagV1XJ",
@@ -1585,7 +2121,37 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZWYO1UEBKsNEFK",
+    "name": "Radyo D 104.0",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "it9mhDncnPQdH7",
+    "name": "Radyo Dem",
+    "sources": {
+      "streams": [
+        "https://yayin.radyodem.com:8000/"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "p3vQA2LGRRLzyk",
@@ -1597,7 +2163,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "22yIJeBNtek03s",
@@ -1609,7 +2177,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ErJ2qXwwRfWsbn",
+    "name": "Radyo Eksen",
+    "sources": {
+      "streams": [
+        "https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6Hb6or4F5eDf6B",
@@ -1621,7 +2205,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uen969IVOKBHFr",
@@ -1633,26 +2219,49 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OGa668HZCnyL0m",
     "name": "Radyo Fenomen",
-    "stream_urls": [
-      "https://live.radyofenomen.com/fenomen/128/icecast.audio"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://live.radyofenomen.com/fenomen/128/icecast.audio",
+        "https://live.radyofenomen.com/fenomen/256/chunks.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yMQLRMKbA4NbKi",
+    "name": "Radyo Fenomen 2010'lar",
+    "sources": {
+      "streams": [
+        "https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8",
+        "https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vWlKIqBcRxNoO0",
     "name": "Radyo Fenomen Clubbin",
-    "stream_urls": [
-      "https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio",
+        "https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8"
+      ]
+    },
     "languages": [
       "tur"
     ],
@@ -1664,9 +2273,9 @@
     "name": "Radyo Fenomen Dans",
     "sources": {
       "streams": [
+        "https://live.radyofenomen.com/fenomendans/256/chunks.m3u8",
         "https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8",
-        "https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8",
-        "https://live.radyofenomen.com/fenomendans/256/chunks.m3u8"
+        "https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1680,8 +2289,8 @@
     "name": "Radyo Fenomen Karışık",
     "sources": {
       "streams": [
-        "https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8",
-        "https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8"
+        "https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8",
+        "https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8"
       ]
     },
     "languages": [
@@ -1710,8 +2319,8 @@
     "name": "Radyo Fenomen Türk",
     "sources": {
       "streams": [
-        "https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8",
-        "https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8"
+        "https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8",
+        "https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8"
       ]
     },
     "languages": [
@@ -1731,7 +2340,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ApMSaxIqCKFEGl",
@@ -1785,29 +2396,9 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "APtep0OwWOQnqO",
-    "name": "Radyo Göktürk",
-    "stream_urls": [
-      "https://ip231.ozelip.com:8004/;stream.mp3"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
-  },
-  {
-    "nanoid": "hRxad1SVwsq55c",
-    "name": "Radyo Gökçeada",
-    "stream_urls": [
-      "https://radyo.yayin.com.tr:6179/;"
-    ],
-    "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Yan4o7RMXvfVA0",
@@ -1819,7 +2410,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YOmuAkAWfQMuxr",
@@ -1831,7 +2424,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TC7kcFZuaiWNTn",
@@ -1843,7 +2438,37 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hZPQynRmLplbut",
+    "name": "Radyo Home: Klasik Home",
+    "sources": {
+      "streams": [
+        "https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nfMp1hlKmYALEc",
+    "name": "Radyo Home: Pop Home",
+    "sources": {
+      "streams": [
+        "https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "40ajO4gHhNvrlo",
@@ -1856,7 +2481,9 @@
     "languages": [
       "eng",
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k5rJnNYErXUlEm",
@@ -1882,7 +2509,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6BHSk8u6e9cwCQ",
@@ -1894,7 +2523,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R0ybaLYqPJ1UXL",
@@ -1905,10 +2536,12 @@
       ]
     },
     "languages": [
-      "tur",
+      "ara",
       "kur",
-      "ara"
-    ]
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "67PFhMJWPxNmqF",
@@ -1925,19 +2558,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aFjgs7HlAH5uZ6",
-    "name": "Radyo MODyAn",
-    "sources": {
-      "streams": [
-        "https://stream.radio.co/s55d598f42/listen"
-      ]
-    },
-    "languages": [
-      "tur",
-      "eng"
-    ]
-  },
-  {
     "nanoid": "cTFHzU3QpsDrxa",
     "name": "Radyo Mori",
     "sources": {
@@ -1947,7 +2567,9 @@
     },
     "languages": [
       "kur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fMw8Sj7YZLPu5t",
@@ -1959,7 +2581,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NG7GNGkAo8qYLy",
@@ -1971,19 +2595,9 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "QCcAHdIv8z96GH",
-    "name": "Radyo Nostaljinin Sesi",
-    "sources": {
-      "streams": [
-        "https://eu8.fastcast4u.com/proxy/eskininadami/stream"
-      ]
-    },
-    "languages": [
-      "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2NoXoXr7cZEHdK",
@@ -1995,7 +2609,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ai0q2tveBqy6jA",
@@ -2007,7 +2623,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wbnr2AE7CzHWIm",
+    "name": "Radyo ODTÜ 103.1",
+    "sources": {
+      "streams": [
+        "https://stream3.radyoodtu.com.tr:8000/canli"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BYlKIYn3WuIItH",
@@ -2020,7 +2652,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OIc6F2yabnfCbG",
@@ -2032,7 +2666,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oW0R6QKcAxmvPX",
@@ -2044,7 +2680,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z2rC8SHbJA9G3g",
@@ -2056,7 +2694,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZxfpO08uDiPqRV",
@@ -2068,7 +2708,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n7fEJa4aBjtHWX",
+    "name": "Radyo Sada El Furat",
+    "sources": {
+      "streams": [
+        "https://wowza1.radyotvonline.com/idilpr/sadaelfurat.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wQyn0iRyvPXE2T",
@@ -2080,7 +2736,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "N1dagnGKQuNFcl",
@@ -2092,7 +2750,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NWLKIifX2HTKw0",
+    "name": "Radyo Şiran",
+    "sources": {
+      "streams": [
+        "https://live.radyositesihazir.com/8078/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "B9q7VQk7Z8zp5a",
@@ -2104,7 +2778,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0i0HwnYbWsK7ui",
@@ -2116,7 +2792,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YgD12IhTHN4yjj",
@@ -2128,7 +2806,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZocBAmbl9lEzgC",
+    "name": "Radyo Turkuvaz",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UWApHtmfw3B7TH",
@@ -2140,7 +2834,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pwM6TBMp76EPfV",
@@ -2152,7 +2848,37 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iPyBXB0Cxc5I5N",
+    "name": "Radyo Voyage 107.4",
+    "sources": {
+      "streams": [
+        "https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AjU3k38VxF2vC5",
+    "name": "Radyo Voyage 107.4 FM",
+    "sources": {
+      "streams": [
+        "https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5bePGtGcU9akFq",
@@ -2165,18 +2891,37 @@
     "languages": [
       "kur",
       "tur"
-    ]
-  },
-  {
-    "nanoid": "NWLKIifX2HTKw0",
-    "name": "Radyo Şiran",
-    "stream_urls": [
-      "https://live.radyositesihazir.com/8078/stream"
     ],
     "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XkDlK5AR6t32n7",
+    "name": "Radyoland: Doksanlar",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y1f5z0aXNMiSIj",
+    "name": "Radyospor 107.2",
+    "sources": {
+      "streams": [
+        "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "88RRpGvtyRBMFv",
@@ -2188,7 +2933,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c49h5BGv1kQItp",
@@ -2200,7 +2947,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9t0XElnp7AMu7T",
+    "name": "Rock FM",
+    "sources": {
+      "streams": [
+        "https://rockfm.rockfm.com.tr:9450/stream"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9teDLljrRYAnu4",
@@ -2212,7 +2975,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PosofCeijflqFr",
@@ -2224,7 +2989,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qqWF9S5LzkqPOC",
@@ -2236,7 +3003,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9EqZ5GylwLoZmX",
@@ -2291,7 +3060,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7duMGf5r4BOrUJ",
@@ -2331,20 +3102,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "LcmOZxZeWRq51o",
-    "name": "SlowTürk",
+    "nanoid": "i8aakUOfTlSYjM",
+    "name": "Standart.fm",
     "sources": {
       "streams": [
-        "https://radyo.duhnet.tv/ak_dtvh_slowturk",
-        "https://radyo.duhnet.tv/slowturk"
+        "https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8"
       ]
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hfYIXYmNaiaOc2",
@@ -2356,19 +3130,24 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m6xDFmFIEkVsFJ",
     "name": "Süper FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-      "https://29053.live.streamtheworld.com/SUPER_FM128AAC.aac"
-    ],
-    "country": "tr",
+    "sources": {
+      "streams": [
+        "https://29053.live.streamtheworld.com/SUPER_FM128AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "N2vtkdvZYYV8yP",
@@ -2380,7 +3159,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ogXcftVJrGGU2q",
@@ -2392,7 +3173,52 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n6zqKpbqrj1plM",
+    "name": "TRT Antalya",
+    "sources": {
+      "streams": [
+        "https://radio-trtantalya.medya.trt.com.tr/master.m3u8",
+        "https://radio-trtantalya.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EIGN4NqHwrRKPq",
+    "name": "TRT Çukurova",
+    "sources": {
+      "streams": [
+        "https://radio-trtcukurova.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4nYoxSJkJwXjGk",
+    "name": "TRT Çukurova 105.1",
+    "sources": {
+      "streams": [
+        "https://radio-trtcukurova.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jo1WkcCEipf2p5",
@@ -2404,7 +3230,24 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vX5xBbzWFHokUg",
+    "name": "TRT Erzurum",
+    "sources": {
+      "streams": [
+        "https://radio-trterzurum.medya.trt.com.tr/master.m3u8",
+        "https://radio-trterzurum.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g5zMXFoO1dOHL9",
@@ -2475,7 +3318,23 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P2iU4tYVkFcLW6",
+    "name": "TRT Radyo 3",
+    "sources": {
+      "streams": [
+        "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fNthvGeBs9ckxT",
@@ -2487,7 +3346,108 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WMu5NKAI36ruii",
+    "name": "TRT Radyo Kurdî",
+    "sources": {
+      "streams": [
+        "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8",
+        "https://radio-trtradyo6.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "kur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OrzEgS1769mhBE",
+    "name": "TRT Spor",
+    "sources": {
+      "streams": [
+        "https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2GM3f4K5QVt4hJ",
+    "name": "TRT Trabzon",
+    "sources": {
+      "streams": [
+        "https://radio-trttrabzon.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Mpdi8aX7LKsaAx",
+    "name": "TRT Trabzon 97.0",
+    "sources": {
+      "streams": [
+        "https://radio-trttrabzon.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fk9ZQsGIyOSRC9",
+    "name": "TRT TSR Türkiye'nin Sesi Radyosu",
+    "sources": {
+      "streams": [
+        "https://radio-trttsr.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T4hRGq5VEBYJL7",
+    "name": "TRT Türkü",
+    "sources": {
+      "streams": [
+        "https://rd-trtturku.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z5fWffm7l1Rr2h",
+    "name": "TRT VOT West",
+    "sources": {
+      "streams": [
+        "https://radio-trtvotwest.medya.trt.com.tr/master_128.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jCzOL52ayb5dZp",
@@ -2499,7 +3459,79 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pjNAeIzbTDPPFQ",
+    "name": "Turkuvaz Anadolu",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JawlMn3etTfwEJ",
+    "name": "Turkuvaz Musiki",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OGGRaMynivAAfR",
+    "name": "TV24",
+    "sources": {
+      "streams": [
+        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QSyy4HEF1xTGLS",
+    "name": "TV100 Haber Radyo",
+    "sources": {
+      "streams": [
+        "https://ssldyg2.radyotvonline.com/live/tv100radyo.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RPUh1ZjJxxDOTV",
+    "name": "Vav Radyo",
+    "sources": {
+      "streams": [
+        "https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oy9jXnga1ZecKp",
@@ -2511,7 +3543,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7IWqoa2jIKp4Hi",
@@ -2523,7 +3557,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xDkN8Fp3wcJCHW",
@@ -2605,7 +3641,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dnzXP0BFikPKcp",
@@ -2618,7 +3656,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ykkqg8ahVeMEnS",
@@ -2630,7 +3670,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q22EHBInwRjXV7",
@@ -2642,28 +3684,22 @@
     },
     "languages": [
       "tur"
-    ]
-  },
-  {
-    "nanoid": "KWFb6X3BQgdKbj",
-    "name": "Çağrı FM",
-    "stream_urls": [
-      "https://live.cagrifm.com.tr/cagrifm"
     ],
     "country": "tr",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "b1EDEl5g26B9DR",
-    "name": "Özel FM",
-    "stream_urls": [
-      "https://ozelfm.80.yayin.com.tr/;stream/1"
-    ],
-    "country": "tr",
+    "nanoid": "FtDy7ef3fjilin",
+    "name": "Yurt FM 97.8",
+    "sources": {
+      "streams": [
+        "https://wowza1.radyotvonline.com/idilpr/yurtfm.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   }
 ]

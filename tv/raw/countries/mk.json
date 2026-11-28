@@ -1,11 +1,12 @@
 [
   {
-    "nanoid": "aqHJks1jEeRohC",
-    "name": "M-Net HD",
-    "stream_urls": [
-      "https://live.mnet.mk/hls/mnet.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "kfilYAJL4T56qW",
+    "name": "Kanal 8",
+    "sources": {
+      "streams": [
+        "https://tv.kanal8.mk/live/kanal8.m3u8"
+      ]
+    },
     "languages": [
       "mkd"
     ],
@@ -13,25 +14,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "yBKcXwhhC0xgHN",
-    "name": "M-Net Info",
-    "stream_urls": [
-      "https://live.mnet.mk/hls/mnet-info.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "mkd"
-    ],
-    "country": "mk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "H7YKUTmTDg1xzR",
-    "name": "M-Net Sport",
-    "stream_urls": [
-      "https://live.mnet.mk/hls/mnet-sport.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "EZwR8j6rykcDkh",
+    "name": "Nasa TV",
+    "sources": {
+      "streams": [
+        "https://stream.nasatv.com.mk/hls/nasatv_live.m3u8"
+      ]
+    },
     "languages": [
       "mkd"
     ],

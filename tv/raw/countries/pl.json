@@ -17,11 +17,11 @@
   {
     "nanoid": "gnXbQSLxnNAtTV",
     "name": "4 Fun TV",
-    "stream_urls": [
-      "https://stream.4fun.tv:8888/hls/4f_high/index.m3u8",
-      "https://stream.4fun.tv:8888/hls/4f.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.4fun.tv:8888/hls/4f.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -29,24 +29,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3R0EfOPIBQ61UY",
-    "name": "Africanews",
+    "nanoid": "XCeIlVYmtUB3hr",
+    "name": "American Crime Channel Poland",
     "sources": {
       "streams": [
-        "https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8"
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104"
       ]
     },
-    "languages": [],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XCeIlVYmtUB3hr",
-    "name": "American Crime Channel",
-    "stream_urls": [
-      "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104"
-    ],
-    "youtube_urls": [],
     "languages": [
       "eng"
     ],
@@ -54,12 +43,39 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FHHW8HxY4wkWHY",
-    "name": "Arche TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/xhkLaSkLEwg"
+    "nanoid": "vpmw5YCzbuvKxE",
+    "name": "ATM Rozrywka REWORK",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
     ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BA4cWPIdrFeLrG",
+    "name": "Baby Shark TV",
+    "sources": {
+      "streams": [
+        "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8"
+      ]
+    },
+    "languages": [],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kJrXloIeM5KZgw",
+    "name": "Bialogardzka Telewizja Kablowa",
+    "sources": {
+      "streams": [
+        "https://bsmbialogard.pl/live/index.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -85,7 +101,7 @@
     "name": "BTB",
     "sources": {
       "streams": [
-        "https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8"
+        "https://emisja.btb.j00r.us/iptv/session/1/live.m3u8"
       ]
     },
     "languages": [
@@ -99,7 +115,7 @@
     "name": "BTB 2",
     "sources": {
       "streams": [
-        "https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8"
+        "https://emisja.btb.j00r.us/iptv/session/2/live.m3u8"
       ]
     },
     "languages": [
@@ -113,7 +129,7 @@
     "name": "BTB 3",
     "sources": {
       "streams": [
-        "https://emisja3.btb.j00r.us/iptv/session/3/hls.m3u8"
+        "https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8"
       ]
     },
     "languages": [
@@ -128,49 +144,24 @@
     "sources": {
       "streams": [
         "https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8",
-        "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8"
+        "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8"
       ]
     },
     "languages": [
       "eng",
       "pol"
     ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Zgg5DBKwX2XCJo",
-    "name": "BTB International",
-    "stream_urls": [
-      "https://emisja.btb.j00r.us/iptv/channel/2.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng",
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QpkwHa7GwFnKLp",
-    "name": "BTB Music",
-    "sources": {
-      "streams": [
-        "https://panel.btb.j00r.us/memfs/ebaffae6-0086-49d7-843d-57f2c561de86.m3u8"
-      ]
-    },
-    "languages": [],
     "country": "pl",
     "isGeoBlocked": false
   },
   {
     "nanoid": "QPykxNCJ0OXJFT",
-    "name": "Buzzfeed Unsolved",
-    "stream_urls": [
-      "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099"
-    ],
-    "youtube_urls": [],
+    "name": "Buzzfeed Unsolved FAST",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -192,20 +183,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MsdbQSAkSSWayB",
-    "name": "DAZN Combat Poland",
-    "sources": {
-      "streams": [
-        "https://dazn-combat-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-dazn-combat-rakuten/CDN/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9IWJvqi8MKA5iX",
     "name": "Dr G Medical Examiner",
     "sources": {
@@ -220,39 +197,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "n0Yrqu41VbuhX5",
-    "name": "Eska Rock TV",
+    "nanoid": "Yu5wceoQ17tjtg",
+    "name": "Euronews FAST",
     "sources": {
       "streams": [
-        "https://adpnetworkhd-cmd.github.io/iptv/EskaRockTV.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "STOLjmeQ7MSyya",
-    "name": "Eska TV",
-    "sources": {
-      "streams": [
-        "https://adpnetworkhd-cmd.github.io/iptv/EskaTV.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mOEBukBIla0Jvs",
-    "name": "Eska TV Extra",
-    "sources": {
-      "streams": [
-        "https://adpnetworkhd-cmd.github.io/iptv/EskaTVExtra.m3u8"
+        "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8"
       ]
     },
     "languages": [
@@ -348,42 +297,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FGu0fYqXfBQdVu",
-    "name": "Hard Knocks Fighting Championship",
-    "sources": {
-      "streams": [
-        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DN6TpQ0x9cD41t",
     "name": "HORYZONT TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/sORPxNNh20U"
+        "https://www.youtube-nocookie.com/embed/iJALMg6hX7o"
       ]
     },
     "languages": [
       "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SPKf8qiF4zzrz5",
-    "name": "Jail",
-    "stream_urls": [
-      "https://e85541db4ae943d9b5a09477d6b1d8ab.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Jail/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
     ],
     "country": "pl",
     "isGeoBlocked": false
@@ -417,11 +339,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9IfVKY5hLbrIvn",
-    "name": "MTV",
+    "nanoid": "lgqzeQFxqCN8jW",
+    "name": "NewTV",
     "sources": {
       "streams": [
-        "https://adpnetworkhd-cmd.github.io/iptv/MTVHDPoland.m3u8"
+        "https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8",
+        "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -431,12 +354,28 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "eNWb8bLZwMFVpE",
-    "name": "NewsWorld",
-    "stream_urls": [
-      "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8"
+    "nanoid": "5gD9e7Md0IU8FQ",
+    "name": "Nickelodeon",
+    "sources": {
+      "streams": [
+        "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b"
+      ]
+    },
+    "languages": [
+      "pol",
+      "ukr"
     ],
-    "youtube_urls": [],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XZczg4azCqaOYB",
+    "name": "NOW 70s",
+    "sources": {
+      "streams": [
+        "https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -444,28 +383,31 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lgqzeQFxqCN8jW",
-    "name": "NewTV",
-    "stream_urls": [
-      "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8",
-      "https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "tZAzacl9CIrPEy",
+    "name": "NOW 80s",
+    "sources": {
+      "streams": [
+        "https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "pol"
+      "eng"
     ],
     "country": "pl",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HCuXiJRBY0QrpX",
-    "name": "Puls 2",
-    "stream_urls": [
-      "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "9fqsOnS7piqaUr",
+    "name": "Now 90s & 00s",
+    "sources": {
+      "streams": [
+        "https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-samsunggb/playlist.m3u8",
+        "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "pol"
+      "eng"
     ],
     "country": "pl",
     "isGeoBlocked": true
@@ -478,7 +420,9 @@
         "https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "pl",
     "isGeoBlocked": false
   },
@@ -504,17 +448,6 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883052"
       ]
     },
-    "languages": [],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PgSQJkjlJAZPaq",
-    "name": "RACER International",
-    "stream_urls": [
-      "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "eng"
     ],
@@ -522,11 +455,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "oNpOE0EguTlVfK",
-    "name": "Radio RAM",
+    "nanoid": "PgSQJkjlJAZPaq",
+    "name": "RACER International FAST",
     "sources": {
       "streams": [
-        "https://1888165924.rsc.cdn77.org/live/RadioRAM/playlist.m3u8"
+        "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gZ1erSGgB5Ak9i",
+    "name": "RADIO CLUB DJ TV",
+    "sources": {
+      "streams": [
+        "https://radioclubdj.pro/stream/tv.m3u8"
       ]
     },
     "languages": [
@@ -564,11 +511,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VLsNSTHCvxn0JN",
-    "name": "Remonty TV",
+    "nanoid": "C6XvznJzAsAnIZ",
+    "name": "Red Carpet TV International",
     "sources": {
       "streams": [
-        "https://prx-y5cf8.4vod.tv/playout/repl-abr67/index.m3u8"
+        "https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8"
       ]
     },
     "languages": [
@@ -579,23 +526,10 @@
   },
   {
     "nanoid": "bYyllb5PVIf1uE",
-    "name": "Royalworld",
-    "stream_urls": [
-      "https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "coRLnGknftkVsQ",
-    "name": "Sfera TV",
+    "name": "Royalworld FAST",
     "sources": {
       "streams": [
-        "https://stream.sferatv.pl/sferatvlive/live.m3u8"
+        "https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8"
       ]
     },
     "languages": [
@@ -605,14 +539,57 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "7E4pi94NmbOia5",
-    "name": "Super Express TV",
-    "stream_urls": [
-      "https://s-pl-01.mediatool.tv/playout/sepl-abr/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "AUxowfXDEcV8md",
+    "name": "Stingray Greatest Hits",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883053"
+      ]
+    },
     "languages": [
-      "pol"
+      "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VyYM4FyimdIPD4",
+    "name": "Stingray Hitlist",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883054"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A1T3tixQdrLLm1",
+    "name": "Stingray Naturescape",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883056"
+      ]
+    },
+    "languages": [
+      "zxx"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HAqpZorYfDzctU",
+    "name": "Stingray Remember the 80s",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883071"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "pl",
     "isGeoBlocked": false
@@ -662,10 +639,11 @@
   {
     "nanoid": "bYYTLTAgRHKH7N",
     "name": "TBN Polska",
-    "stream_urls": [
-      "https://s-pl-01.mediatool.tv/playout/tbn-abr/tracks-v1a1/mono.ts.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -689,10 +667,25 @@
   {
     "nanoid": "hjCXHjX41BNCM8",
     "name": "Telewizja Gorzów",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/rIjmDE7TyNE"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/qLY6HGFr0V0"
+      ]
+    },
+    "languages": [
+      "pol"
     ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xRlZY9SU28m6kQ",
+    "name": "Telewizja Imperium",
+    "sources": {
+      "streams": [
+        "https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -728,47 +721,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1BgwlFIal9aEik",
-    "name": "Telewizja Olsztyn",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/FZMS0OhUzPw"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lZ08XnHwjKG7mF",
-    "name": "Telewizja Regionalna Zary",
-    "sources": {
-      "streams": [
-        "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZQRxQD0cfkbApQ",
-    "name": "Telewizja Relax",
-    "stream_urls": [
-      "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "99BxHYFs1W5Wmp",
     "name": "Telewizja Republika",
     "sources": {
@@ -785,10 +737,11 @@
   {
     "nanoid": "1o8NYd58kqEnFJ",
     "name": "Telewizja Republika Plus",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ktZAeEBdaa0"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/vcQ05GitXUM"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -798,10 +751,11 @@
   {
     "nanoid": "fZZPr1C3WHRQYc",
     "name": "Telewizja wPolsce",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/YNqeMjq3E5A"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/gGx8duUytTE"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -811,10 +765,11 @@
   {
     "nanoid": "9s6DDTJkNu9V38",
     "name": "Telewizja Zabrze",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/eFxsSlFOkcc"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/z6SWNeoBHuU"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -824,10 +779,11 @@
   {
     "nanoid": "zfdmNYbszO1KPF",
     "name": "Telewizja Żary",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Nbsg20YMsF0"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/j9eBHK19yeA"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -835,12 +791,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EgbF9TJv7t7rWC",
-    "name": "The Reuters 60",
-    "stream_urls": [
-      "https://amg00453-amg00453c1-distrotv-us-7691.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-distrotvus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "bSTRLuL5KZysi9",
+    "name": "The Design Network",
+    "sources": {
+      "streams": [
+        "https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -850,11 +807,11 @@
   {
     "nanoid": "eR7HsNDqvDnpND",
     "name": "TNA Wrestling Channel",
-    "stream_urls": [
-      "https://amg00966-amg00966c1-distrotv-us-7706.playouts.now.amagi.tv/playlist/amg00966-anthem-tnawrestling-distrotvus/playlist.m3u8",
-      "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -864,11 +821,12 @@
   {
     "nanoid": "rg1mqweNVc3OwT",
     "name": "TOP Barca",
-    "stream_urls": [
-      "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
-      "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -905,27 +863,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8WHhXW6sorajRc",
-    "name": "TV Regionalna Lubin",
+    "nanoid": "zMypLTHEp0Mc0j",
+    "name": "TVK SMNT",
     "sources": {
       "streams": [
-        "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8"
+        "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
       ]
     },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2SfhuUEazfjthW",
-    "name": "TV Relax",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/fAc2b4cZ4Xk"
-    ],
-    "youtube_urls": [],
     "languages": [
       "pol"
     ],
@@ -949,11 +893,11 @@
   {
     "nanoid": "Se7x9HGaZbNY8X",
     "name": "TVP Info",
-    "stream_urls": [
-      "https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8",
-      "https://lowa8026-cmyk.github.io/tvpvod/399699.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -963,11 +907,12 @@
   {
     "nanoid": "fzamcn1eHJ76Mf",
     "name": "TVP Polonia",
-    "stream_urls": [
-      "https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8",
-      "https://lowa8026-cmyk.github.io/tvpvod/399723.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8",
+        "https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -977,13 +922,27 @@
   {
     "nanoid": "2NOHQqe5XXGwtZ",
     "name": "TVP World",
-    "stream_urls": [
-      "https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8",
-      "https://lowa8026-cmyk.github.io/tvpvod/399731.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8fkva1GfM7tM4w",
+    "name": "TVSUDECKA PL",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/6SL05n2KoQQ"
+      ]
+    },
+    "languages": [
+      "pol"
     ],
     "country": "pl",
     "isGeoBlocked": false
@@ -993,7 +952,7 @@
     "name": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9FdyA2xz0oQ"
+        "https://www.youtube-nocookie.com/embed/n7bmfYezgvU"
       ]
     },
     "languages": [
@@ -1017,12 +976,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fZI48V3oPHwUhn",
-    "name": "W Polsce PL",
-    "stream_urls": [
-      "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "XEnaPj4TUOsp8a",
+    "name": "wedotv Auta FAST",
+    "sources": {
+      "streams": [
+        "https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8"
+      ]
+    },
     "languages": [
       "pol"
     ],
@@ -1044,11 +1004,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "xUqnXZyWFKx10m",
-    "name": "Z Nation",
+    "nanoid": "79fVSOpRIHlsyq",
+    "name": "World of Freesports",
     "sources": {
       "streams": [
-        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883098"
+        "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8"
       ]
     },
     "languages": [
@@ -1058,14 +1018,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bpwyCfxeYK07lR",
-    "name": "ZTV live",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Ag1PLqWx23I"
-    ],
+    "nanoid": "B03jGEe29rjEvW",
+    "name": "World Poker Tour Poland",
+    "sources": {
+      "streams": [
+        "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102"
+      ]
+    },
     "languages": [
-      "pol"
+      "eng"
     ],
     "country": "pl",
     "isGeoBlocked": false

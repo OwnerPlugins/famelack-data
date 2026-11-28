@@ -72,22 +72,9 @@
   {
     "nanoid": "oh8HdDJ2MJ0IrA",
     "name": "Budapest Europa Televizio",
-    "stream_urls": [
-      "https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7lZXVo773nUBKh",
-    "name": "ESTV",
     "sources": {
       "streams": [
-        "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8"
+        "https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -213,12 +200,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "huuc6XjhSdQQbt",
-    "name": "M1 - Híradó",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/GqT-VRWJUBg"
-    ],
+    "nanoid": "1Dqq1nFJv7bDfM",
+    "name": "Komaromi Televizio",
+    "sources": {
+      "streams": [
+        "https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8"
+      ]
+    },
     "languages": [
       "hun"
     ],
@@ -240,19 +228,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MljOD4I2gVXOTA",
-    "name": "Obuda TV",
-    "stream_urls": [
-      "https://stream.streaming4u.hu/ObudaTV/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "keerWZjLOhWdmx",
     "name": "Oroszlanyi Varosi Televizio",
     "sources": {
@@ -267,28 +242,46 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vyv7aN2DLRtAEV",
-    "name": "Oxygen Music",
-    "stream_urls": [
-      "https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eK0fkm8uLoPv1R",
-    "name": "PilisTV",
-    "stream_urls": [
-      "https://stream.streaming4u.hu/PilisTV/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "C4WEiFY5k9mJhz",
+    "name": "Orszaggyules: OGY plenaris",
+    "sources": {
+      "streams": [
+        "https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "hun"
     ],
     "country": "hu",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vyv7aN2DLRtAEV",
+    "name": "Oxygen Music",
+    "sources": {
+      "streams": [
+        "https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ip8Na0ZwN4kNrg",
+    "name": "RTL Gold",
+    "sources": {
+      "streams": [
+        "https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yLfdBafHhlhrgj",
@@ -305,34 +298,8 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "UxOgU5kfFfuxCm",
-    "name": "Tatai TV",
-    "stream_urls": [
-      "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UxOgU5kfFfuxCm",
-    "name": "Tatai TV",
-    "stream_urls": [
-      "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UxOgU5kfFfuxCm",
-    "name": "Tatai TV",
+    "nanoid": "TXVHSWHgllbutZ",
+    "name": "Szolnok TV",
     "sources": {
       "streams": [
         "https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8"
@@ -349,7 +316,7 @@
     "name": "Tatai TV",
     "sources": {
       "streams": [
-        "https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8"
+        "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -378,47 +345,6 @@
     "sources": {
       "streams": [
         "https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qptCnK4GQXEAoT",
-    "name": "Trimedio TV",
-    "stream_urls": [
-      "https://stream.streaming4u.hu/TriMedioTV/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "V9OoiU0u2pwSNH",
-    "name": "TV Keszthely",
-    "sources": {
-      "streams": [
-        "https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zm1DJdY6bU4270",
-    "name": "Vasarhelyi Televizio",
-    "sources": {
-      "streams": [
-        "https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8"
       ]
     },
     "languages": [

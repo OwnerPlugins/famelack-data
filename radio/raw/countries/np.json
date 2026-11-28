@@ -9,9 +9,11 @@
       ]
     },
     "languages": [
-      "nep",
-      "eng"
-    ]
+      "eng",
+      "nep"
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bIntZduc6CN2Kd",
@@ -23,7 +25,9 @@
     },
     "languages": [
       "nep"
-    ]
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PKchb4ExVntR0W",
@@ -48,9 +52,11 @@
       ]
     },
     "languages": [
-      "nep",
-      "eng"
-    ]
+      "eng",
+      "nep"
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Eei6qZ3YZDM5y5",
@@ -63,7 +69,9 @@
     "languages": [
       "hin",
       "nep"
-    ]
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KBC5MEL240O1hI",
@@ -75,7 +83,38 @@
     },
     "languages": [
       "nep"
-    ]
+    ],
+    "country": "np",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kfZpK6BId0Qf5T",
+    "name": "Radio Kantipur",
+    "sources": {
+      "streams": [
+        "https://radio-broadcast.ekantipur.com/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "nep"
+    ],
+    "country": "np",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Zy1eoJZdr9W0fF",
+    "name": "Radio Nepal",
+    "sources": {
+      "streams": [
+        "https://stream1.radionepal.gov.np/live"
+      ]
+    },
+    "languages": [
+      "nep"
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1ysyLazGXnpRDk",
@@ -87,7 +126,9 @@
     },
     "languages": [
       "nep"
-    ]
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UmwBCcLCWNNMcS",
@@ -99,19 +140,9 @@
     },
     "languages": [
       "nep"
-    ]
-  },
-  {
-    "nanoid": "Wc2mP0gYMEaYZa",
-    "name": "Syangja Radio 89.6",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/fzqwdre3mp8uv"
-      ]
-    },
-    "languages": [
-      "nep"
-    ]
+    ],
+    "country": "np",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VWEITR8MIgM4ou",
@@ -130,11 +161,12 @@
   {
     "nanoid": "kOGP6oFTXXIXcP",
     "name": "Ujyaalo 90 Network",
-    "stream_urls": [
-      "https://stream.zenolive.com/wtuvp08xq1duv",
-      "https://stream.zeno.fm/h527zwd11uquv"
-    ],
-    "country": "np",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/h527zwd11uquv",
+        "https://stream.zenolive.com/wtuvp08xq1duv"
+      ]
+    },
     "languages": [
       "eng",
       "nep"

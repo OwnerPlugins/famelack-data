@@ -10,7 +10,9 @@
     "languages": [
       "eng",
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eGJV7yPwyU6VHP",
@@ -22,7 +24,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PpDaeARtLrltzs",
@@ -34,7 +38,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D5AEmVuqYIGF7c",
@@ -46,7 +52,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BSlfvmDV1wgeLl",
@@ -58,7 +66,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j1BPxCaVLouKyV",
@@ -70,43 +80,22 @@
     },
     "languages": [
       "lit"
-    ]
-  },
-  {
-    "nanoid": "uWNoHLiSTMZUK8",
-    "name": "KAB Radio",
-    "stream_urls": [
-      "https://node-25.zeno.fm/29xtapvkzhhvv"
     ],
     "country": "lt",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6Pz7JeWO758ZYA",
     "name": "Laluna",
     "sources": {
       "streams": [
-        "https://radio.m-1.fm/laluna/mp3",
-        "https://radio.m-1.fm/laluna/high"
+        "https://radio.m-1.fm/laluna/high",
+        "https://radio.m-1.fm/laluna/mp3"
       ]
     },
     "languages": [
       "lit",
       "rus"
-    ]
-  },
-  {
-    "nanoid": "wy0n7nMu8vmDBB",
-    "name": "Leproradio",
-    "sources": {
-      "streams": [
-        "https://live.leproradio.com/bender.ogg"
-      ]
-    },
-    "languages": [
-      "lit"
     ],
     "country": "lt",
     "isGeoBlocked": false
@@ -116,26 +105,70 @@
     "name": "Lietus",
     "sources": {
       "streams": [
-        "https://radio.m-1.fm/LIETUS",
         "https://radio.m-1.fm/lietus/mp3"
       ]
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4odJUmAte7ndLU",
+    "name": "LRT Klasika",
+    "sources": {
+      "streams": [
+        "https://stream-live.lrt.lt/klasika/master.m3u8"
+      ]
+    },
+    "languages": [
+      "lit"
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G6EuWcTjwCJiX0",
+    "name": "LRT Opus",
+    "sources": {
+      "streams": [
+        "https://stream-live.lrt.lt/opus/master.m3u8"
+      ]
+    },
+    "languages": [
+      "lit"
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Jyj4abUzH3kJou",
+    "name": "LRT Radijas",
+    "sources": {
+      "streams": [
+        "https://stream-live.lrt.lt/radijas/master.m3u8"
+      ]
+    },
+    "languages": [
+      "lit"
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dq53UWXxz4tLU4",
     "name": "M-1",
     "sources": {
       "streams": [
-        "https://stream.m-1.fm/M-1aacp",
         "https://radio.m-1.fm/m1/mp3"
       ]
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WHK5Z5UuNYBrLg",
@@ -147,19 +180,24 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X0BSt0gDeLsuzm",
     "name": "M-1 Plius",
-    "stream_urls": [
-      "https://radio.m-1.fm/m1plius/mp3",
-      "https://radio.m-1.fm/m1plius/aacp64"
-    ],
-    "country": "lt",
+    "sources": {
+      "streams": [
+        "https://radio.m-1.fm/m1plius/aacp64",
+        "https://radio.m-1.fm/m1plius/mp3"
+      ]
+    },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nG6PoZ6KR5izP7",
@@ -172,21 +210,9 @@
     "languages": [
       "eng",
       "lit"
-    ]
-  },
-  {
-    "nanoid": "zfR8RHAFT9b0qI",
-    "name": "Pasaulio muzikos radijas (PMR)",
-    "sources": {
-      "streams": [
-        "https://pmr.lt/streams/pmr-1",
-        "https://pmr.lt/streams/pmr-3",
-        "https://pmr.lt/streams/pmr-4"
-      ]
-    },
-    "languages": [
-      "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zfR8RHAFT9b0qI",
@@ -195,7 +221,7 @@
       "streams": [
         "https://pmr.lt/streams/pmr-3",
         "https://pmr.lt/streams/pmr-1",
-        "https://pmr.lt/streams/pmr-4"
+        "https://pmr.lt/streams/pmr-2"
       ]
     },
     "languages": [
@@ -214,21 +240,41 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NcXLLaWVfxabpA",
     "name": "Power Hit Radio",
     "sources": {
       "streams": [
-        "https://ice.leviracloud.eu/phr192-mp3",
         "https://ice2.powerhitradio.lt/PHR_AAC",
+        "https://ice.leviracloud.eu/phr192-mp3",
         "https://n02a-eu.rcs.revma.com/f31w7e0fveuvv"
       ]
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3JTAO6cuAB4OCb",
+    "name": "Power Radio",
+    "sources": {
+      "streams": [
+        "https://cast1.my-control-panel.com/proxy/eventas/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "lit",
+      "rus"
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yEIWjyKSTM1HZI",
@@ -240,18 +286,9 @@
     },
     "languages": [
       "lit"
-    ]
-  },
-  {
-    "nanoid": "uQPWTmycvESPoc",
-    "name": "RA-8",
-    "stream_urls": [
-      "https://stream.zeno.fm/aae76827qtzuv"
     ],
     "country": "lt",
-    "languages": [
-      "lit"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0GmK9gvkV3hTNm",
@@ -263,7 +300,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K3zzd3uiy1zodT",
@@ -276,7 +315,9 @@
     "languages": [
       "lit",
       "spa"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KMN4K1XaYHy8yJ",
@@ -289,7 +330,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "74tX69mySBmjiU",
@@ -301,7 +344,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nu6abCB7a66WDa",
@@ -313,7 +358,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "49DDbx0MlGZq5O",
@@ -325,7 +372,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5rR0GuRPj57MAn",
@@ -337,18 +386,9 @@
     },
     "languages": [
       "lit"
-    ]
-  },
-  {
-    "nanoid": "00yTmedOVcsdgA",
-    "name": "Rock FM",
-    "stream_urls": [
-      "https://stream3.rc.lt/rockfm.mp3"
     ],
     "country": "lt",
-    "languages": [
-      "lit"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6esQIwLzplFDmq",
@@ -360,7 +400,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BvYAUWVNdMND0R",
@@ -372,7 +414,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lmuBwknzQ6ejyx",
@@ -384,7 +428,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QiRgRed5dllkSU",
@@ -396,7 +442,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yIusRyUZ8xdTzC",
@@ -408,7 +456,23 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WC03EPooRwCCnD",
+    "name": "Žinių radijas",
+    "sources": {
+      "streams": [
+        "https://netradio.ziniur.lt/ziniur_64.mp3"
+      ]
+    },
+    "languages": [
+      "lit"
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HhBwVLKvWEhTqB",
@@ -421,7 +485,9 @@
     },
     "languages": [
       "lit"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XYNjrMKaclu68b",
@@ -433,30 +499,9 @@
     },
     "languages": [
       "lit"
-    ]
-  },
-  {
-    "nanoid": "WC03EPooRwCCnD",
-    "name": "Žinių radijas",
-    "stream_urls": [
-      "https://netradio.ziniur.lt/ziniur_64.mp3"
     ],
     "country": "lt",
-    "languages": [
-      "lit"
-    ]
-  },
-  {
-    "nanoid": "lFrSqktk3Dxos3",
-    "name": "Наша Лента (Nasha Lenta)",
-    "sources": {
-      "streams": [
-        "https://streaming.broadcastrd.com/audio/radio-lenta.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oNOMS5KOHxfLVU",
@@ -467,21 +512,11 @@
       ]
     },
     "languages": [
-      "rus",
       "kom",
+      "rus",
       "tat"
-    ]
-  },
-  {
-    "nanoid": "CxMTdP4Iv5XZjl",
-    "name": "Радио Сигнал",
-    "sources": {
-      "streams": [
-        "https://streaming.broadcastrd.com/audio/radio-singnal.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ]
+    ],
+    "country": "lt",
+    "isGeoBlocked": false
   }
 ]

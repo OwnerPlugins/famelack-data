@@ -10,7 +10,9 @@
     "languages": [
       "kor",
       "spa"
-    ]
+    ],
+    "country": "kp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GCHykcwvuAPhko",
@@ -22,24 +24,29 @@
     },
     "languages": [
       "kor"
-    ]
+    ],
+    "country": "kp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hEPzllO2ItG7PS",
     "name": "Voice of Korea",
-    "stream_urls": [
-      "https://listen4.myradio24.com/60315"
-    ],
-    "country": "kp",
+    "sources": {
+      "streams": [
+        "https://listen4.myradio24.com/60315"
+      ]
+    },
     "languages": [
       "ara",
       "deu",
       "eng",
-      "spa",
       "jpn",
       "kor",
       "rus",
+      "spa",
       "zho"
-    ]
+    ],
+    "country": "kp",
+    "isGeoBlocked": false
   }
 ]

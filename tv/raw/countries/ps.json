@@ -28,6 +28,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "a5gpryF5g7VIUN",
+    "name": "Fajer TV 1",
+    "sources": {
+      "streams": [
+        "https://video11.logicahost.com.br/ozfest/ozfest/playlist.m3u8",
+        "https://e.siar.us/live/ozfest.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "ps",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "foEVFoZwWIxidj",
     "name": "Falastini TV",
     "sources": {
@@ -72,33 +87,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JiGCtBsK9fRW9p",
-    "name": "Nablus TV",
-    "stream_urls": [
-      "https://htvint.mada.ps/nabluslive/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ara"
-    ],
-    "country": "ps",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qHPud6QAjClK6g",
-    "name": "Palestine Edu",
-    "sources": {
-      "streams": [
-        "https://pbc.furrera.ps/PalestineEDU/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "ps",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kMBDQu4FHfVDdk",
     "name": "Palestine Mubasher",
     "sources": {
@@ -115,11 +103,12 @@
   {
     "nanoid": "fwZ0THu9CrthiO",
     "name": "Palestine Satellite Channel",
-    "stream_urls": [
-      "https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_roku/palestinian_satellite_channel.m3u8",
-      "https://pbc.furrera.ps/palestinehd/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://pbc.furrera.ps/palestinehd/index.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_roku/palestinian_satellite_channel.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -141,6 +130,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "kR0Ce9YCMaIcbm",
+    "name": "Qudsuna TV",
+    "sources": {
+      "streams": [
+        "https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8"
+      ]
+    },
+    "languages": [
+      "arb"
+    ],
+    "country": "ps",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "szNEw4C0KNRO1w",
     "name": "Radio Albalad TV",
     "sources": {
@@ -157,10 +160,11 @@
   {
     "nanoid": "yN7j4xBxGOsptK",
     "name": "Rajeen TV",
-    "stream_urls": [
-      "https://streaming.zaytonatube.com:8081/radioalbalad/radioalbalad/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -168,12 +172,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "yN7j4xBxGOsptK",
-    "name": "Rajeen TV",
-    "stream_urls": [
-      "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8"
+    "nanoid": "uMgov4hX8MRpaR",
+    "name": "Seraj TV",
+    "sources": {
+      "streams": [
+        "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
     ],
-    "youtube_urls": [],
+    "country": "ps",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "symrkwvSEOlnh3",
+    "name": "Shabab FM",
+    "sources": {
+      "streams": [
+        "https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],

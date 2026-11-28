@@ -2,12 +2,13 @@
   {
     "nanoid": "50BgEa7NMm2duG",
     "name": "America's Test Kitchen",
-    "stream_urls": [
-      "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8",
-      "https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8",
-      "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8",
+        "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8",
+        "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -27,20 +28,6 @@
       "vie"
     ],
     "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UScHhHKQkcsuIt",
-    "name": "BBC Food",
-    "sources": {
-      "streams": [
-        "https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -146,8 +133,9 @@
     "name": "Food Food",
     "sources": {
       "streams": [
+        "https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8",
         "https://cdn.pishow.tv/ott/live/267/master.m3u8",
-        "https://fta.ektv.in/live/143/143_0.m3u8"
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8"
       ]
     },
     "languages": [
@@ -171,25 +159,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "o199zL5R09tgFs",
+    "name": "Food Network",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/FoodNetwork/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZlkeMII1Cl5GKN",
     "name": "Food Network",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/q9YfFLlIRhQ"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LmsSgThYErX3rA",
-    "name": "Gordon Ramsay's Hell's Kitchen",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/c8364f36-c60b-4a39-8d86-0b92db4611c0/index.m3u8"
+        "https://www.youtube-nocookie.com/embed/VaolUdgzS5k"
       ]
     },
     "languages": [
@@ -201,12 +189,13 @@
   {
     "nanoid": "D9wYQdvH3cwnxL",
     "name": "Gusto TV",
-    "stream_urls": [
-      "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
-      "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
+        "https://gusto-xumo.amagi.tv/playlist.m3u8",
+        "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -356,13 +345,15 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "YllG7rP25m7zOt",
-    "name": "Tastemade Travel",
-    "stream_urls": [
-      "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8",
-      "https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "hAcFI08ZNbAHCM",
+    "name": "Tastemade US",
+    "sources": {
+      "streams": [
+        "https://amg00047-tastemade-amg00047c4-cineverse-us-1361.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadefreetv16-cineverseus/playlist.m3u8",
+        "https://pb-rlo4if9lnjthw.akamaized.net/Tastemade.m3u8",
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/tastemade-tastemadevizio/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -374,6 +365,7 @@
     "name": "Telecafe",
     "sources": {
       "streams": [
+        "https://s7.merlive.am/telekafe/index.m3u8",
         "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -409,19 +401,6 @@
       "eng"
     ],
     "country": "kr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XZJQPO8c8hmgew",
-    "name": "Сити Эдем Рецепты Гурмана",
-    "stream_urls": [
-      "https://cityeden.catcast.tv/content/47516/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   }
 ]

@@ -1,5 +1,33 @@
 [
   {
+    "nanoid": "nPVBJWFXhsVMMP",
+    "name": "4FUN.TV",
+    "sources": {
+      "streams": [
+        "https://stream.4fun.tv:8888/hls/4f.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SlfNZYUdTCLCGm",
+    "name": "4Music",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl/shoutcast/7102/stream"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zVk0nwRCsBnMz1",
     "name": "24Dubstep.pl CalmFlow",
     "sources": {
@@ -9,7 +37,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HM6ADT3ZCreswE",
@@ -22,18 +52,9 @@
     "languages": [
       "eng",
       "pol"
-    ]
-  },
-  {
-    "nanoid": "SlfNZYUdTCLCGm",
-    "name": "4Music",
-    "stream_urls": [
-      "https://s1.slotex.pl/shoutcast/7102/stream"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EDukHiPZ3u5Fa9",
@@ -45,21 +66,25 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wqvSZhq1RLKF3y",
     "name": "Antyradio",
-    "stream_urls": [
-      "https://an.cdn.eurozet.pl/ant-web.mp3",
-      "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
-      "https://an.cdn.eurozet.pl/ant-web.mp3",
-      "https://an02.cdn.eurozet.pl/ant-web.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
+        "https://an02.cdn.eurozet.pl/ant-web.mp3",
+        "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eza2nv6QnkYrRo",
@@ -72,7 +97,9 @@
     "languages": [
       "eng",
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KpawYe02z51ypI",
@@ -84,7 +111,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HIGiCm4nNjgPyn",
@@ -96,20 +125,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8v2MSCSaQwWtfZ",
     "name": "Antyradio Hard",
     "sources": {
       "streams": [
-        "https://an01.cdn.eurozet.pl/ANTHAR.mp3",
-        "https://an05.cdn.eurozet.pl/ANTHAR.mp3"
+        "https://an05.cdn.eurozet.pl/ANTHAR.mp3",
+        "https://an01.cdn.eurozet.pl/ANTHAR.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IQZm6nu4g3NWWP",
@@ -122,7 +155,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oMSEO5kdAPt4KT",
@@ -134,7 +169,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fMYhLquCcnAV1j",
@@ -146,7 +183,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uiu0Ojn3Ov6OYo",
@@ -158,7 +197,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nm88D7oeykjsMN",
@@ -169,11 +210,13 @@
       ]
     },
     "languages": [
-      "pol",
       "deu",
       "eng",
-      "fra"
-    ]
+      "fra",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ULLGFZXwl1Wiqg",
@@ -185,7 +228,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pO7Q6ZzsHxiJEZ",
@@ -197,21 +242,25 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DVTLytgX8QLE5I",
     "name": "Chillizet",
     "sources": {
       "streams": [
+        "https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
         "https://ch02.cdn.eurozet.pl/chi-net.mp3",
-        "https://ch.cdn.eurozet.pl/chi-net.mp3",
-        "https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx"
+        "https://ch.cdn.eurozet.pl/chi-net.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fg5aGY9z1ZT6bi",
@@ -223,7 +272,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "63Lts6ToJcs3nA",
@@ -235,7 +286,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BKRpJXnOJmsY60",
@@ -246,9 +299,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XeZrbhZ1yzZysL",
@@ -260,7 +315,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FnjRjR2bL0xL5I",
@@ -273,9 +330,10 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ebEQjwZZPntwCY",
@@ -301,9 +359,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5FWGDlYxWRUe8M",
@@ -314,10 +374,12 @@
       ]
     },
     "languages": [
-      "pol",
       "deu",
-      "ell"
-    ]
+      "ell",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CPsecskY9hA39P",
@@ -328,9 +390,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vxArKPnysmUHAY",
@@ -342,7 +406,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ngoVbVTX6zCGIV",
@@ -354,7 +420,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d7ceQahDI43tup",
@@ -366,7 +434,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9mmZ0BZ38PIe2t",
@@ -378,7 +448,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PEVjzNHPPECh4n",
@@ -390,7 +462,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YykQRUU2Ub4a2V",
@@ -403,7 +477,9 @@
     "languages": [
       "eng",
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fbxlyDyUuyE5Qx",
@@ -415,7 +491,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NXkjHlTjGIiZTG",
@@ -427,7 +505,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BSsUYUJU1tLuT0",
@@ -439,20 +519,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "4NkRiyq3YJvkoq",
-    "name": "Futrzak.FM",
-    "stream_urls": [
-      "https://audio.futrzak.fm/futrzakfm-128",
-      "https://audio.futrzak.fm/futrzakfm-320"
     ],
     "country": "pl",
-    "languages": [
-      "pol",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4NkRiyq3YJvkoq",
@@ -480,7 +549,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Uvm8QRD6hoPYdm",
@@ -507,7 +578,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LM1A6P4jSwbUOy",
@@ -519,7 +592,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tyGdTkjO5xcNVU",
@@ -531,7 +606,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sUdKhW1e8csT3r",
@@ -543,7 +620,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u8gYlbd4bpE0Ab",
@@ -555,7 +634,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Byen9JFFO87zgR",
@@ -566,9 +647,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9n3Ar6H1j0tlQJ",
@@ -580,7 +663,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2xtr7yPyLD674s",
@@ -592,7 +677,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IuZcRFEvi2xuPX",
@@ -600,26 +687,16 @@
     "sources": {
       "streams": [
         "https://n08.radiojar.com/2fa0gbhr9bhvv",
-        "https://stream.radiojar.com/2fa0gbhr9bhvv",
-        "https://n0c.radiojar.com/2fa0gbhr9bhvv"
+        "https://n0c.radiojar.com/2fa0gbhr9bhvv",
+        "https://stream.radiojar.com/2fa0gbhr9bhvv"
       ]
     },
     "languages": [
       "pol",
       "rue"
-    ]
-  },
-  {
-    "nanoid": "sYVdfCik0hgZu7",
-    "name": "Macabris Mix Radio Station",
-    "sources": {
-      "streams": [
-        "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sYVdfCik0hgZu7",
@@ -645,7 +722,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x4suJfVRZuOCkP",
@@ -657,7 +736,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AT7NUuBCEKEMgU",
@@ -669,7 +750,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nSHqUkxrRJGUri",
@@ -682,20 +765,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cKezCsLvliAOng",
     "name": "Meloradio",
     "sources": {
       "streams": [
-        "https://ml.cdn.eurozet.pl/mel-net.mp3",
-        "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx"
+        "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx",
+        "https://ml.cdn.eurozet.pl/mel-net.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eQH0x042KuUCiD",
@@ -707,7 +794,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UMJsgIuV7FmPxn",
@@ -719,7 +808,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i0vyZQqCcmUFQ4",
@@ -731,7 +822,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zi0rq6fM7XSoXH",
@@ -743,7 +836,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "10ITGMalB6TfFO",
@@ -755,7 +850,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AsgXM863dkIeMT",
@@ -767,7 +864,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9mBtaUvJr3opdO",
@@ -779,7 +878,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iVVvyRWO51EY6p",
@@ -791,7 +892,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iquedxcArFhTas",
@@ -803,7 +906,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tl7SvDOIGoq1HW",
@@ -815,21 +920,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "hPmKV5j9RrqK6w",
-    "name": "Music Family",
-    "sources": {
-      "streams": [
-        "https://s3.slotex.pl:7216/stream"
-      ]
-    },
-    "languages": [
+      "deu",
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hPmKV5j9RrqK6w",
@@ -855,7 +950,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7hha5Il6sRM6OE",
@@ -867,7 +964,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0U6xHpNu4xsNPA",
@@ -879,7 +978,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EpA5SjDjH5EjrT",
@@ -891,7 +992,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "odl8bRAe248cM4",
@@ -903,7 +1006,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qOJRIYKzoEyA7u",
@@ -915,7 +1020,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jXuxcm1qgt6UKW",
@@ -927,19 +1034,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "4ytL1MCerO83pb",
-    "name": "Niepokalana.fm",
-    "sources": {
-      "streams": [
-        "https://stream2.technologicznie.net/niepokalana_fm.mp3"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GeR6SqJjkHTRXl",
@@ -951,19 +1048,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "Wm1UGVbIEXeiaa",
-    "name": "Nocne Radio",
-    "sources": {
-      "streams": [
-        "https://stream.nocneradio.pl/"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eIthXe97uhQmFz",
@@ -975,19 +1062,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PkmmD4uifczcY8",
     "name": "Pallotti.fm",
-    "stream_urls": [
-      "https://s1.slotex.pl:7074/stream",
-      "https://s1.slotex.pl:7074/stream/"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl:7074/stream"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BC87X58mNmn7gS",
@@ -1000,7 +1091,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5twdNJB9yiv3wK",
@@ -1012,7 +1105,79 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TecqYcd4gMoqST",
+    "name": "Polskie Radio 24",
+    "sources": {
+      "streams": [
+        "https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CE7bN82b8C4agQ",
+    "name": "Polskie Radio Czwórka",
+    "sources": {
+      "streams": [
+        "https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hXkXF19sqc4oXP",
+    "name": "Polskie Radio dla Ukrainy",
+    "sources": {
+      "streams": [
+        "https://stream85.polskieradio.pl/radio_ukraina/ukraina.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AupWZF6nq3xRHK",
+    "name": "Polskie Radio Dwójka",
+    "sources": {
+      "streams": [
+        "https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pqoon1m0Nrc3eY",
+    "name": "Polskie Radio Dzieciom",
+    "sources": {
+      "streams": [
+        "https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "apVtgNAvjaij6V",
@@ -1038,19 +1203,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "V3MMqwwlU0nkGz",
-    "name": "Polskie Radio Koszalin",
+    "nanoid": "7ACXQiJB1RNTMK",
+    "name": "Polskie Radio Kierowców",
     "sources": {
       "streams": [
-        "https://ssl-1.radiohost.pl:9680/stream"
+        "https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WQvazajX2pjCbG",
@@ -1062,7 +1231,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jaegLjwCHiTFC7",
@@ -1074,7 +1245,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dx7kILhOT2KG3K",
@@ -1086,7 +1259,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KCswcDXoLr5dFi",
@@ -1098,19 +1273,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "uM0F7Z6PjEnU4E",
-    "name": "Polskie Radio Słupsk",
+    "nanoid": "du0gO4qVhwU0MO",
+    "name": "Polskie Radio Trójka",
     "sources": {
       "streams": [
-        "https://ssl-1.radiohost.pl:8240/stream"
+        "https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Md0isVlcvmaQT8",
@@ -1122,34 +1301,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "PmAoJ9jvWO7skx",
-    "name": "Radio 100",
-    "stream_urls": [
-      "https://s3.slotex.pl:7278/stream/"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "7N65BfDLy4uEyx",
-    "name": "Radio 357",
-    "stream_urls": [
-      "https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx",
-      "https://n09a-eu.rcs.revma.com/ye5kghkgcm0uv",
-      "https://n23a-eu.rcs.revma.com/ye5kghkgcm0uv",
-      "https://n23a-eu.rcs.revma.com/an1ugyygzk8uv",
-      "https://n04a-eu.rcs.revma.com/an1ugyygzk8uv",
-      "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jmWzMxuTY4pQMf",
@@ -1161,7 +1315,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O6SkfGv9jvfpfQ",
@@ -1174,27 +1330,16 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "PLdv3CdqsApAre",
-    "name": "Radio 7 90.8 FM",
-    "stream_urls": [
-      "https://stream.radio7.pl:443/radio7.mp3"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
     ],
     "country": "pl",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PmAoJ9jvWO7skx",
-    "name": "Radio 100",
+    "nanoid": "PLdv3CdqsApAre",
+    "name": "Radio 7 90.8 FM",
     "sources": {
       "streams": [
-        "https://s3.slotex.pl:7278/stream"
+        "https://stream.radio7.pl/radio7.mp3"
       ]
     },
     "languages": [
@@ -1208,9 +1353,9 @@
     "name": "Radio 357",
     "sources": {
       "streams": [
+        "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx",
         "https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx",
-        "https://n09a-eu.rcs.revma.com/ye5kghkgcm0uv",
-        "https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8"
+        "https://n04a-eu.rcs.revma.com/an1ugyygzk8uv"
       ]
     },
     "languages": [
@@ -1229,19 +1374,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "qyBhInhLWnIe4n",
-    "name": "Radio Aktywne",
-    "sources": {
-      "streams": [
-        "https://listen.radioaktywne.pl/ramp3"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f1cK5L77nPEEzP",
@@ -1253,7 +1388,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kCOXtBIXz8lDRn",
@@ -1265,7 +1402,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0ViwPpu9wT8uCF",
@@ -1277,7 +1416,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6UR4ET57lDLEsr",
@@ -1289,7 +1430,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eer4MfQnzLmtua",
@@ -1301,7 +1444,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lrkERHPsYmipzv",
@@ -1313,7 +1458,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3kPSR5wrMqLRD2",
@@ -1326,7 +1473,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cery4KqvIa084u",
@@ -1338,7 +1487,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yOGjskJVjLwkox",
@@ -1351,7 +1502,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ELnKJWypTT3Rmc",
@@ -1363,7 +1516,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zvocnRJntdov0h",
@@ -1375,7 +1530,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KX5HODkJnMGGjs",
@@ -1387,19 +1544,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "mUBzQaU6Vpl0D4",
-    "name": "Radio Bunt",
-    "sources": {
-      "streams": [
-        "https://cast6.asurahosting.com/proxy/radiobun/status-json.xsl"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mUBzQaU6Vpl0D4",
@@ -1416,18 +1563,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QYEXkfAZi6Mbxo",
-    "name": "Radio CCM",
-    "sources": {
-      "streams": [
-        "https://streaming.live365.com/a16565"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
     "nanoid": "Sx2TaGwLW5YaoQ",
     "name": "Radio Centrum Lublin 98.2 FM",
     "sources": {
@@ -1437,7 +1572,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wpeFTzGvSlPGVH",
@@ -1449,7 +1586,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uT49at2dhdgKAh",
@@ -1461,7 +1600,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7uJM1hxVgAZAx0",
@@ -1473,7 +1614,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pxNwJNOoWmgPXd",
@@ -1485,18 +1628,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "riz77awxZ0FaO3",
-    "name": "Radio Club Party",
-    "stream_urls": [
-      "https://s1.cmp3.eu:8555/listen.pls"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Sy9oQlkzLWKT8r",
@@ -1508,7 +1642,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d7M6HWPAsEBIk1",
@@ -1522,7 +1658,9 @@
     "languages": [
       "eng",
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ihNRIOPeYwxo9g",
@@ -1534,7 +1672,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KRNOBCzOD6rlOW",
@@ -1546,23 +1686,26 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TIYrqj5RwwJl1c",
     "name": "Radio Dźwięk",
-    "stream_urls": [
-      "https://streamhls.radiodzwiek.slask.pl/dzwiek-mp3",
-      "https://streamhls.radiodzwiek.slask.pl/dzwiek128",
-      "https://streamhls.radiodzwiek.slask.pl/dzwiek64",
-      "https://s3.slotex.pl:7408/;",
-      "https://streamhls.radiodzwiek.slask.pl/dzwiek"
+    "sources": {
+      "streams": [
+        "https://streamhls.radiodzwiek.slask.pl/dzwiek",
+        "https://s3.slotex.pl:7408/;",
+        "https://streamhls.radiodzwiek.slask.pl/dzwiek-mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "pol"
     ],
     "country": "pl",
-    "languages": [
-      "pol",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vRFL3UnJTumtUv",
@@ -1574,19 +1717,39 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u12HdmkMYBxbEO",
     "name": "Radio Eska - Do Pracy",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/6140-1.mp3",
-      "https://ic1.smcdn.pl/6140-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/6140-1.mp3",
+        "https://waw.ic.smcdn.pl/6140-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ksn5cbNeJPVcpz",
+    "name": "Radio Eska - Gorąca 20",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/6130-1.mp3",
+        "https://waw.ic.smcdn.pl/6130-1.mp3"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YUsBpevuDlCrC9",
@@ -1598,31 +1761,24 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "Ksn5cbNeJPVcpz",
-    "name": "Radio Eska - Gorąca 20",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/6130-1.mp3",
-      "https://ic1.smcdn.pl/6130-1.mp3"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fEAP00rA0IuBT0",
     "name": "Radio Eska - Impreska",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/6030-1.mp3",
-      "https://ic1.smcdn.pl/6030-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/6030-1.mp3",
+        "https://waw.ic.smcdn.pl/6030-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cjC32FavZmSJXn",
@@ -1634,7 +1790,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vwdy3y1w2QBqrC",
@@ -1646,60 +1804,16 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "1CPYb4hQ7sAcl4",
-    "name": "Radio Eska Białystok",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/2020-1.mp3"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "N2lbcVtEsgch5X",
-    "name": "Radio Eska Braniewo",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/2520-2.aac"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "G9ooZ1ethe9p32",
-    "name": "Radio Eska Bydgoszcz",
-    "stream_urls": [
-      "https://ic2.smcdn.pl/2030-1.mp3"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "9C3G289v2ICxgX",
-    "name": "Radio Eska Go",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/6200-1.mp3"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
     ],
     "country": "pl",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vHaY4ax0BO8i9l",
-    "name": "Radio Eska Elbląg",
+    "nanoid": "1CPYb4hQ7sAcl4",
+    "name": "Radio Eska Białystok",
     "sources": {
       "streams": [
-        "https://radio.stream.smcdn.pl/timeradio-p/2430-1.aac/playlist.m3u8"
+        "https://waw.ic.smcdn.pl/2020-1.mp3"
       ]
     },
     "languages": [
@@ -1709,11 +1823,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5ws7zoZv6M8Uev",
-    "name": "Radio Eska G100",
+    "nanoid": "N2lbcVtEsgch5X",
+    "name": "Radio Eska Braniewo",
     "sources": {
       "streams": [
-        "https://radio.stream.smcdn.pl/timeradio-p/6120-1.aac/playlist.m3u8"
+        "https://waw.ic.smcdn.pl/2520-2.aac"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G9ooZ1ethe9p32",
+    "name": "Radio Eska Bydgoszcz",
+    "sources": {
+      "streams": [
+        "https://ic2.smcdn.pl/2030-1.mp3"
       ]
     },
     "languages": [
@@ -1739,39 +1867,44 @@
   {
     "nanoid": "X48BOewvrAIDrR",
     "name": "Radio Eska Kraków",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/2070-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/2070-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SUiPIhX6AJR0KI",
     "name": "Radio Eska Kraśnik",
     "sources": {
       "streams": [
-        "https://ic1.smcdn.pl/2360-1.mp3",
-        "https://radio.stream.smcdn.pl/timeradio-p/2360-1.aac/playlist.m3u8"
+        "https://ic1.smcdn.pl/2360-1.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t77iobOxRIuwoh",
     "name": "Radio Eska Lublin",
     "sources": {
       "streams": [
-        "https://ic2.smcdn.pl/2130-1.mp3",
-        "https://radio.stream.smcdn.pl/timeradio-p/2130-1.aac/playlist.m3u8"
+        "https://ic2.smcdn.pl/2130-1.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TdxPSdcCLcBsOA",
@@ -1784,40 +1917,51 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jEtAtQFWGPCbPU",
     "name": "Radio Eska Ostrzeszów",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/2500-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://waw.ic.smcdn.pl/2500-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f7DCc7LjsxLXBR",
     "name": "Radio Eska Poznań",
-    "stream_urls": [
-      "https://ic2.smcdn.pl/2140-1.aac"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic2.smcdn.pl/2140-1.aac"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IkDBLYddBpFdDU",
     "name": "Radio Eska Przemyśl",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/2320-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://waw.ic.smcdn.pl/2320-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cHw41q84OuFvd3",
@@ -1825,24 +1969,29 @@
     "sources": {
       "streams": [
         "https://ic2.smcdn.pl/5380-1.mp3",
-        "https://n08-us.rcs.revma.com/1nnezw8qz7zuv"
+        "https://n05-us1.rcs.revma.com/1nnezw8qz7zuv"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2UlZ0kDQ8JD1Ml",
     "name": "Radio Eska Rzeszów",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/2240-1.mp3",
-      "https://waw.ic.smcdn.pl/2240-1.aac"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/2240-1.mp3",
+        "https://waw.ic.smcdn.pl/2240-1.aac"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QayWw03Q3uNy5h",
@@ -1854,43 +2003,52 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4E2eCga2getwdR",
     "name": "Radio Eska Szczecin",
     "sources": {
       "streams": [
-        "https://ic1.smcdn.pl/2260-1.mp3",
-        "https://radio.stream.smcdn.pl/timeradio-p/2260-1.aac/playlist.m3u8"
+        "https://ic1.smcdn.pl/2260-1.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IHITCbJFpozjKe",
     "name": "Radio Eska Tarnów",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/2210-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/2210-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KOoN0WQiIBLtuc",
     "name": "Radio Eska Warszawa",
-    "stream_urls": [
-      "https://waw.ic.smcdn.pl/2380-2.aac",
-      "https://waw.ic.smcdn.pl/2380-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://waw.ic.smcdn.pl/2380-1.mp3",
+        "https://waw.ic.smcdn.pl/2380-2.aac"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OP9xHP4KoM3HFD",
@@ -1902,20 +2060,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JgKa2ndxOvdCyf",
     "name": "Radio Eska Zamość",
     "sources": {
       "streams": [
-        "https://ic2.smcdn.pl/2230-1.mp3",
-        "https://radio.stream.smcdn.pl/timeradio-p/2230-1.aac/playlist.m3u8"
+        "https://ic2.smcdn.pl/2230-1.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "haENT37pMHCD39",
@@ -1927,43 +2088,37 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h1b0C07DEkuHpq",
     "name": "Radio Eska2 Rzeszów",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/1240-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://ic1.smcdn.pl/1240-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xrnj7lJ9TyRezi",
     "name": "Radio Eska2 Stalowa Wola",
     "sources": {
       "streams": [
-        "https://waw.ic.smcdn.pl/1370-1.mp3",
-        "https://radio.stream.smcdn.pl/timeradio-p/1370-1.aac/playlist.m3u8"
+        "https://waw.ic.smcdn.pl/1370-1.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "4fPPJdZIIfseXF",
-    "name": "Radio Eurodance Classic",
-    "sources": {
-      "streams": [
-        "https://quincy.torontocast.com:2965/stream"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dteZLjoUafiEVL",
@@ -1976,7 +2131,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "84n3eBYGHh6Fbj",
@@ -1988,31 +2145,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qJakHbXcAwcHJp",
     "name": "Radio Forty Plus",
     "sources": {
       "streams": [
-        "https://s1.slotex.pl:7178/listen.xtl"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "CDfs1Ed78xtxRX",
-    "name": "Radio FortyPlus",
-    "sources": {
-      "streams": [
+        "https://s1.slotex.pl:7178/listen.xtl",
         "https://s1.slotex.pl/shoutcast/7178/stream"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ykUUX6m09EkfAe",
@@ -2024,18 +2174,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "rSSQntbarDOuS5",
-    "name": "Radio Freee 89.9 FM",
-    "stream_urls": [
-      "https://streaming.radio.lublin.pl:8843/radiofreeeacp"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rSSQntbarDOuS5",
@@ -2061,7 +2202,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cX2o5L8OWRK7QG",
@@ -2073,7 +2216,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u58uVIhHQ4RhQo",
@@ -2085,7 +2230,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JcGE6O92usHLYp",
@@ -2097,7 +2244,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s2XJs4K3VeJMsQ",
@@ -2109,7 +2258,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZHvjqJhlVkKcSr",
@@ -2121,7 +2272,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "to0jfqijVrAh1Z",
@@ -2133,7 +2286,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nJAQoP16vqqcE2",
+    "name": "Radio Głos Nadziei",
+    "sources": {
+      "streams": [
+        "https://ssl-1.radiohost.pl:9548/index"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LdwCjjmRTEUvi0",
@@ -2145,7 +2314,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8xImsG9cZb9Zki",
@@ -2157,7 +2328,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4zDRSCjU73HT3c",
@@ -2169,7 +2342,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nzW89aX1hRerX0",
@@ -2181,29 +2356,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "nJAQoP16vqqcE2",
-    "name": "Radio Głos Nadziei",
-    "stream_urls": [
-      "https://ssl-1.radiohost.pl:9548/index"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "XBRfF8d3wpcHK1",
-    "name": "Radio Horyzont",
-    "stream_urls": [
-      "https://s1.slotex.pl:7328/stream/1/"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XBRfF8d3wpcHK1",
@@ -2229,7 +2384,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z6MAbgF2jSNQSI",
@@ -2241,7 +2398,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HTErVw2m6fYDLo",
@@ -2253,7 +2412,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "21O5Iz5VUc75u2",
@@ -2265,7 +2426,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BXw1bufJtYH0Ff",
+    "name": "Radio Kącik Rodzinny",
+    "sources": {
+      "streams": [
+        "https://s3.slotex.pl:7374/stream"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6PxObmHHcrDQOE",
@@ -2277,32 +2454,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aSqwgGT9PsE35z",
     "name": "Radio KChT",
     "sources": {
       "streams": [
-        "https://www.radioking.com/play/kcht/320404",
-        "https://listen.radioking.com/radio/274180/stream/320404"
+        "https://listen.radioking.com/radio/274180/stream/320404",
+        "https://www.radioking.com/play/kcht/320404"
       ]
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "QcJQYQb2cBOHdg",
-    "name": "Radio KECh Nowogard",
-    "sources": {
-      "streams": [
-        "https://s3.slotex.pl/shoutcast/7016/stream"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QcJQYQb2cBOHdg",
@@ -2328,7 +2497,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O2NAEbSnohf8cA",
@@ -2340,7 +2511,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SYk7qmzMlSbl62",
@@ -2352,31 +2525,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CsDJ5Hs4SlTaof",
     "name": "Radio Kuropatwa",
     "sources": {
       "streams": [
-        "https://n10.radiojar.com/ypspphhxfm8uv",
-        "https://stream.radiojar.com/ypspphhxfm8uv"
+        "https://stream.radiojar.com/ypspphhxfm8uv",
+        "https://n10.radiojar.com/ypspphhxfm8uv"
       ]
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "BXw1bufJtYH0Ff",
-    "name": "Radio Kącik Rodzinny",
-    "stream_urls": [
-      "https://s3.slotex.pl:7374/stream"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lwkQVVrmMswTbt",
@@ -2388,7 +2554,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hjkl6MstrIfeTO",
@@ -2400,7 +2568,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0uEmENkcFwKKgd",
@@ -2412,7 +2582,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f4uB68X3g8q6oK",
@@ -2424,7 +2596,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UzzmlYaIIX7oOz",
@@ -2436,7 +2610,65 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ctuQvcSxhvAVOr",
+    "name": "Radio Łódź",
+    "sources": {
+      "streams": [
+        "https://stream.radiolodz.pl/RadioLodz-1-HQ.aac"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9fjVGeRE5YBYkd",
+    "name": "Radio Łódź Extra",
+    "sources": {
+      "streams": [
+        "https://stream.radiolodz.pl/RadioLodz-2-HQ.aac"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yr6hogXbOjiibw",
+    "name": "Radio Łódź nad Wartą",
+    "sources": {
+      "streams": [
+        "https://stream.radiolodz.pl/RadioLodz-NW-HQ.aac"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R3OioucKtiZut9",
+    "name": "Radio Łódź Sport",
+    "sources": {
+      "streams": [
+        "https://stream.radiolodz.pl/RadioLodz-3-HQ.aac"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FGxvGuDjPUSs09",
@@ -2448,7 +2680,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dlTKg2hOsb6Eq0",
@@ -2460,7 +2694,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HSWnvLtMsehAYL",
@@ -2472,7 +2708,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QK8FbJ0pUshbHn",
@@ -2484,19 +2722,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "UYabtjMdsH0JOt",
-    "name": "Radio Marconi",
-    "sources": {
-      "streams": [
-        "https://stream12.hosterion.pl/stream/radiomarconi"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PLgxG7yPJg4zQF",
@@ -2508,7 +2736,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RC5FpL3Xg0LgTV",
@@ -2521,7 +2751,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HzZa5JcVwmIOxB",
@@ -2533,7 +2765,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rcGD2oRftisESP",
@@ -2545,7 +2779,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CsK71BKznrSxoW",
@@ -2557,7 +2793,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "isTjBgeYmIEy3N",
@@ -2569,7 +2807,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZwEWWJ6EzGTagp",
@@ -2581,7 +2821,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8wGdhxCNWOB7Jr",
@@ -2593,7 +2835,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VELylJAAWbSCHZ",
@@ -2605,7 +2849,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hKIHBhksl8gF0Q",
@@ -2617,7 +2863,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oNBSHvQiuW2Fn3",
@@ -2629,19 +2877,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "XmRdAP1SoeuD1N",
-    "name": "Radio Mittendrin",
-    "stream_urls": [
-      "https://s1.slotex.pl:7592/stream"
     ],
     "country": "pl",
-    "languages": [
-      "pol",
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XmRdAP1SoeuD1N",
@@ -2654,7 +2892,9 @@
     "languages": [
       "deu",
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wM0cuEtYJv4Q14",
@@ -2666,7 +2906,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TOHpdZ3Z9T5d6z",
@@ -2678,7 +2920,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q7253j6JgbMWPe",
@@ -2690,7 +2934,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hJyVyH1OzfTVfw",
@@ -2702,7 +2948,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4icQyQeyPSOAZA",
@@ -2714,7 +2962,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "skWf084EJi9mqA",
+    "name": "Radio NaTak",
+    "sources": {
+      "streams": [
+        "https://c30.radioboss.fm:8615/stream"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O1IN55Pk4aXsXW",
@@ -2726,7 +2990,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0XhYnc79K6exm5",
@@ -2738,7 +3004,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JgrYgO97UJNMRZ",
@@ -2752,7 +3020,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7aZj4iBQAS7LV8",
@@ -2760,29 +3030,6 @@
     "sources": {
       "streams": [
         "https://n04a-eu.rcs.revma.com/0004tehdxzzuv"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "w4TFpIyrbwGcGq",
-    "name": "Radio OIOM",
-    "stream_urls": [
-      "https://s3.slotex.pl:7240/stream"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "w4TFpIyrbwGcGq",
-    "name": "Radio OIOM",
-    "sources": {
-      "streams": [
-        "https://s3.slotex.pl:7240/stream"
       ]
     },
     "languages": [
@@ -2801,7 +3048,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LR9iM2kuaP7cDg",
@@ -2813,7 +3062,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pkq0SrlyQgGhfj",
@@ -2825,7 +3076,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4k6qcOEBllY1Kk",
@@ -2837,7 +3090,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tEgoE2J6CnHdIm",
@@ -2849,7 +3104,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4SQmfm1N4CNlQD",
@@ -2861,7 +3118,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RnS2t79dIFTL48",
@@ -2873,20 +3132,25 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A2hqpRhxHDurr1",
     "name": "Radio Paranormalium",
-    "stream_urls": [
-      "https://shoutcast.paranormalium.pl:8000/5",
-      "https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8",
-      "https://azuracast.paranormalium.pl/listen/radio_paranormalium/1"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://azuracast.paranormalium.pl/listen/radio_paranormalium/1",
+        "https://shoutcast.paranormalium.pl:8000/5",
+        "https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Jtk00sL2RQUx5J",
@@ -2898,7 +3162,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bYJZMpxuehK2XP",
@@ -2910,7 +3176,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nBSYlk6PL7SJUO",
@@ -2922,30 +3190,23 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "NjW8W47OI9bmAA",
-    "name": "Radio Pejpal",
-    "sources": {
-      "streams": [
-        "https://radio.pejpal.cloud/stream"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DSTYLM1kEvtrwq",
     "name": "Radio Pepis",
-    "stream_urls": [
-      "https://radiodht.com/stream_pepis/"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://radiodht.com/stream_pepis"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SAkOy7njVGoHC3",
@@ -2957,18 +3218,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "kpAoFeMSf188ww",
-    "name": "Radio Piotrków 98.2 FM",
-    "stream_urls": [
-      "https://stream.zeno.fm/vtt303z7n0quv"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bmXSNGJxDYT7Ur",
@@ -2982,7 +3234,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "50bu9HOKxT2E6j",
@@ -2994,20 +3248,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fjEEXf8qQe47cl",
     "name": "Radio Plus Gdańsk",
     "sources": {
       "streams": [
-        "https://pl04.cdn.eurozet.pl/plu-gdn.mp3",
-        "https://pl05.cdn.eurozet.pl/plu-gdn.mp3"
+        "https://pl05.cdn.eurozet.pl/plu-gdn.mp3",
+        "https://pl04.cdn.eurozet.pl/plu-gdn.mp3"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C9tJWeG4NVLAX7",
@@ -3019,7 +3277,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JCNaRNhocd70Gh",
@@ -3031,7 +3291,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3TtwVB9eWenjnC",
@@ -3043,7 +3305,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DCu6SbBZmNNXjw",
@@ -3055,7 +3319,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gvBY1iP5Fm1nP2",
@@ -3067,7 +3333,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "M7SwHt7FhGit3m",
@@ -3079,7 +3347,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xBQ9wQLFer4x7G",
@@ -3091,7 +3361,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JxCTA62DdwPZxs",
@@ -3103,7 +3375,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "N3PPFTi4CASork",
@@ -3115,7 +3389,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wS9eaf3lsQwbp4",
@@ -3127,7 +3403,25 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gmI98BgLRKU5rR",
+    "name": "Radio Poland",
+    "sources": {
+      "streams": [
+        "https://stream85.polskieradio.pl/pr5/pr5.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "pol",
+      "rus"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w2ibSRJxhSz5TT",
@@ -3139,7 +3433,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "czLQvf7kPkZP8S",
@@ -3151,7 +3447,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "73fU6H9jaaORv9",
@@ -3163,7 +3461,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VNs97Fzb0hIV24",
@@ -3175,31 +3475,24 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "0XtGQkKF1KEg0g",
-    "name": "Radio Praga",
-    "sources": {
-      "streams": [
-        "https://stream12.hosterion.pl/stream/radiopragapl/stream"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "859l9QDn7od3cc",
     "name": "Radio Prestige",
-    "stream_urls": [
-      "https://s3.slotex.pl/shoutcast/7524/stream",
-      "https://s3.slotex.pl/shoutcast/7076/stream"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://s3.slotex.pl/shoutcast/7076/stream",
+        "https://s3.slotex.pl/shoutcast/7524/stream"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zra83TKy5QvjFd",
@@ -3211,19 +3504,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "Ih1GIcbbVVDV1f",
-    "name": "Radio Radio",
-    "sources": {
-      "streams": [
-        "https://c16.radioboss.fm/stream/14"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3syk6jtp9Px27L",
@@ -3235,7 +3518,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "urKpqa9ECY3j9i",
@@ -3261,7 +3546,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JdS1Bysat4j0mR",
@@ -3273,44 +3560,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CLcJ0CgSxEyEGd",
     "name": "Radio RMF24",
     "sources": {
       "streams": [
-        "https://rs202-krk-cyfronet.rmfstream.pl/RMF24",
-        "https://rs201-krk.rmfstream.pl/RMF24"
+        "https://rs201-krk.rmfstream.pl/RMF24",
+        "https://rs202-krk-cyfronet.rmfstream.pl/RMF24"
       ]
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "8WYyT4xcxlbFEY",
-    "name": "Radio Safira",
-    "sources": {
-      "streams": [
-        "https://stream12.hosterion.pl/stream/safira"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "nCBxjLXNBwpQj8",
-    "name": "Radio Safira Kanoe",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/fxvq8uqcvuhvv"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SmTxW3uWzAUton",
@@ -3321,9 +3588,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "v57T6YHo0TVLhd",
@@ -3335,7 +3604,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ocj3fCBiSWsnsy",
@@ -3347,7 +3618,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ysOD0o6LpnqUSd",
@@ -3359,7 +3632,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LZtr7UpYEL09pG",
@@ -3371,7 +3646,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "svD2HkdxWGk8ia",
+    "name": "Radio Śląsk",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl:7022/stream"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pr5uMZ4e8BS8sh",
@@ -3383,7 +3674,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "I7v1MJJaqXjJcd",
@@ -3395,7 +3688,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xakmZLDMyU6HNO",
@@ -3407,10 +3702,12 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "CKhtwW0ciakrAX",
+    "nanoid": "PmAoJ9jvWO7skx",
     "name": "Radio Sto",
     "sources": {
       "streams": [
@@ -3419,7 +3716,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bxeUVFqzY7z2tC",
@@ -3431,7 +3730,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SWCdlb699WmuIv",
@@ -3443,7 +3744,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "V30R2HAcuS50np",
@@ -3455,7 +3758,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KsRuShOPOd1aLI",
@@ -3467,7 +3772,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QuxAsV8g4kHtUB",
+    "name": "Radio Świnoujście",
+    "sources": {
+      "streams": [
+        "https://stream.rcast.net/62853"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iMO4B6VsOYtcPF",
@@ -3479,19 +3800,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "zORdIzdjyjD2zS",
-    "name": "Radio Tango Uno",
-    "sources": {
-      "streams": [
-        "https://radiotangouno-online.pl/radio/8000/radio.mp3"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zORdIzdjyjD2zS",
@@ -3517,7 +3828,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CvShwlsvTDXjdw",
@@ -3530,7 +3843,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nCCDi1ll5GUYBX",
@@ -3542,7 +3857,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f9v6lvhXZhPlzc",
@@ -3554,7 +3871,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dPMtcic4UlcleG",
@@ -3566,7 +3885,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aDVY9w1TNcjggd",
@@ -3578,7 +3899,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e8709GywpaaDO9",
@@ -3590,7 +3913,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PaIJj0OPTG2Lfm",
@@ -3602,18 +3927,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qJVFsw0PP5XWl1",
     "name": "Radio Vanessa",
-    "stream_urls": [
-      "https://s1.slotex.pl:7358/;;"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl:7358/;",
+        "https://s1.slotex.pl:7358/;;"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vl90CKyIq43foD",
@@ -3625,7 +3956,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rCQThSBvQbfSdU",
@@ -3637,7 +3970,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U07cce6AY4UVzy",
@@ -3649,7 +3984,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kXxy6wnkZ6xRcu",
@@ -3661,7 +3998,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F1LhwmYcK9zmOo",
@@ -3673,7 +4012,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K0kvw6paafeiVy",
@@ -3685,7 +4026,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CqIrbx0MjiAxvL",
@@ -3697,7 +4040,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K5ECWPxu5iFL50",
@@ -3709,21 +4054,39 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kPzwYKt8PFvmTh",
     "name": "Radio ZET",
-    "stream_urls": [
-      "https://zt01.cdn.eurozet.pl/zet-old.mp3",
-      "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx",
-      "https://zt01.cdn.eurozet.pl/zet-old.mp3",
-      "https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx",
+        "https://zt01.cdn.eurozet.pl/zet-net.mp3",
+        "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "opZhG8SfYUSR3a",
+    "name": "Radio ZET 90",
+    "sources": {
+      "streams": [
+        "https://zt02.cdn.eurozet.pl/ZET090.mp3"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ASIX7FARV3yW1a",
@@ -3735,18 +4098,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "opZhG8SfYUSR3a",
-    "name": "Radio ZET 90",
-    "stream_urls": [
-      "https://zt02.cdn.eurozet.pl/ZET090.mp3"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mwEm3Oqus1ExsG",
@@ -3758,7 +4112,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uUedVoj3Iv4yvc",
@@ -3770,7 +4126,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aD2iuopzzzglvk",
@@ -3783,7 +4141,9 @@
     "languages": [
       "pol",
       "spa"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zzkaqnAtdk7mDp",
@@ -3795,7 +4155,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xT39xB0ylDTL1X",
@@ -3807,7 +4169,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tcuiKaS36LLslw",
@@ -3819,7 +4183,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1T0OOXQyi8ouCt",
@@ -3831,7 +4197,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a4ueJpmWSjAHcW",
@@ -3843,7 +4211,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mU5qRDfSXjZVMO",
@@ -3855,18 +4225,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "OzAXnlaPP0hTGW",
-    "name": "Radio Ziemi Wieluńskiej",
-    "stream_urls": [
-      "https://stream2.nadaje.com:8023/;stream"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OzAXnlaPP0hTGW",
@@ -3885,16 +4246,18 @@
   {
     "nanoid": "mk4xydxXljkbvd",
     "name": "Radio Złote Przeboje",
-    "stream_urls": [
-      "https://radiostream.pl/tuba8928-1.mp3",
-      "https://radiostream.pl/tuba8900-1.mp3",
-      "https://radiostream.pl/tuba8940-1.mp3",
-      "https://radiostream.pl/tuba9-1.mp3"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://radiostream.pl/tuba8900-1.mp3",
+        "https://radiostream.pl/tuba8928-1.mp3",
+        "https://radiostream.pl/tuba9-1.mp3"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "crIjlBIPfjGuii",
@@ -3906,7 +4269,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E607f5btZ7ipV5",
@@ -3918,7 +4283,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xmzOchXUp8FeJZ",
@@ -3930,62 +4297,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "ctuQvcSxhvAVOr",
-    "name": "Radio Łódź",
-    "stream_urls": [
-      "https://stream.radiolodz.pl/RadioLodz-1-HQ.aac"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "9fjVGeRE5YBYkd",
-    "name": "Radio Łódź Extra",
-    "stream_urls": [
-      "https://stream.radiolodz.pl/RadioLodz-2-HQ.aac"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "yr6hogXbOjiibw",
-    "name": "Radio Łódź nad Wartą",
-    "stream_urls": [
-      "https://stream.radiolodz.pl/RadioLodz-NW-HQ.aac"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "R3OioucKtiZut9",
-    "name": "Radio Łódź Sport",
-    "stream_urls": [
-      "https://stream.radiolodz.pl/RadioLodz-3-HQ.aac"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "svD2HkdxWGk8ia",
-    "name": "Radio Śląsk",
-    "stream_urls": [
-      "https://s1.slotex.pl:7022/stream"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zKfHU3B2rkMmLn",
@@ -4011,7 +4325,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YZQuyy6o14locL",
@@ -4024,7 +4340,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2X2ONFqcxoikqO",
@@ -4051,7 +4369,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3yMqCUCA9ZxZWT",
@@ -4077,7 +4397,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wI9nWNJC45CAww",
@@ -4090,7 +4412,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "chPo2ZFdXJjLkl",
@@ -4102,7 +4426,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3cAOcGVVEQbtt4",
@@ -4114,7 +4440,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GNKQ0cwE6018Ec",
@@ -4126,18 +4454,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qBuyvdKO8rSxeA",
     "name": "RMC - Radio Muzyka Człowiek",
-    "stream_urls": [
-      "https://s1.slotex.pl:7030/stream/"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl:7030/stream"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "79KR8GyPzkj1XC",
@@ -4149,7 +4482,163 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WPnpPdzf1SjmZL",
+    "name": "RMF 3 Pop Rock",
+    "sources": {
+      "streams": [
+        "https://rs102-krk-cyfronet.rmfstream.pl/RMF3"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YxFn6shrif8k8g",
+    "name": "RMF 4 Dance & RNB",
+    "sources": {
+      "streams": [
+        "https://rs103-krk-cyfronet.rmfstream.pl/RMF4"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AGQjucygQBkrPv",
+    "name": "RMF 5 Łagodne Przeboje",
+    "sources": {
+      "streams": [
+        "https://rs102-krk.rmfstream.pl/RMF5"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wG1iHyPpdZ4xvc",
+    "name": "RMF 36 lat",
+    "sources": {
+      "streams": [
+        "https://rs101-krk-cyfronet.rmfstream.pl/20LAT"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XDUogjJ0ZP4pdX",
+    "name": "RMF 50s",
+    "sources": {
+      "streams": [
+        "https://rs101-krk.rmfstream.pl/50S"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BxfErrJlSKjom4",
+    "name": "RMF 60s",
+    "sources": {
+      "streams": [
+        "https://rs202-krk.rmfstream.pl/60S"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "37W2ILwezNAzUq",
+    "name": "RMF 70s",
+    "sources": {
+      "streams": [
+        "https://rs203-krk-cyfronet.rmfstream.pl/70S"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j5uYdSp4xYMM1U",
+    "name": "RMF 80s",
+    "sources": {
+      "streams": [
+        "https://rs203-krk-cyfronet.rmfstream.pl/80S"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1JaJX2fvknpd9u",
+    "name": "RMF 80s Disco",
+    "sources": {
+      "streams": [
+        "https://rs101-krk.rmfstream.pl/80SDISCO"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "50jLZPJy9FNYhq",
+    "name": "RMF 90s",
+    "sources": {
+      "streams": [
+        "https://rs203-krk-cyfronet.rmfstream.pl/90S"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uVYEHGzjYxcyK6",
+    "name": "RMF 90s Dance",
+    "sources": {
+      "streams": [
+        "https://rs103-krk-cyfronet.rmfstream.pl/90SDANCE"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "19vs8xsLb2QDxN",
@@ -4161,128 +4650,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "WPnpPdzf1SjmZL",
-    "name": "RMF 3 Pop Rock",
-    "stream_urls": [
-      "https://rs102-krk-cyfronet.rmfstream.pl/RMF3"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "wG1iHyPpdZ4xvc",
-    "name": "RMF 36 lat",
-    "stream_urls": [
-      "https://rs101-krk-cyfronet.rmfstream.pl/20LAT"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "YxFn6shrif8k8g",
-    "name": "RMF 4 Dance & RNB",
-    "stream_urls": [
-      "https://rs103-krk-cyfronet.rmfstream.pl/RMF4"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "AGQjucygQBkrPv",
-    "name": "RMF 5 Łagodne Przeboje",
-    "stream_urls": [
-      "https://rs102-krk.rmfstream.pl/RMF5"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "XDUogjJ0ZP4pdX",
-    "name": "RMF 50s",
-    "stream_urls": [
-      "https://rs101-krk.rmfstream.pl/50S"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "BxfErrJlSKjom4",
-    "name": "RMF 60s",
-    "stream_urls": [
-      "https://rs202-krk.rmfstream.pl/60S"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "37W2ILwezNAzUq",
-    "name": "RMF 70s",
-    "stream_urls": [
-      "https://rs203-krk-cyfronet.rmfstream.pl/70S"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "j5uYdSp4xYMM1U",
-    "name": "RMF 80s",
-    "stream_urls": [
-      "https://rs203-krk-cyfronet.rmfstream.pl/80S"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "1JaJX2fvknpd9u",
-    "name": "RMF 80s Disco",
-    "stream_urls": [
-      "https://rs101-krk.rmfstream.pl/80SDISCO"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "50jLZPJy9FNYhq",
-    "name": "RMF 90s",
-    "stream_urls": [
-      "https://rs203-krk-cyfronet.rmfstream.pl/90S"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "uVYEHGzjYxcyK6",
-    "name": "RMF 90s Dance",
-    "stream_urls": [
-      "https://rs103-krk-cyfronet.rmfstream.pl/90SDANCE"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "okbNXwUUaARUtM",
@@ -4294,7 +4664,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BYC4oafCCYmspz",
@@ -4306,19 +4678,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "zfPnm9a5BA693Y",
-    "name": "RMF Beatlemania",
-    "sources": {
-      "streams": [
-        "https://rs203-krk.rmfstream.pl/BEATLEMANIA"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZWVaDlbGZ7ugiJ",
@@ -4330,19 +4692,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "9GczIAzeoa5031",
-    "name": "RMF Celtic",
-    "sources": {
-      "streams": [
-        "https://rs102-krk-cyfronet.rmfstream.pl/CELTIC"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HMgGKzc8ArmwPf",
@@ -4354,7 +4706,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nJu47IDHoPjmPL",
@@ -4366,7 +4720,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Eb9q6Cgye96vTA",
@@ -4378,7 +4734,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LMD8fDkE5ZQrWK",
@@ -4390,7 +4748,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9Lwx2bLajAuYFO",
@@ -4402,19 +4762,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "4yj1Q3Vcuou0hm",
-    "name": "RMF Cuba",
-    "sources": {
-      "streams": [
-        "https://rs202-krk-cyfronet.rmfstream.pl/CUBA"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "haMucXyBFa19VQ",
@@ -4426,19 +4776,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "SupsFM1fHTIk0V",
-    "name": "RMF Depeche Mode",
-    "sources": {
-      "streams": [
-        "https://rs202-krk.rmfstream.pl/DEPECHEMODE"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q46csBzRZdmWwl",
@@ -4450,7 +4790,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iCjkwdw7F5zNXW",
@@ -4462,7 +4804,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "luzzRWIy9t9hBx",
@@ -4474,32 +4818,24 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uXQguVBW6Kj1Mh",
     "name": "RMF FM",
-    "stream_urls": [
-      "https://rs203-krk-cyfronet.rmfstream.pl/RMFFM48",
-      "https://rs101-krk.rmfstream.pl/rmf_fm"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "h6wVhRpCYwdQZd",
-    "name": "RMF Français",
     "sources": {
       "streams": [
-        "https://rs203-krk-cyfronet.rmfstream.pl/FRANCAIS"
+        "https://rs101-krk.rmfstream.pl/rmf_fm",
+        "https://rs203-krk-cyfronet.rmfstream.pl/RMFFM48"
       ]
     },
     "languages": [
-      "pol",
-      "fra"
-    ]
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "utKOyXo3YiYs5q",
@@ -4511,19 +4847,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "BoROSEyXPOpBDY",
-    "name": "RMF Grunge",
-    "sources": {
-      "streams": [
-        "https://rs201-krk.rmfstream.pl/GRUNGE"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D6jLsv0Iw0BifO",
@@ -4535,7 +4861,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J1bUNC2nkzIAB5",
@@ -4547,7 +4875,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1NtI10dYVJCym4",
@@ -4559,7 +4889,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AHqYKnEfsV0P1r",
@@ -4570,9 +4902,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "kor"
-    ]
+      "kor",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gYRrJ2MKDojTZu",
@@ -4584,19 +4918,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "fq7QoSX8D71y1I",
-    "name": "RMF Lady Pank",
-    "sources": {
-      "streams": [
-        "https://rs201-krk.rmfstream.pl/LADYPANK"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jTvn83xEgcZzlV",
@@ -4608,7 +4932,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yibCkIglUZ0V1P",
@@ -4620,7 +4946,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "V2ARpBHtBFj2Rx",
@@ -4632,7 +4960,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DOUwnwqxRgrilE",
@@ -4644,7 +4974,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gjltfLLggAlPsp",
@@ -4656,7 +4988,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ULgG5PsbJ1ZpH9",
@@ -4668,7 +5002,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F0GeIhTNafzAY4",
@@ -4680,7 +5016,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R3xxjcqDwv5ebw",
@@ -4692,7 +5030,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c6bTBDlOXNnNN4",
@@ -4704,7 +5044,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b6p9wMJIVMxb0q",
@@ -4716,7 +5058,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Eib5UReaqqvxis",
@@ -4728,19 +5072,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "Xg0L5NT3ALFwgA",
-    "name": "RMF MAXX Sunrise Festival",
+    "nanoid": "5fwoHICkZGURKr",
+    "name": "RMF MAXX Śląsk",
     "sources": {
       "streams": [
-        "https://rs201-krk.rmfstream.pl/MAXXSUNF"
+        "https://rs201-krk.rmfstream.pl/MAXXXSLK"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9hYkes0ptVXKb6",
@@ -4752,7 +5100,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HM0Hu4V1Ukm45P",
@@ -4764,7 +5114,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ClDkIDUjMyxR1x",
@@ -4776,30 +5128,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "5fwoHICkZGURKr",
-    "name": "RMF MAXX Śląsk",
-    "stream_urls": [
-      "https://rs201-krk.rmfstream.pl/MAXXXSLK"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "VMJvfBJwm1SHPR",
-    "name": "RMF Michael Jackson",
-    "sources": {
-      "streams": [
-        "https://rs202-krk-cyfronet.rmfstream.pl/MICHALEJACKSON"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zUSSS9edjUL5el",
@@ -4811,7 +5142,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FcNxpPZkKIbdmD",
@@ -4823,7 +5156,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G3903ohvaRDMUV",
@@ -4835,7 +5170,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "r7vm7bdGOYQtws",
@@ -4847,7 +5184,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D7aSxZQmTMLLoL",
@@ -4859,7 +5198,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w5wIuKmEDGTjhB",
@@ -4871,7 +5212,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3RGNg8G3rIIi5R",
@@ -4883,7 +5226,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8E3eFDUPgFtHe5",
@@ -4895,7 +5240,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iIBMI6on02K9Io",
@@ -4907,7 +5254,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wKMBAe5D5cyBGM",
@@ -4919,7 +5268,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pgRZWnhzg88tnK",
@@ -4931,7 +5282,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "p9qYIOGAv7a55n",
@@ -4943,7 +5296,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IDsFvVlMYy5riD",
@@ -4955,7 +5310,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K3LRb38ECtkw1i",
@@ -4967,7 +5324,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "shisw970KhL99O",
@@ -4979,7 +5338,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ranKQpv4wAw22R",
@@ -4991,31 +5352,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "VmeskbIbbCiU5t",
-    "name": "RMF Queen",
-    "sources": {
-      "streams": [
-        "https://rs202-krk-cyfronet.rmfstream.pl/QUEEN"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "YSBCLZoZsxRIaX",
-    "name": "RMF Reggae",
-    "sources": {
-      "streams": [
-        "https://rs101-krk.rmfstream.pl/REGGAE"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qviBGNZuLxd5Zl",
@@ -5027,7 +5366,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zzy1MmachuCPBx",
@@ -5039,7 +5380,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KmXesjqByHVRr4",
@@ -5051,7 +5394,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bD2luohJ6OakOr",
+    "name": "RMF Słoneczne Przeboje",
+    "sources": {
+      "streams": [
+        "https://rs101-krk-cyfronet.rmfstream.pl/SPRZEBOJE"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AkZgTssEKMQafd",
@@ -5063,7 +5422,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GWLm2eyj4JTbrd",
@@ -5075,7 +5436,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8CXj5INoJca4i2",
+    "name": "RMF Święta",
+    "sources": {
+      "streams": [
+        "https://rs101-krk-cyfronet.rmfstream.pl/SWIETA"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sKtXLbGNux8zL5",
@@ -5087,18 +5464,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "bD2luohJ6OakOr",
-    "name": "RMF Słoneczne Przeboje",
-    "stream_urls": [
-      "https://rs101-krk-cyfronet.rmfstream.pl/SPRZEBOJE"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0NsxrHaa84ocUI",
@@ -5110,42 +5478,23 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "E6IeL7DxbRdJgs",
-    "name": "RMF Top 30 PL",
-    "sources": {
-      "streams": [
-        "https://rs203-krk-cyfronet.rmfstream.pl/TOP5PL"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "YUsBOYTbAuBSH6",
-    "name": "RMF Top 30 Pop",
-    "sources": {
-      "streams": [
-        "https://rs202-krk-cyfronet.rmfstream.pl/TOP5POP"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zN1RZ0xpZymynk",
     "name": "RMF Top 5",
-    "stream_urls": [
-      "https://rs202-krk.rmfstream.pl/TOP5"
-    ],
-    "country": "pl",
+    "sources": {
+      "streams": [
+        "https://rs202-krk.rmfstream.pl/TOP5"
+      ]
+    },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ub9NvLiT5mwCLy",
@@ -5157,7 +5506,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZG1GHHProyplst",
@@ -5169,7 +5520,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5mSl13QP8P5U7o",
@@ -5181,7 +5534,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h58iAxUkoy96Vv",
@@ -5193,7 +5548,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XZvKhLkIiKx7YC",
@@ -5205,7 +5562,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U4EG9OpL6RKhk7",
@@ -5217,18 +5576,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "8CXj5INoJca4i2",
-    "name": "RMF Święta",
-    "stream_urls": [
-      "https://rs101-krk-cyfronet.rmfstream.pl/SWIETA"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fc5fWQtP0SHQC3",
@@ -5240,19 +5590,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "cYo2OOms0BDNXR",
-    "name": "Rock Radio Klasyka Rocka",
-    "sources": {
-      "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ROCK.mp3"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MfUNt5CkqJT7YH",
@@ -5264,7 +5604,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lev7dMphJRfZtz",
@@ -5276,7 +5618,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yitBg1zxf2LJS3",
@@ -5288,32 +5632,53 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "6udDTi7uBjSXjv",
-    "name": "SmoothJazz.com.pl",
-    "stream_urls": [
-      "https://bcast.vigormultimedia.com:48888/sjcomplflac",
-      "https://bcast.vigormultimedia.com:48888/sjcompl320mp3",
-      "https://bcast.vigormultimedia.com:48888/sjcompl64aac"
     ],
     "country": "pl",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "rdLa6M7pdoWEh0",
-    "name": "Studio Kołobrzeg",
+    "nanoid": "oly9eqJQ8ZiJ6h",
+    "name": "Śląskie Radio",
     "sources": {
       "streams": [
-        "https://ssl-1.radiohost.pl:11578/stream"
+        "https://stream10.hosterion.pl:7032/;"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5sSukYP3h3HTRC",
+    "name": "Slonskie Radio Hitmix",
+    "sources": {
+      "streams": [
+        "https://s1.slotex.pl:7294/stream/1/"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6udDTi7uBjSXjv",
+    "name": "SmoothJazz.com.pl",
+    "sources": {
+      "streams": [
+        "https://bcast.vigormultimedia.com:48888/sjcompl192aac",
+        "https://bcast.vigormultimedia.com:48888/sjcomplflac",
+        "https://bcast.vigormultimedia.com:48888/sjcompl320mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9ITJ8GajikkTAg",
@@ -5325,7 +5690,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fbfP9Th8Pw0qx5",
@@ -5337,18 +5704,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "TN0aNM81fKS8SN",
-    "name": "SuperNova Jelenia Góra",
-    "stream_urls": [
-      "https://ic1.smcdn.pl/1480-1.mp3"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TN0aNM81fKS8SN",
@@ -5374,7 +5732,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7pdzzojfOPTHcZ",
@@ -5386,7 +5746,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nvm7lqsGz5vM5b",
@@ -5398,7 +5760,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GINzb6bjJqJvNS",
@@ -5410,7 +5774,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HeOZ1uZPiAIEm5",
@@ -5422,7 +5788,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HF7kCEMT9leI5d",
@@ -5434,7 +5802,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NbP12DEOefgLb6",
@@ -5446,7 +5816,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JJdggADiN1P7dc",
@@ -5458,7 +5830,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t1envOsrvaBZUr",
@@ -5470,7 +5844,23 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7NUQVOLgheFKlv",
+    "name": "TOP80.PL",
+    "sources": {
+      "streams": [
+        "https://top80.pl:8000/listen.mp3"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2LlwCsCCAKMjBm",
@@ -5482,7 +5872,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9iBeEf3NuJglMH",
@@ -5494,7 +5886,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Znu3xbeEnrUCbH",
@@ -5506,7 +5900,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F17BG7B4RJCbYw",
@@ -5518,7 +5914,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tNBgvHPTpLmzA9",
@@ -5544,7 +5942,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HbjoL9Wr8WDaBf",
@@ -5556,7 +5956,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "r4Gb06FyVPN1de",
@@ -5568,7 +5970,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OO6akwVkkm7XAy",
@@ -5580,7 +5984,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZFuipuSTnbdAcY",
@@ -5592,7 +5998,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UgqQenH4st2H6N",
@@ -5604,7 +6012,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rC1xZL4Y6omMBg",
@@ -5616,7 +6026,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AQ3DngE3Yz5vMf",
@@ -5628,41 +6040,8 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "YpQqVgZ7lo8F1V",
-    "name": "Xvibe",
-    "sources": {
-      "streams": [
-        "https://xvibe.pl/stream.php"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "ZySAhJzg9rhnRa",
-    "name": "Zaebista Imprezka",
-    "sources": {
-      "streams": [
-        "https://s1.slotex.pl:7722/stream"
-      ]
-    },
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "oly9eqJQ8ZiJ6h",
-    "name": "Śląskie Radio",
-    "stream_urls": [
-      "https://stream10.hosterion.pl:7032/;"
     ],
     "country": "pl",
-    "languages": [
-      "pol"
-    ]
+    "isGeoBlocked": false
   }
 ]

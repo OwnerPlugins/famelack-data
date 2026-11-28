@@ -1,17 +1,5 @@
 [
   {
-    "nanoid": "1zaGqt4MXflzop",
-    "name": "Chwitiweb",
-    "stream_urls": [
-      "https://www.radioking.com/play/chwitiweb",
-      "https://listen.radioking.com/radio/190309/stream/232540"
-    ],
-    "country": "gf",
-    "languages": [
-      "fra"
-    ]
-  },
-  {
     "nanoid": "vmjb6vEq5PRhJ0",
     "name": "Chérie FM Guyane",
     "sources": {
@@ -21,7 +9,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "gf",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PVY0QefAAEL2gZ",
@@ -33,18 +23,8 @@
     },
     "languages": [
       "fra"
-    ]
-  },
-  {
-    "nanoid": "lmfsOSwRTh2Q9Y",
-    "name": "Radio Contact Vosges",
-    "sources": {
-      "streams": [
-        "https://s2.ssl-stream.com/listen/radio_contact/radio.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
+    ],
+    "country": "gf",
+    "isGeoBlocked": false
   }
 ]

@@ -1,16 +1,5 @@
 [
   {
-    "nanoid": "Xs3GI6E4TeLwyk",
-    "name": "Basma Radio",
-    "stream_urls": [
-      "https://mars.streamerr.co/8342/stream"
-    ],
-    "country": "ps",
-    "languages": [
-      "ara"
-    ]
-  },
-  {
     "nanoid": "Fzf2fcKppRKBN8",
     "name": "CAMP Radio",
     "sources": {
@@ -20,7 +9,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ps",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "30Ja2c4vX4xEBS",
@@ -37,16 +28,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ChNQgQEhbHOp9Q",
-    "name": "Radio Alhara",
-    "stream_urls": [
-      "https://n08.radiojar.com/78cxy6wkxtzuv",
-      "https://n02.radiojar.com/78cxy6wkxtzuv"
+    "nanoid": "ur7k0fGXdEYl8O",
+    "name": "Voice of Palestine",
+    "sources": {
+      "streams": [
+        "https://pbc.furrera.ps/voiceofpalestine/tracks-a1/mono.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
     ],
     "country": "ps",
-    "languages": [
-      "ara",
-      "eng"
-    ]
+    "isGeoBlocked": false
   }
 ]

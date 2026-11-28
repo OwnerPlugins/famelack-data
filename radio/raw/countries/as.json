@@ -9,7 +9,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "as",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZFQixfwkk2FtKW",
@@ -28,24 +30,16 @@
   {
     "nanoid": "pazXyDQR4SXI7g",
     "name": "FM106.1",
-    "stream_urls": [
-      "https://us3.streamingpulse.com/ssl/7038"
-    ],
-    "country": "as",
+    "sources": {
+      "streams": [
+        "https://stream.revma.ihrhls.com/zc2677/hls.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "9t0XElnp7AMu7T",
-    "name": "Rock FM 94.5",
-    "stream_urls": [
-      "https://rockfm.rockfm.com.tr:9450/"
     ],
     "country": "as",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aBTneDKTaqwvnt",
@@ -57,7 +51,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GYfp0RYMe36wDD",
+    "name": "V103 103.1 FM",
+    "sources": {
+      "streams": [
+        "https://ice26.securenetsystems.net/WVUV"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7Lx4vnZ1ifVuRb",
@@ -69,6 +79,8 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "as",
+    "isGeoBlocked": false
   }
 ]

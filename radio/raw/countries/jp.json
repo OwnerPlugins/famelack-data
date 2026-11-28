@@ -1,15 +1,18 @@
 [
   {
-    "nanoid": "qbJxgnvtKfuZ7u",
-    "name": "AFN The Eagle Misawa",
+    "nanoid": "mvDQPbI0k5qgTZ",
+    "name": "AFN Tokyo",
     "sources": {
       "streams": [
-        "https://22963.live.streamtheworld.com/AFNP_MSWAAC.aac"
+        "https://13743.live.streamtheworld.com/AFNP_TKO_SC",
+        "https://18433.live.streamtheworld.com/AFNP_TKO_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ClBrFkMYgy8GT3",
@@ -37,7 +40,9 @@
     "languages": [
       "jpn",
       "spa"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u91Fr4qgobRy3I",
@@ -49,7 +54,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QylK41BmjkSJhN",
@@ -61,7 +68,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tvciwj8VN4PZYW",
@@ -72,9 +81,11 @@
       ]
     },
     "languages": [
-      "jpn",
-      "eng"
-    ]
+      "eng",
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gk45cmg2UqUDt0",
@@ -86,7 +97,9 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SkfgVn0fNOJnyV",
@@ -112,7 +125,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8VyWtm4xcxuZ7M",
@@ -138,18 +153,9 @@
     },
     "languages": [
       "jpn"
-    ]
-  },
-  {
-    "nanoid": "zpqAPKwxHaAjAp",
-    "name": "Fuji Cyber Forest",
-    "stream_urls": [
-      "https://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3"
     ],
     "country": "jp",
-    "languages": [
-      "jpn"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zpqAPKwxHaAjAp",
@@ -166,20 +172,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QcdNMaoKaY56oV",
-    "name": "Gensokyo Radio",
-    "stream_urls": [
-      "https://stream.gensokyoradio.net/3/",
-      "https://stream.gensokyoradio.net/3",
-      "https://stream.gensokyoradio.net/2"
-    ],
-    "country": "jp",
-    "languages": [
-      "eng",
-      "jpn"
-    ]
-  },
-  {
     "nanoid": "KQjtzJrNHracQa",
     "name": "Gotanno FM",
     "sources": {
@@ -189,19 +181,9 @@
     },
     "languages": [
       "jpn"
-    ]
-  },
-  {
-    "nanoid": "xUQIWxoc69t5hM",
-    "name": "Hitsujikai Radio",
-    "sources": {
-      "streams": [
-        "https://streaming.radio.co/se4a8e6a93/listen"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oWppIKvjVIyNhz",
@@ -213,7 +195,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6P9XMkme9vVA1P",
@@ -225,7 +209,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tkvwYbuR8lDxtr",
@@ -237,7 +223,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ghvvkcTsn10ftC",
@@ -249,30 +237,24 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "94MyhVoCOXfKwc",
     "name": "J-Rock Powerplay",
-    "stream_urls": [
-      "https://kathy.torontocast.com:3340/stream",
-      "https://kathy.torontocast.com:3340/;"
-    ],
-    "country": "jp",
+    "sources": {
+      "streams": [
+        "https://kathy.torontocast.com:3340/;",
+        "https://kathy.torontocast.com:3340/stream"
+      ]
+    },
     "languages": [
       "jpn"
-    ]
-  },
-  {
-    "nanoid": "aV41RbWN0bgwyw",
-    "name": "J1 Hits",
-    "stream_urls": [
-      "https://jenny.torontocast.com:2000/stream/J1HITS"
     ],
     "country": "jp",
-    "languages": [
-      "jpn"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8d6j5xDXumU3d7",
@@ -284,19 +266,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MXmq6DBSJCVOW8",
     "name": "Jazz Sakura",
-    "stream_urls": [
-      "https://kathy.torontocast.com:3330/stream/1/",
-      "https://kathy.torontocast.com:3330/;"
-    ],
-    "country": "jp",
+    "sources": {
+      "streams": [
+        "https://kathy.torontocast.com:3330/;",
+        "https://kathy.torontocast.com:3330/stream/1/"
+      ]
+    },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "btObttcsMriUTe",
@@ -308,29 +295,34 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YvdaJ6C3HQyWZ2",
     "name": "LISTEN.moe",
-    "stream_urls": [
-      "https://listen.moe/stream",
-      "https://listen.moe/opus",
-      "https://listen.moe/fallback"
-    ],
-    "country": "jp",
+    "sources": {
+      "streams": [
+        "https://listen.moe/stream",
+        "https://listen.moe/fallback",
+        "https://listen.moe/opus"
+      ]
+    },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xxapVqcAdr1q8d",
     "name": "LISTEN.moe K-Pop",
     "sources": {
       "streams": [
-        "https://listen.moe/kpop/opus",
         "https://listen.moe/kpop/fallback",
-        "https://listen.moe/kpop/stream"
+        "https://listen.moe/kpop/stream",
+        "https://listen.moe/kpop/opus"
       ]
     },
     "languages": [
@@ -366,19 +358,24 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Plvw9Qb3OBzO6w",
     "name": "Nightwave Plaza",
-    "stream_urls": [
-      "https://radio.plaza.one/ogg_low",
-      "https://radio.plaza.one/opus"
-    ],
-    "country": "jp",
+    "sources": {
+      "streams": [
+        "https://radio.plaza.one/ogg_low",
+        "https://radio.plaza.one/opus"
+      ]
+    },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TptjrhHsf98RTF",
@@ -390,7 +387,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oy2nOYg9Yke0ON",
@@ -402,18 +401,9 @@
     },
     "languages": [
       "jpn"
-    ]
-  },
-  {
-    "nanoid": "GIbt9MdLkqXnrn",
-    "name": "Otohama Coastal Soundscape",
-    "stream_urls": [
-      "https://mp3s.nc.u-tokyo.ac.jp/OTSUCHI_CyberForest.mp3"
     ],
     "country": "jp",
-    "languages": [
-      "jpn"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GIbt9MdLkqXnrn",
@@ -452,9 +442,11 @@
       ]
     },
     "languages": [
-      "jpn",
-      "eng"
-    ]
+      "eng",
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yPyCSiyhZxDAJV",
@@ -495,7 +487,9 @@
     "languages": [
       "eng",
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hix2RCNQQaR66D",
@@ -514,11 +508,14 @@
   {
     "nanoid": "lTIYUe2Gg7Rs83",
     "name": "Rainwave All",
-    "stream_urls": [
-      "https://relay.rainwave.cc/all.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://relay.rainwave.cc/all.mp3"
+      ]
+    },
+    "languages": [],
     "country": "jp",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9h2tQJO5TrD091",
@@ -530,7 +527,9 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yBrRbgcObTNMkr",
@@ -542,9 +541,11 @@
       ]
     },
     "languages": [
-      "jpn",
-      "eng"
-    ]
+      "eng",
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AC5emH4TVdWSvt",
@@ -556,7 +557,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6RAXOTQUJdOWjI",
@@ -582,7 +585,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cYPTMlk1FSFbbb",
@@ -594,6 +599,8 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
   }
 ]

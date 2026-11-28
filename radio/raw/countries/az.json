@@ -4,27 +4,32 @@
     "name": "Anti Radio",
     "sources": {
       "streams": [
-        "https://stream.antiradio.net/radio/8000/mp3",
-        "https://stream.antiradio.net/listen/anti_radio/mp3"
+        "https://stream.antiradio.net/listen/anti_radio/mp3",
+        "https://stream.antiradio.net/radio/8000/mp3"
       ]
     },
     "languages": [
       "aze",
       "eng"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eq34GdxYvaNMcu",
     "name": "Araz FM 103.3",
-    "stream_urls": [
-      "https://s39.myradiostream.com:5458/listen.mp3",
-      "https://s39.myradiostream.com/5458/listen.mp3",
-      "https://s14.myradiostream.com/30454/listen.mp3"
-    ],
-    "country": "az",
+    "sources": {
+      "streams": [
+        "https://s14.myradiostream.com/30454/listen.mp3",
+        "https://s39.myradiostream.com:5458/listen.mp3",
+        "https://s39.myradiostream.com/5458/listen.mp3"
+      ]
+    },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vqjoqVM4gGAPgQ",
@@ -36,7 +41,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vliqHfemWz5UZb",
@@ -52,7 +59,9 @@
       "eng",
       "rus",
       "tur"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zRUwWeh2jFs3T7",
@@ -64,7 +73,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WJbm72HqYAoGEp",
@@ -78,7 +89,9 @@
       "aze",
       "eng",
       "rus"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ou3tHSK1hBB4eW",
@@ -90,7 +103,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nmn7osH383EKlw",
@@ -102,7 +117,39 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TmCDxOG09KeHC1",
+    "name": "Europa Plus Baku 107.7 FM",
+    "sources": {
+      "streams": [
+        "https://hls-02-europaplus.emgsound.ru/11/128/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "aze",
+      "rus"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1l91hqh7JwA2Qw",
+    "name": "İctimai Radio 90 FM",
+    "sources": {
+      "streams": [
+        "https://stream.itv.az/rtmp:/radio/chunks.m3u8",
+        "https://stream.itv.az/rtmp:/radio/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NDLFJMqBCIKoee",
@@ -114,18 +161,9 @@
     },
     "languages": [
       "aze"
-    ]
-  },
-  {
-    "nanoid": "ODwTA8rKAAuAri",
-    "name": "Naxçıvan Radiosu 104.1 FM",
-    "stream_urls": [
-      "https://s33.myradiostream.com:12782/listen.mp3"
     ],
     "country": "az",
-    "languages": [
-      "aze"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MMAWQ85MonaS7u",
@@ -137,7 +175,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EPJPEi8feDrYEA",
@@ -149,7 +189,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sJNnPnfrGpnCIK",
@@ -161,19 +203,9 @@
     },
     "languages": [
       "aze"
-    ]
-  },
-  {
-    "nanoid": "qfXsRyCAR9VreT",
-    "name": "Sağlam Radio",
-    "sources": {
-      "streams": [
-        "https://s24.myradiostream.com/:17446/listen.mp3"
-      ]
-    },
-    "languages": [
-      "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qfXsRyCAR9VreT",
@@ -200,7 +232,9 @@
     "languages": [
       "aze",
       "rus"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TefLKMhbYL6Qxw",
@@ -212,7 +246,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w7ecBb9tsPFP9L",
@@ -224,6 +260,8 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "az",
+    "isGeoBlocked": false
   }
 ]

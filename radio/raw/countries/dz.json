@@ -1,28 +1,5 @@
 [
   {
-    "nanoid": "pHk3ddWMR8RZko",
-    "name": "109.0 FM Christmas Kids",
-    "stream_urls": [
-      "https://stream.dar.fm/97821"
-    ],
-    "country": "dz",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "S5YgESzcui66bm",
-    "name": "Algérie Chaîne 3",
-    "sources": {
-      "streams": [
-        "https://radiochaine3.ice.infomaniak.ch/chaine3.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
-  },
-  {
     "nanoid": "Q6Z507DzG4bvxy",
     "name": "Antinéa Radio",
     "sources": {
@@ -31,21 +8,11 @@
       ]
     },
     "languages": [
-      "fra",
-      "ara"
-    ]
-  },
-  {
-    "nanoid": "b5JMOUtDokI6TJ",
-    "name": "GhorbaDz",
-    "stream_urls": [
-      "https://stream-150.zeno.fm/y9rchc1djgavv"
-    ],
-    "country": "dz",
-    "languages": [
       "ara",
       "fra"
-    ]
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kSN5sQwp0KcoJJ",
@@ -56,9 +23,11 @@
       ]
     },
     "languages": [
-      "fra",
-      "ara"
-    ]
+      "ara",
+      "fra"
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OPSYrq2CtTu077",
@@ -84,7 +53,23 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c6MMTyLmzcwpih",
+    "name": "Radio Shaykh Tchalabi",
+    "sources": {
+      "streams": [
+        "https://listen.radioking.com/radio/291025/stream/337294"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZoEuwJ7GGWm6ro",
@@ -97,19 +82,9 @@
     "languages": [
       "ara",
       "fra"
-    ]
-  },
-  {
-    "nanoid": "5sTmBlUb2gBmyq",
-    "name": "Radio Tizi Ouzou",
-    "sources": {
-      "streams": [
-        "https://radiotiziouzou.ice.infomaniak.ch/tiziouzou.mp3"
-      ]
-    },
-    "languages": [
-      "ara"
-    ]
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oXnP5NNdDSxlsm",
@@ -121,7 +96,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2J1S3CnB3lT3ot",
@@ -133,6 +110,8 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "dz",
+    "isGeoBlocked": false
   }
 ]

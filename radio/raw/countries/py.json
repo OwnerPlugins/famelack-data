@@ -1,27 +1,32 @@
 [
   {
-    "nanoid": "eCFbAWFRBJERqq",
-    "name": "ABC Cardinal 730 AM",
+    "nanoid": "kBkcl4VHIocvBR",
+    "name": "Canal 100",
     "sources": {
       "streams": [
-        "https://media.streambrothers.com:8342/stream"
+        "https://rds3.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "nl5uXgcnO5cZW8",
-    "name": "ABC FM 98.5",
+    "nanoid": "oWsPBMkOV6q2rb",
+    "name": "Emisoras Paraguay 106.1 FM",
     "sources": {
       "streams": [
-        "https://media.streambrothers.com:8350/stream"
+        "https://rds3.desdeparaguay.net/movemisoras/movemisoras.stream/chunklist_w1882715633.m3u8",
+        "https://rds3.desdeparaguay.net/movemisoras/movemisoras.stream/playlist.m3u8"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WLNT33PeUfam54",
@@ -34,7 +39,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ic6TZ8JSEzpoYh",
+    "name": "Exclusiva FM 103.7",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movexclusiva/movexclusiva.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "grn",
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qB5vpISsmY1a8F",
@@ -45,9 +67,25 @@
       ]
     },
     "languages": [
-      "spa",
-      "grn"
-    ]
+      "grn",
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x3eagf0RwiNumt",
+    "name": "FM Popular 103.1",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/transpopular/transpopular/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Uzvhi2mHEX4GyU",
@@ -59,7 +97,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Rsyz53ib9xa3dM",
@@ -71,18 +111,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YEl99OpnWuw123",
     "name": "Palma FM",
-    "stream_urls": [
-      "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf"
-    ],
-    "country": "py",
+    "sources": {
+      "streams": [
+        "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf",
+        "https://rds3.desdeparaguay.net/transpalma/transpalma/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H7WMwpQR6UaMvr",
@@ -108,7 +154,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aIAegWEtKlqbmO",
@@ -179,7 +227,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QcZqjHQIfRgrCQ",
@@ -191,7 +241,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hWOB86FyRO1Wm8",
+    "name": "Radio Disney 96.5 FM",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_PAR_ASAAC.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j6ow6qAeKD6BXx",
@@ -203,14 +269,16 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "CZugHQCCCSnMWO",
-    "name": "Radio Mix 90.1 FM",
+    "nanoid": "ybdgotK1ZHZFAB",
+    "name": "Radio Éxitos de Ayer",
     "sources": {
       "streams": [
-        "https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8"
+        "https://stream.zeno.fm/hvnh6d5uebruv"
       ]
     },
     "languages": [
@@ -224,13 +292,15 @@
     "name": "Radio Monumental 1080 AM",
     "sources": {
       "streams": [
-        "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b",
-        "https://mdstrm.com/audio/62d81ca6a459e4082203c95b/icecast.audio"
+        "https://mdstrm.com/audio/62d81ca6a459e4082203c95b/icecast.audio",
+        "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f0gzgwyPcyF1ev",
@@ -247,17 +317,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "J3WhGO82DCbCuF",
-    "name": "Radio Top Milenium 91.5 FM",
-    "stream_urls": [
-      "https://sonic.host-live.com:8398/stream"
-    ],
-    "country": "py",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
     "nanoid": "tV2XdxdR2VnDSm",
     "name": "Radio Urbana 106.9 FM",
     "sources": {
@@ -268,7 +327,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2siRkXvA7YfizL",
@@ -280,29 +341,52 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "ybdgotK1ZHZFAB",
-    "name": "Radio Éxitos de Ayer",
-    "stream_urls": [
-      "https://stream.zeno.fm/hvnh6d5uebruv"
     ],
     "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EZ8TWLFdGNrszq",
+    "name": "Radio Vibras 92.7 FM",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movvibras/movvibras.stream/playlist.m3u8",
+        "https://copaco.desdeparaguay.net/movvibras/movvibras.stream/chunklist_w1786225280.m3u8"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3mBL9FrHTM2x3h",
     "name": "Rock & Pop 95.5 FM",
-    "stream_urls": [
-      "https://cp9.serverse.com/proxy/rockandpop/stream"
-    ],
-    "country": "py",
+    "sources": {
+      "streams": [
+        "https://cp9.serverse.com/proxy/rockandpop/stream"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sXAJmzAp1U9GeD",
+    "name": "RS Online",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movsagrados/movsagrados.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6jUclK2WDabVVI",
@@ -314,6 +398,22 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RcH2QMtrsrZrxp",
+    "name": "Tropicalia 93.9 FM",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movtropicalia/movtropicalia.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
   }
 ]

@@ -1,19 +1,6 @@
 [
   {
-    "nanoid": "k3uVSHUiaj69hZ",
-    "name": "Bahry",
-    "stream_urls": [
-      "https://live.kwikmotion.com/bahry1live/bahry1.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ara"
-    ],
-    "country": "kw",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IEZUnNbmJOqVVw",
+    "nanoid": "Cu73Q5k8upl2mU",
     "name": "Ch4Teen",
     "sources": {
       "streams": [
@@ -21,7 +8,9 @@
         "https://ch14.tv/live/ch4teenclip/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "ara"
+    ],
     "country": "kw",
     "isGeoBlocked": false
   },
@@ -42,11 +31,12 @@
   {
     "nanoid": "qmnARgUFZrDat0",
     "name": "KTV 1",
-    "stream_urls": [
-      "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
-      "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -112,11 +102,12 @@
   {
     "nanoid": "gut5k2zpuhXsW8",
     "name": "KTV News",
-    "stream_urls": [
-      "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8",
-      "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],

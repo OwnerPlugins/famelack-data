@@ -1,14 +1,31 @@
 [
   {
-    "nanoid": "0pbKi33LeIeovN",
-    "name": "011.FM Holiday Instrumental",
-    "stream_urls": [
-      "https://listen.011fm.com/stream33"
-    ],
-    "country": "us",
+    "nanoid": "ttgIuWUXEcexAZ",
+    "name": "0N Christmas",
+    "sources": {
+      "streams": [
+        "https://0n-christmas.radionetz.de/0n-christmas.mp3"
+      ]
+    },
     "languages": [
-      "eng"
-    ]
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UCMNbXDEkB7nMh",
+    "name": "0N Weihnachten",
+    "sources": {
+      "streams": [
+        "https://0n-weihnachten.radionetz.de/0n-weihnachten.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vgVepMOz7Qgte4",
@@ -21,7 +38,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2A4jWE0ywudOTb",
@@ -34,7 +53,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ITUyhucvbMi1BH",
@@ -46,26 +67,46 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "TAaAP4jI1sC77f",
-    "name": "1000 Christmashits",
-    "stream_urls": [
-      "https://1000christmashits.stream.laut.fm/1000christmashits"
-    ],
-    "country": "de",
+    "nanoid": "78zEdMKh18A3Ld",
+    "name": "1A Radio - Christmas",
+    "sources": {
+      "streams": [
+        "https://1a-christmas.radionetz.de/1a-christmas.aac"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "pHk3ddWMR8RZko",
-    "name": "109.0 FM Christmas Kids",
-    "stream_urls": [
-      "https://stream.dar.fm/97821"
+    "nanoid": "kYkwghkO0ayQZG",
+    "name": "1A Radio - Weihnachten",
+    "sources": {
+      "streams": [
+        "https://1a-weihnachten.radionetz.de/1a-weihnachten.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
     ],
-    "country": "dz",
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0pbKi33LeIeovN",
+    "name": "011.FM Holiday Instrumental",
+    "sources": {
+      "streams": [
+        "https://listen.011fm.com/stream33"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -91,8 +132,8 @@
     "name": "24/7 Christmas Music Radio",
     "sources": {
       "streams": [
-        "https://streaming.live365.com/a29903",
-        "https://ais-edge101-live365-dal02.cdnstream.com/a29903"
+        "https://ais-edge101-live365-dal02.cdnstream.com/a29903",
+        "https://streaming.live365.com/a29903"
       ]
     },
     "languages": [
@@ -134,8 +175,8 @@
     "name": "89 Rainbow Christmas",
     "sources": {
       "streams": [
-        "https://n11.radiojar.com/4nwwcyesv8hvv",
-        "https://stream.radiojar.com/4nwwcyesv8hvv"
+        "https://stream.radiojar.com/4nwwcyesv8hvv",
+        "https://n11.radiojar.com/4nwwcyesv8hvv"
       ]
     },
     "languages": [
@@ -177,7 +218,6 @@
     "name": "104 Christmas Hits",
     "sources": {
       "streams": [
-        "https://hestia2.cdnstream.com/1077_128",
         "https://hestia2.cdnstream.com/1077_64"
       ]
     },
@@ -190,11 +230,16 @@
   {
     "nanoid": "Iommbj5zGhtBn8",
     "name": "181.fm - Christmas Blender",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xblender_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xblender_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qSXZ3BY5rbxW6I",
@@ -207,150 +252,228 @@
     "languages": [
       "eng",
       "rus"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1Xm3UBOLMro4hj",
     "name": "181.fm - Christmas Fun",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xfun_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xfun_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kF8n7AszpeAQ6W",
     "name": "181.fm - Christmas Gospel",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xgospel_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xgospel_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oYXf50Z4cZVD7K",
     "name": "181.fm - Christmas Highway",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xhighway_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xhighway_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5fQGVqetnlDr8v",
     "name": "181.fm - Christmas Kids",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xkids_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xkids_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sYPQQ0p7S4vml3",
     "name": "181.fm - Christmas Kountry",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xkkountry_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xkkountry_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IR8X7VWPx6DPP8",
     "name": "181.fm - Christmas Mix",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xmix_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xmix_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OU2LA1GpkqqZja",
     "name": "181.fm - Christmas Oldies",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xoldies_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xoldies_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uDXEK9i0xRyjFa",
     "name": "181.fm - Christmas Power",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xpower_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xpower_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pM0ss5cxFeXkOp",
     "name": "181.fm - Christmas R&B",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xtrue_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xtrue_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "utkanM0GMP4wwT",
     "name": "181.fm - Christmas Rock",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xrock_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xrock_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "scz8H9D88f3fpi",
     "name": "181.fm - Christmas Smooth Jazz",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xsmooth_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xsmooth_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fHz9IpcCGAtSxI",
     "name": "181.fm - Christmas Soundtracks",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xsoundtrax_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xsoundtrax_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fCuYVGUQbRqnh3",
     "name": "181.fm - Christmas Spirit",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xspirit_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xspirit_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9myKnnBnhGboWG",
     "name": "181.fm - Christmas Standards",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xstandards_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xstandards_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2yRWthNVlhH3lq",
     "name": "181.fm - Christmas Swing",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xswing_128k.mp3"
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xswing_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "78zEdMKh18A3Ld",
-    "name": "1A Radio - Christmas",
-    "stream_urls": [
-      "https://listen.181fm.com/181-xblender_128k.mp3"
-    ],
-    "country": "us",
+    "nanoid": "WNJRT2ZW0MfIi1",
+    "name": "181.FM Christmas Blender",
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-xblender_128k.mp3"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -591,98 +714,24 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "kYkwghkO0ayQZG",
-    "name": "1A Radio - Weihnachten",
-    "stream_urls": [
-      "https://1a-weihnachten.radionetz.de/1a-weihnachten.mp3"
     ],
     "country": "de",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "bMM45PPHEkVCz9",
-    "name": "24/7 Christmas Music Radio",
-    "stream_urls": [
-      "https://streaming.live365.com/a29903",
-      "https://ais-edge101-live365-dal02.cdnstream.com/a29903"
-    ],
-    "country": "us",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "v52TNPnf6bPb5c",
-    "name": "80s Christmas",
-    "stream_urls": [
-      "https://streams.radiobob.de/bob-christmas/mp3-128"
-    ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "sTXLwVhQr9WSTf",
-    "name": "80s80s Christmas",
-    "stream_urls": [
-      "https://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/"
-    ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "DuDbHF4ssuOe3Q",
-    "name": "89 Rainbow Christmas",
-    "stream_urls": [
-      "https://n11.radiojar.com/4nwwcyesv8hvv",
-      "https://stream.radiojar.com/4nwwcyesv8hvv"
-    ],
-    "country": "gr",
-    "languages": [
-      "ell"
-    ]
-  },
-  {
-    "nanoid": "EMUcQ2MkxHLMWF",
-    "name": "89.0 RTL Christmas",
-    "stream_urls": [
-      "https://stream.89.0rtl.de/christmas/mp3-256"
-    ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "4gonmt3uENFcXt",
-    "name": "90s90s Christmas",
-    "stream_urls": [
-      "https://streams.90s90s.de/xmas/mp3-192/streams.90s90s.de/"
-    ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SlTC9rGAK4aToa",
     "name": "A Family Life Christmas",
-    "stream_urls": [
-      "https://streaming.live365.com/a86427_2",
-      "https://streaming.live365.com/a86427"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://streaming.live365.com/a86427",
+        "https://streaming.live365.com/a86427_2"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X9yVVkPawzFkyy",
@@ -694,7 +743,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AeKtrfsTC5cB06",
@@ -706,7 +757,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6JE4H8oYrd5tPh",
@@ -718,7 +771,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "50Xo9j4XVKuvLz",
@@ -729,9 +784,11 @@
       ]
     },
     "languages": [
-      "nld",
-      "deu"
-    ]
+      "deu",
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Qnz90OZc1G81LA",
@@ -743,7 +800,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LOsMaDMkCmaU59",
@@ -755,7 +814,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Yan7Nw2LobkfJJ",
@@ -767,19 +828,25 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A3zPfw1JjutXca",
     "name": "Antenne Bayern - Weihnachtshits",
-    "stream_urls": [
-      "https://mp3channels.webradio.antenne.de/weihnachts-hits",
-      "https://s2-webradio.antenne.de/weihnachts-hits"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://s2-webradio.antenne.de/weihnachts-hits",
+        "https://mp3channels.webradio.antenne.de/weihnachts-hits",
+        "https://stream.antenne.de/weihnachts-hits.aac"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PyKE1PtgkSFlAg",
@@ -791,32 +858,25 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "niQAXDmZos711X",
-    "name": "ANTENNE BAYERN Weihnachtshits",
-    "sources": {
-      "streams": [
-        "https://stream.antenne.de/weihnachts-hits/stream/aacp"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oCmdYz25vmj83A",
     "name": "Antenne Niedersachsen - X-Mas",
-    "stream_urls": [
-      "https://antnds.streamabc.net/ands-antndsxmas-mp3-192-3713335",
-      "https://stream.antenne.com/antenne-nds-event01/mp3-192/linux/",
-      "https://stream.antenne.com/xmas/aac-64/stream.antenne.com/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://antnds.streamabc.net/ands-antndsxmas-mp3-192-3713335",
+        "https://stream.antenne.com/antenne-nds-event01/mp3-192/linux",
+        "https://stream.antenne.com/xmas/aac-64/stream.antenne.com"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WUts9Xq9XEkDTC",
@@ -828,18 +888,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5ANhwHhr8itN8W",
     "name": "ANTENNE THÜRINGEN - Weihnachtshits",
-    "stream_urls": [
-      "https://stream.antennethueringen.de/event/mp3-192/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://stream.antennethueringen.de/event/mp3-192"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QLSvyOks8uctI3",
@@ -851,7 +916,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pn8XcA1OgT5642",
@@ -863,19 +930,24 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "be",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cjAHL3V2PSV58K",
     "name": "Best Of Rock.FM - X-Mas Rock",
-    "stream_urls": [
-      "https://radio21.streamabc.net/radio21-xmasrock-mp3-256-4341316",
-      "https://bestofrockfm.stream.vip/xmasrock/mp3-256/bestofrock.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://radio21.streamabc.net/radio21-xmasrock-mp3-256-4341316",
+        "https://bestofrockfm.stream.vip/xmasrock/mp3-256/bestofrock.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aU9sRJ3vOm5Ww4",
@@ -887,7 +959,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DOmhATVif9ZClT",
@@ -899,7 +973,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gvdJouDAZPAZfC",
@@ -911,7 +987,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FW3QDxb0Ex2GCL",
@@ -923,19 +1001,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "p7uD4yx6W1amJC",
-    "name": "BOX Santa Radio",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/q88hvnz86p8uv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tv4GmR3kEAsht0",
@@ -947,7 +1015,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mkxGMBh0VlAiaX",
@@ -973,18 +1043,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ZFQixfwkk2FtKW",
-    "name": "Christmas 365 - Santa's Radio",
-    "stream_urls": [
-      "https://us3.streamingpulse.com/ssl/7038"
     ],
-    "country": "as",
-    "languages": [
-      "eng"
-    ]
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZFQixfwkk2FtKW",
@@ -1001,18 +1062,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "P8jXKaCzsOnX5b",
-    "name": "Christmas Crooners Radio",
-    "sources": {
-      "streams": [
-        "https://cheetah.streemlion.com:3040/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
     "nanoid": "IFNjI9xsxM2MCX",
     "name": "Christmas FM",
     "sources": {
@@ -1022,7 +1071,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BcpSzWbWE8Q4Y9",
@@ -1049,7 +1100,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BJP3C0OVNQrcus",
@@ -1062,42 +1115,24 @@
     "languages": [
       "eng",
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fRBHjnPsJT7EtK",
     "name": "Christmas Hope",
-    "stream_urls": [
-      "https://stream.hopemedia.com.au/christmashope-hq",
-      "https://stream.hopemedia.com.au/christmashope"
-    ],
-    "country": "us",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "OVT0Y0rU50QICL",
-    "name": "Christmas Hope",
     "sources": {
       "streams": [
-        "https://stream.hopemedia.com.au/christmashope-mp3"
+        "https://stream.hopemedia.com.au/christmashope",
+        "https://stream.hopemedia.com.au/christmashope-hq"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "aI47neu1zmIHzX",
-    "name": "Christmas Melody",
-    "stream_urls": [
-      "https://ssl1.viastreaming.net:7000/stream"
     ],
-    "country": "ca",
-    "languages": [
-      "eng"
-    ]
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OVT0Y0rU50QICL",
@@ -1123,19 +1158,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "jNXHgRQY06P8BT",
-    "name": "Christmas Radio",
-    "sources": {
-      "streams": [
-        "https://edg1-iad-gold.streamguys1.com/christmasradio"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jNXHgRQY06P8BT",
@@ -1161,7 +1186,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2a7xaJIuWYmSmU",
@@ -1172,9 +1199,11 @@
       ]
     },
     "languages": [
-      "eng",
-      "deu"
-    ]
+      "deu",
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G3hLK8Z3vnKFTN",
@@ -1186,20 +1215,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BmJ4qCNwd5qIUD",
     "name": "Christmas Vinyl",
-    "stream_urls": [
-      "https://walmradio.com:8443/christmas",
-      "https://icecast.walmradio.com:8443/christmas",
-      "https://icecast.walmradio.com:8443/christmas_opus"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://icecast.walmradio.com:8443/christmas",
+        "https://walmradio.com:8443/christmas",
+        "https://icecast.walmradio.com:8443/christmas_opus"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aPG3oOKsLPcQEE",
@@ -1211,7 +1245,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pa2ejr3WIkBQao",
@@ -1223,7 +1259,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eOFCkrDpwEshD6",
@@ -1235,7 +1273,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jEY1uFXrodBVOs",
@@ -1247,7 +1287,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pyn03nfZiivwUP",
@@ -1259,7 +1301,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3bLJa1Islfa4yR",
@@ -1271,7 +1315,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m3O7Ku48q8jcRk",
@@ -1283,7 +1329,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ltl2JVspJDuTUc",
@@ -1295,7 +1343,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LRDE7PR5ABQAqD",
@@ -1307,7 +1357,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xgULJTh8q1MoMK",
@@ -1319,19 +1371,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BHXVeXHxAFMQmt",
     "name": "delta radio X-Mas",
-    "stream_urls": [
-      "https://streams.deltaradio.de/x-mas/mp3-192/radiosure/",
-      "https://streams.deltaradio.de/x-mas/aac-64/radiosure/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.deltaradio.de/x-mas/mp3-192/radiosure",
+        "https://streams.deltaradio.de/x-mas/aac-64/radiosure"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5Q4DiroZdnQl9I",
@@ -1357,7 +1414,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1SLjLTtycHDhyK",
@@ -1370,7 +1429,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8HqcIFKZcMIIbI",
@@ -1383,7 +1444,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8zn6OpKolRSOIN",
@@ -1395,19 +1458,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "Rve7yIGFCL46BW",
-    "name": "ERT Radio Christmas",
-    "sources": {
-      "streams": [
-        "https://radiostreaming.ert.gr/ert-seasonal"
-      ]
-    },
-    "languages": [
-      "ell"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9f3hrOMjaCzmaR",
@@ -1419,7 +1472,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9FWYRdA4ybiZs1",
@@ -1431,7 +1486,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yQSrXtDkmMlh7V",
@@ -1443,30 +1500,38 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "xzDpw5LtWKzn2x",
-    "name": "FFH Weihnachten",
-    "stream_urls": [
-      "https://mp3.ffh.de/ffhplus/hqxmas.mp3",
-      "https://mp3.ffh.de/ffhchannels/hqxmas.mp3"
     ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DH2Pmu8YGzZRLH",
     "name": "FFH Weihnachtsradio",
-    "stream_urls": [
-      "https://mp3.ffh.de/ffhchannels/hqspezial1.mp3"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://mp3.ffh.de/ffhchannels/hqxmas.aac"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xzDpw5LtWKzn2x",
+    "name": "FFH+ Weihnachten",
+    "sources": {
+      "streams": [
+        "https://mp3.ffh.de/ffhplus/hqxmas.aac",
+        "https://mp3.ffh.de/ffhplus/hqxmas.mp3?aw_0_req.gdpr=true"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mb2ulCjXuA406Y",
@@ -1478,18 +1543,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EKkiawcqjgMab5",
     "name": "FluxFM - SantaFlux",
-    "stream_urls": [
-      "https://streams.fluxfm.de/event04/mp3-128/audio/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.fluxfm.de/event04/mp3-128/audio"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pPmXr1R5SZby1g",
@@ -1502,7 +1572,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8iY8ne3Vsfwm4g",
@@ -1514,7 +1586,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wvs4G75asrT78z",
@@ -1526,7 +1600,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RgmwOAQ3taNYEc",
@@ -1538,7 +1614,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "osSAjZcVyhRUnr",
@@ -1550,7 +1628,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LgxxI1mrBzzQB8",
@@ -1562,20 +1642,52 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HBnOozTmXY3PXd",
+    "name": "Happy Holidays",
+    "sources": {
+      "streams": [
+        "https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "fi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X8Jss6B4rAS0ns",
+    "name": "harmony.fm +Weihnachten",
+    "sources": {
+      "streams": [
+        "https://mp3.harmonyfm.de/hrmplus/hqxmas.mp3?aw_0_req.gdpr=true"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o4XGopOIQsRcPj",
     "name": "Heart Xmas",
     "sources": {
       "streams": [
-        "https://media-ice.musicradio.com/HeartXmasMP3",
-        "https://icecast.thisisdax.com/HeartXmasMP3"
+        "https://icecast.thisisdax.com/HeartXmasMP3",
+        "https://media-ice.musicradio.com/HeartXmasMP3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0AFimH7opjp4va",
@@ -1587,31 +1699,23 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "MXAMKtmT0jb7n0",
-    "name": "Holiday Music Channel",
-    "sources": {
-      "streams": [
-        "https://lynx.prostreaming.net/proxy/hmc/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vXzkw5yCKi2fRf",
     "name": "Holly Jolly Radio",
     "sources": {
       "streams": [
-        "https://mp3-128.jango.com/music/07/59/12/0759124720.mp3"
+        "https://das-edge13-live365-dal02.cdnstream.com/a92110?"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HzOhOG9CWeXWaX",
@@ -1623,43 +1727,157 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7zYzCHjOkfdrfC",
     "name": "I Love X-Mas",
-    "stream_urls": [
-      "https://streams.iloveradio.de/iloveradio8.mp3"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://play.ilovemusic.de/ilm_ilovexmas/",
+        "https://streams.iloveradio.de/iloveradio8.mp3"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xnMxk9mo3sOMNH",
     "name": "iHeart The Holidays",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ST29_SO1.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ST29_SO1AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ST29_SO1AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ST29_SO1.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "UHN95sjXb09IRP",
-    "name": "Jolly Ol' Soul (SomaFM)",
+    "nanoid": "CxUiEU1SKjKiLO",
+    "name": "iHeartChristmas Classics",
     "sources": {
       "streams": [
-        "https://ice4.somafm.com/jollysoul-128-aac"
+        "https://n44b-e2.revma.ihrhls.com/zc6137/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc6137/hls.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pGW9b9OxQSZhMI",
+    "name": "iHeartChristmas Country",
+    "sources": {
+      "streams": [
+        "https://n33b-e2.revma.ihrhls.com/zc4601/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc4601/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vjAZS7WF9LJIns",
+    "name": "iHeartChristmas R&B",
+    "sources": {
+      "streams": [
+        "https://stream.revma.ihrhls.com/zc6136/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ym3fj0AdfIxfTO",
+    "name": "iHeartChristmas Rock",
+    "sources": {
+      "streams": [
+        "https://n3db-e2.revma.ihrhls.com/zc6410/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc6410/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ezeaGRV65Hu050",
+    "name": "iHeartRadio Christmas",
+    "sources": {
+      "streams": [
+        "https://stream.revma.ihrhls.com/zc4596/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TmDnA3b7m18EY4",
+    "name": "iHeartRadio Christmas Jazz",
+    "sources": {
+      "streams": [
+        "https://n31b-e2.revma.ihrhls.com/zc7251/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc7251/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6So6iW2ATMMbcw",
+    "name": "iHeartRadio North Pole Radio",
+    "sources": {
+      "streams": [
+        "https://n0cb-e2.revma.ihrhls.com/zc6734/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc6734/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zfo3E6tZ7li5Iw",
+    "name": "iHeartRadio Sacred Christmas",
+    "sources": {
+      "streams": [
+        "https://n16b-e2.revma.ihrhls.com/zc7444/hls.m3u8",
+        "https://stream.revma.ihrhls.com/zc7444/hls.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4Bh2tKog1savZS",
@@ -1742,7 +1960,9 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6RjRPKMCc1tsng",
@@ -1754,7 +1974,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wzER5s42iEiDyO",
@@ -1766,7 +1988,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tIaXiPRlQgz7ii",
@@ -1779,7 +2003,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rostOKzm27tk5w",
@@ -1791,7 +2017,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "p44rsTdOlLx6si",
@@ -1803,7 +2031,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "soMSYvQ6wSiW7x",
@@ -1815,7 +2045,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sfOxujx2tB4eeS",
@@ -1834,26 +2066,32 @@
   {
     "nanoid": "UM0tmXHSLfE1OQ",
     "name": "Kolednoto Radio",
-    "stream_urls": [
-      "https://play.global.audio/radio1-koleda.aac",
-      "https://play.global.audio/radio1-koledahi.aac"
-    ],
-    "country": "bg",
+    "sources": {
+      "streams": [
+        "https://play.global.audio/radio1-koledahi.aac",
+        "https://play.global.audio/radio1-koleda.aac"
+      ]
+    },
     "languages": [
       "bul"
-    ]
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u4hdkFhwqxiaLD",
     "name": "LandesWelle WeihnachtsWelle",
-    "stream_urls": [
-      "https://landeswelle-stream27.radiohost.de/lwxm_mp3-192",
-      "https://stream.landeswelle.de/lwxm/mp3-192/rin/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://landeswelle-stream27.radiohost.de/lwxm_mp3-192",
+        "https://stream.landeswelle.de/lwxm/mp3-192/rin"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gubsh6HuDsphC0",
@@ -1880,31 +2118,24 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uBeeV1b2oiVGzv",
     "name": "Like Xmas",
-    "stream_urls": [
-      "https://likeradiostream.com/likexmasaac",
-      "https://likeradiostream.com/likexmas"
-    ],
-    "country": "uk",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "zfLQrlFy1LTF82",
-    "name": "London Christmas Radio",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/xkyvftapsqruv"
+        "https://likeradiostream.com/likexmas",
+        "https://likeradiostream.com/likexmasaac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zfLQrlFy1LTF82",
@@ -1930,18 +2161,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "tPKjWDp5xO5BM0",
-    "name": "Melyh Christmas",
-    "stream_urls": [
-      "https://stream.zeno.fm/rks5ag8p2w9uv"
     ],
-    "country": "mx",
-    "languages": [
-      "spa"
-    ]
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tPKjWDp5xO5BM0",
@@ -1967,7 +2189,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m6ncXxpqBdr4nT",
@@ -1979,7 +2203,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ncTVRILvM67umZ",
@@ -1991,7 +2217,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZaT4hd1hy5nJP5",
@@ -2003,18 +2231,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "1pJoOJKbArEWg2",
-    "name": "MPB Radio 2 Christmas",
-    "stream_urls": [
-      "https://radiozender.mpbnetwerken.nl/radio2xmas.mp3"
     ],
-    "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TZmsxnMDI006zq",
@@ -2027,7 +2246,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Rn5immE7piiswg",
@@ -2039,7 +2260,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "31yKNHjiYl3DQc",
@@ -2051,7 +2274,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Es6z3XtF30Vuki",
@@ -2063,31 +2288,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "ttgIuWUXEcexAZ",
-    "name": "ON Christmas",
-    "sources": {
-      "streams": [
-        "https://0n-christmas.radionetz.de/0n-christmas.mp3"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "UCMNbXDEkB7nMh",
-    "name": "ON Weihnachten",
-    "sources": {
-      "streams": [
-        "https://0n-weihnachten.radionetz.de/0n-weihnachten.mp3"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2DcaiVnC4hnAuF",
@@ -2098,20 +2301,11 @@
       ]
     },
     "languages": [
-      "tgl",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Z1pvIPtPO6AQHn",
-    "name": "Oxygen Xmas",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8000/xmas_320"
+      "eng",
+      "tgl"
     ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "country": "ph",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z1pvIPtPO6AQHn",
@@ -2137,7 +2331,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "twJx7hbItjZubU",
@@ -2149,7 +2345,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ooX7rF4DA1GxOg",
@@ -2175,7 +2373,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cfv7RdNV1V2Ubs",
@@ -2187,20 +2387,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E3h3apoDJ9Zs1e",
     "name": "R.SA - Weihnachtsradio",
     "sources": {
       "streams": [
-        "https://rsa.streamabc.net/regc-rsasachsenevent017364573-mp3-192-8804524?sABC=6noqnr70%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1790815856",
+        "https://rsa.streamabc.net/regc-rsasachsenevent017364573-mp3-192-8804524?sABC=6nso1s36%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1794842422",
         "https://streams.rsa-sachsen.de/rsa-event01/mp3-192/streams.rsa-sachsen.de"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kzpjHiHVEb8UdP",
@@ -2212,19 +2416,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "0DAkj43G7gkBRD",
-    "name": "Radio Bellissima Christmas",
+    "nanoid": "SSzO6suKWia6B7",
+    "name": "Radio Arabella Christmas",
     "sources": {
       "streams": [
-        "https://puma.streemlion.com:1340/stream"
+        "https://edge03.streams.arabella.at/arabella-christmas"
       ]
     },
     "languages": [
-      "eng"
-    ]
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0DAkj43G7gkBRD",
@@ -2245,14 +2453,44 @@
     "name": "RADIO BOB! Christmas Rock",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/bob-christmas/mp3-192/mediaplayer",
         "https://streams.radiobob.de/bob-christmas/mp3-192/streams.radiobob.de",
+        "https://streams.radiobob.de/bob-christmas/mp3-192/mediaplayer",
         "https://streams.radiobob.de/bob-christmas/mp3-128/radiode"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QgdwF9MIuibepc",
+    "name": "Radio Capris XMAS",
+    "sources": {
+      "streams": [
+        "https://stream.exit.si/XMAS"
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Y7DdthGXDTtc0U",
+    "name": "Rádio Comercial Natal",
+    "sources": {
+      "streams": [
+        "https://stream-icy.bauermedia.pt/rcxmas.aac"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dC8v4t6KVBCWOQ",
@@ -2264,19 +2502,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gmz2ub2veH0xpv",
     "name": "radio ffn Tannenbaum",
-    "stream_urls": [
-      "https://ffn-stream29.radiohost.de/tannenbaum_mp3-192",
-      "https://stream.ffn.de/tannenbaum/mp3-192/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://ffn-stream29.radiohost.de/tannenbaum_mp3-192",
+        "https://stream.ffn.de/tannenbaum/mp3-192"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T1w9WYUWfYtrs0",
@@ -2288,7 +2531,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dcsEE6Nqpivp14",
@@ -2300,7 +2545,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qNbwmi89xMtluc",
@@ -2313,7 +2560,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EMgeNV0XU5EKHY",
@@ -2324,9 +2573,11 @@
       ]
     },
     "languages": [
-      "ukr",
-      "eng"
-    ]
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nmdMv9osFq9bCw",
@@ -2352,19 +2603,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A3OOOKoGHX4WyI",
     "name": "Radio Lausitz - Weihnachtsradio",
-    "stream_urls": [
-      "https://streams.bcs-systems.de/slp/xmas/lausitz/mp3/radio.de/playlist.m3u",
-      "https://streaming.radiolausitz.de/radio-lausitz_XMAS_192k_mp3"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.bcs-systems.de/slp/xmas/lausitz/mp3/radio.de/playlist.m3u",
+        "https://streaming.radiolausitz.de/radio-lausitz_XMAS_192k_mp3"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0lnoBIpUmdS1WL",
@@ -2376,7 +2632,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "okrLWrKkml3m57",
@@ -2388,31 +2646,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "Gam9SFqLknCacC",
-    "name": "Radio Natale",
+    "nanoid": "PYSWXWVTGFFGka",
+    "name": "Rádio Natal Caria",
     "sources": {
       "streams": [
-        "https://streaming.radiostreamlive.com/radionatale_devices",
-        "https://streaming.radiostreamlive.com/radionatale_devices-low"
+        "https://stream-57.zeno.fm/zb5w8yybqxhvv"
       ]
     },
     "languages": [
-      "fin"
-    ]
-  },
-  {
-    "nanoid": "dJuSvhoNNQvoje",
-    "name": "Radio NORA - Weihnachten",
-    "stream_urls": [
-      "https://streams.norawebstreams.de/nora-event01/mp3-192/streams.norawebstreams.de/"
+      "por"
     ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
+    "country": "pt",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dJuSvhoNNQvoje",
@@ -2438,7 +2688,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1Tj8GfbfKbQo9n",
@@ -2450,7 +2702,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "pr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VNs97Fzb0hIV24",
@@ -2471,7 +2725,7 @@
     "name": "Radio PSR Weihnachts-Superhits",
     "sources": {
       "streams": [
-        "https://regiocast.streamabc.net/regc-psrevent013140163-mp3-192-9512835?sABC=6noqn6or%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1790813886"
+        "https://regiocast.streamabc.net/regc-psrevent013140163-mp3-192-9512835?sABC=6nso0p33%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1794837555"
       ]
     },
     "languages": [
@@ -2490,7 +2744,9 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bCNxkfXZSNC03t",
@@ -2502,7 +2758,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XjMyMYbPZ9zg3F",
@@ -2514,7 +2772,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3saQbagBM8EatE",
@@ -2526,7 +2786,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K32ryxwVFgwius",
@@ -2574,26 +2836,32 @@
   {
     "nanoid": "gSb8qhe8mEyoyL",
     "name": "radio SAW Weihnachten",
-    "stream_urls": [
-      "https://stream.radiosaw.de/saw-weihnachten/mp3-192/radio-browser/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://stream.radiosaw.de/saw-weihnachten/mp3-192/radio-browser"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F2fjEgnHHw3VpJ",
     "name": "Radio Schwany - Weihnacht",
-    "stream_urls": [
-      "https://twix.streampanel.cloud/14-weihnacht",
-      "https://schwany.streampanel.cloud/14-weihnacht",
-      "https://charly.streampanel.cloud/14-weihnacht"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://charly.streampanel.cloud/14-weihnacht",
+        "https://schwany.streampanel.cloud/14-weihnacht",
+        "https://twix.streampanel.cloud/14-weihnacht"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lEEDnv11v15swF",
@@ -2606,19 +2874,38 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YGdcFVyvS944bc",
     "name": "Radio Teddy - Weihnachtslieder",
-    "stream_urls": [
-      "https://streamtdy.ir-media-tec.com/weihnachtslieder/mp3-128/web/play.mp3",
-      "https://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://irmedia.streamabc.net/irm-rtweihnachtslieder-mp3-128-1989390",
+        "https://streamtdy.ir-media-tec.com/weihnachtslieder/mp3-128/web/play.mp3"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qAZlufqZeZ7Rv8",
+    "name": "Radio Tequila Colinde",
+    "sources": {
+      "streams": [
+        "https://colinde.radiotequila.ro/8989/stream"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WdRr6Jd0uvAM60",
@@ -2630,7 +2917,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hSTdCLnJtl1wpk",
+    "name": "Radio X-MAS",
+    "sources": {
+      "streams": [
+        "https://www.radio-xmas.at/xmas"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tcuiKaS36LLslw",
@@ -2642,7 +2945,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "unjG9Jx1uaCMvc",
@@ -2650,23 +2955,29 @@
     "sources": {
       "streams": [
         "https://rautemusik-de-hz-fal-stream15.radiohost.de/christmas",
-        "https://christmas-high.rautemusik.fm/?upd-meta&upd-scheme=https&_art=dD0xNzkwODExMzM2JmQ9MjQwYzRhMTY5MzkxNGZhZmJiOGU"
+        "https://christmas-high.rautemusik.fm/?upd-meta&upd-scheme=https&_art=dD0xNzk0ODQwODYyJmQ9MDM3ZjllY2FhOTc1YTJhYTlmMGM"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aZGGSKEjZif3EN",
     "name": "RauteMusik Christmas Chor",
-    "stream_urls": [
-      "https://christmas-chor-high.rautemusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://rautemusik-de-hz-fal-stream12.radiohost.de/rm-christmas-chor_mp3-192",
+        "https://christmas-chor-high.rautemusik.fm/"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OB51fWnibKfuQb",
@@ -2679,19 +2990,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Jqh5NPHFqAbDY7",
     "name": "RauteMusik Krasse Weihnachten",
-    "stream_urls": [
-      "https://weihnachten-high.rautemusik.fm/",
-      "https://rautemusik-de-hz-fal-stream15.radiohost.de/weihnachten"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://rautemusik-de-hz-fal-stream15.radiohost.de/weihnachten",
+        "https://weihnachten-high.rautemusik.fm/"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pfJRpmsaOKqF6d",
@@ -2703,7 +3019,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vvFgDRH1yiox9d",
@@ -2715,7 +3033,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GBLN3Zd8H91doQ",
@@ -2727,7 +3047,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gYRrJ2MKDojTZu",
@@ -2739,7 +3061,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8CXj5INoJca4i2",
@@ -2751,7 +3075,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ju56HS4qN39mMU",
@@ -2765,7 +3091,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kUeIRSXKqlryJV",
@@ -2777,7 +3105,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NR0FIlu8MjKuP0",
@@ -2803,52 +3133,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "Y7DdthGXDTtc0U",
-    "name": "Rádio Comercial Natal",
-    "stream_urls": [
-      "https://stream-icy.bauermedia.pt/rcxmas.aac"
     ],
-    "country": "pt",
-    "languages": [
-      "por"
-    ]
-  },
-  {
-    "nanoid": "nmdMv9osFq9bCw",
-    "name": "Rádio Koleda",
-    "stream_urls": [
-      "https://ice3.radia.cz/koleda_64.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "PYSWXWVTGFFGka",
-    "name": "Rádio Natal Caria",
-    "stream_urls": [
-      "https://stream-57.zeno.fm/zb5w8yybqxhvv"
-    ],
-    "country": "pt",
-    "languages": [
-      "por"
-    ]
-  },
-  {
-    "nanoid": "oslYYrBkulLP4R",
-    "name": "Santa Christmas Radio",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/e0m2rnz86p8uv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "srkmZtlZokCZ4f",
@@ -2860,7 +3147,9 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ApWIIo25WUbj0S",
@@ -2872,30 +3161,34 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G9tCCz1e3x2Lbk",
     "name": "SomaFM: Christmas Lounge",
     "sources": {
       "streams": [
-        "https://ice6.somafm.com/christmas-256-mp3",
-        "https://ice2.somafm.com/christmas-256-mp3",
-        "https://ice4.somafm.com/christmas-256-mp3"
+        "https://ice2.somafm.com/christmas-128-aac",
+        "https://ice6.somafm.com/christmas-128-aac",
+        "https://ice2.somafm.com/christmas-128-mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "piFWHGPqtBjicq",
     "name": "SomaFM: Christmas Rocks!",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/xmasrocks-128-mp3",
-        "https://ice3.somafm.com/xmasrocks-128-mp3",
-        "https://ice4.somafm.com/xmasrocks-128-mp3"
+        "https://ice2.somafm.com/xmasrocks-128-aac",
+        "https://ice6.somafm.com/xmasrocks-128-aac",
+        "https://ice2.somafm.com/xmasrocks-128-mp3"
       ]
     },
     "languages": [
@@ -2909,9 +3202,9 @@
     "name": "SomaFM: Department Store Christmas",
     "sources": {
       "streams": [
-        "https://ice4.somafm.com/deptstore-128-aac",
-        "https://ice3.somafm.com/deptstore-128-aac",
-        "https://ice5.somafm.com/deptstore-128-aac"
+        "https://ice2.somafm.com/deptstore-128-aac",
+        "https://ice6.somafm.com/deptstore-128-aac",
+        "https://ice2.somafm.com/deptstore-128-mp3"
       ]
     },
     "languages": [
@@ -2922,12 +3215,12 @@
   },
   {
     "nanoid": "yVYChEUMD0o4Kw",
-    "name": "SomaFM: Jolly Old Soul",
+    "name": "SomaFM: Jolly Ol' Soul",
     "sources": {
       "streams": [
-        "https://ice6.somafm.com/jollysoul-128-mp3",
-        "https://ice2.somafm.com/jollysoul-128-mp3",
-        "https://ice3.somafm.com/jollysoul-128-mp3"
+        "https://ice2.somafm.com/jollysoul-128-aac",
+        "https://ice6.somafm.com/jollysoul-128-aac",
+        "https://ice2.somafm.com/jollysoul-128-mp3"
       ]
     },
     "languages": [
@@ -2938,17 +3231,19 @@
   },
   {
     "nanoid": "F5mV6PcCHSrjGR",
-    "name": "SomaFM: Xmas in Frisco",
+    "name": "SomaFM: Xmas in Frisko",
     "sources": {
       "streams": [
+        "https://ice2.somafm.com/xmasinfrisko-128-aac",
         "https://ice6.somafm.com/xmasinfrisko-128-aac",
-        "https://ice4.somafm.com/xmasinfrisko-64-aac",
-        "https://ice5.somafm.com/xmasinfrisko-64-aac"
+        "https://ice2.somafm.com/xmasinfrisko-128-mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z3ZhIFzFp1hMgT",
@@ -2960,7 +3255,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RnKXKD4prptXuW",
@@ -2972,18 +3269,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MU5LaopZsqDwEi",
     "name": "sunshine live - X-Mas Beats",
-    "stream_urls": [
-      "https://stream.sunshine-live.de/xmasbeats/mp3-192/stream.sunshine-live.de/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://stream.sunshine-live.de/xmasbeats/mp3-192/stream.sunshine-live.de"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WMv53XsjMsll9x",
@@ -2995,21 +3297,25 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wdeSAw6AUywqK6",
     "name": "That Christmas Channel",
-    "stream_urls": [
-      "https://ais-sa5.cdnstream1.com/b55667_128mp3",
-      "https://streaming.live365.com/b55667_128mp3",
-      "https://streaming.live365.com/a37180",
-      "https://ais-edge105-live365-dal02.cdnstream.com/a37180"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://ais-sa5.cdnstream1.com/b55667_128mp3",
+        "https://streaming.live365.com/a37180",
+        "https://ais-edge105-live365-dal02.cdnstream.com/a37180"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hwEns5b4CvhgS5",
@@ -3021,7 +3327,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZY0G4CyRLBFIoY",
@@ -3033,7 +3341,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qwKv9doLNpSnr6",
@@ -3045,19 +3355,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "0Bgm7SDhuXcfRz",
-    "name": "The Christmas Lounge (SomaFM)",
-    "sources": {
-      "streams": [
-        "https://ice1.somafm.com/christmas-128-aac"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0Bgm7SDhuXcfRz",
@@ -3083,7 +3383,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YqhW00GpwZp4KW",
@@ -3095,7 +3397,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BvIjUBimylrRr3",
@@ -3107,7 +3411,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WtlqVZy9uGloOl",
@@ -3119,7 +3425,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XLdrvpvFWeB73L",
@@ -3131,19 +3439,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "FnrfcolUz09mwh",
-    "name": "TheLight Christmas",
-    "sources": {
-      "streams": [
-        "https://stream.thelight.com.au:8150/;stream/1"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IrFn8BoNN0C7XB",
@@ -3155,7 +3453,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NLowPdq5uSHOCv",
@@ -3167,7 +3467,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pupqn5vRTulDoy",
@@ -3179,7 +3481,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o2QYceIVO5JQRC",
@@ -3191,7 +3495,9 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "it",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P2MkJqVif5WGLY",
@@ -3204,40 +3510,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rT2h2cRmCt32wG",
     "name": "Weihnachtsmusik.fm Akustik",
-    "stream_urls": [
-      "https://streams.weihnachtsmusik.fm/akustik/mp3-192/streams.weihnachtsmusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.weihnachtsmusik.fm/akustik/mp3-192/streams.weihnachtsmusik.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TuI898ZALaUDbx",
     "name": "Weihnachtsmusik.fm American Christmas",
-    "stream_urls": [
-      "https://streams.weihnachtsmusik.fm/broadway/mp3-192/streams.weihnachtsmusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.weihnachtsmusik.fm/broadway/mp3-192/streams.weihnachtsmusik.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DW4ubtiIDOmlyR",
     "name": "Weihnachtsmusik.fm Best of Weihnachtshits",
-    "stream_urls": [
-      "https://streams.weihnachtsmusik.fm/hits/mp3-192/streams.weihnachtsmusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.weihnachtsmusik.fm/hits/mp3-192/streams.weihnachtsmusik.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "63RNa4hIjFWDR1",
@@ -3249,38 +3566,51 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oSMPebwESy7tpP",
     "name": "Weihnachtsmusik.fm Lounge Weihnachten",
-    "stream_urls": [
-      "https://streams.weihnachtsmusik.fm/lounge/mp3-192/streams.weihnachtsmusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.weihnachtsmusik.fm/lounge/mp3-192/streams.weihnachtsmusik.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Fe7WUBcbQFOVmv",
     "name": "Weihnachtsmusik.fm Neue Pop Weihnachten",
-    "stream_urls": [
-      "https://streams.weihnachtsmusik.fm/aktuell/mp3-192/streams.weihnachtsmusik.fm/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.weihnachtsmusik.fm/aktuell/mp3-192/streams.weihnachtsmusik.fm"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fEk9xiVmxEyt7W",
     "name": "WQXR Holiday Channel",
-    "stream_urls": [
-      "https://stream.wqxr.org/qxr-special"
+    "sources": {
+      "streams": [
+        "https://stream.wqxr.org/qxr-special"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o36iTCg7gNEIUX",
@@ -3292,21 +3622,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "sDkhapWFd7Uamb",
-    "name": "Xmas Love 97.5",
-    "sources": {
-      "streams": [
-        "https://n13.radiojar.com/gt0xy4z88f0uv",
-        "https://n0e.radiojar.com/gt0xy4z88f0uv"
-      ]
-    },
-    "languages": [
-      "ell",
-      "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SCD62VMiFM4sx1",
@@ -3319,28 +3637,36 @@
     "languages": [
       "eng",
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Evcu5vf6jdLJfZ",
     "name": "Your Classical Holiday",
-    "stream_urls": [
-      "https://holiday.stream.publicradio.org/holiday_yc.mp3"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://holiday.stream.publicradio.org/holiday_yc.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RGqqbUnaZg8w2I",
     "name": "ZChristmas",
-    "stream_urls": [
-      "https://ice.zradio.org/c/high.mp3"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://ice.zradio.org/c/high.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   }
 ]

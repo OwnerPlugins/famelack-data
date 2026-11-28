@@ -9,7 +9,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1Sf9cf3bwbH8qI",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2HKD7KKHs2FTi9",
@@ -33,7 +37,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xosSttZIAhCpiB",
@@ -45,17 +51,22 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1NJ77f7T3fEBxR",
     "name": "Radio Rythme Bleu",
-    "stream_urls": [
-      "https://webradio.lagoon.nc/rrb"
-    ],
-    "country": "nc",
+    "sources": {
+      "streams": [
+        "https://webradio.lagoon.nc/rrb"
+      ]
+    },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
   }
 ]

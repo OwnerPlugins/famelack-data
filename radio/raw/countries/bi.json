@@ -10,19 +10,9 @@
     "languages": [
       "fra",
       "run"
-    ]
-  },
-  {
-    "nanoid": "zlY5z7yUKHq1aW",
-    "name": "Irebe FM 91.4",
-    "stream_urls": [
-      "https://stream-170.zeno.fm/vhnduaz8wtstv"
     ],
     "country": "bi",
-    "languages": [
-      "fra",
-      "run"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sGgjUrcaqIRrR4",
@@ -35,19 +25,9 @@
     "languages": [
       "fra",
       "run"
-    ]
-  },
-  {
-    "nanoid": "r2zIvvwLjb9KPM",
-    "name": "Menya Live Radio",
-    "stream_urls": [
-      "https://stream-176.zeno.fm/387qyxsn0c9uv"
     ],
     "country": "bi",
-    "languages": [
-      "fra",
-      "run"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vqkj3MrYjvkrUn",
@@ -60,19 +40,39 @@
     "languages": [
       "fra",
       "run"
-    ]
+    ],
+    "country": "bi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GxOX5OKvW8NIPl",
+    "name": "Radio Agakiza",
+    "sources": {
+      "streams": [
+        "https://cast6.asurahosting.com/proxy/radioaga/stream"
+      ]
+    },
+    "languages": [
+      "fra",
+      "run"
+    ],
+    "country": "bi",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "svqGAAzdRdQYUr",
     "name": "Radio Buntu",
-    "stream_urls": [
-      "https://stream.rcast.net/62581"
-    ],
-    "country": "bi",
+    "sources": {
+      "streams": [
+        "https://stream.rcast.net/62581"
+      ]
+    },
     "languages": [
       "fra",
       "run"
-    ]
+    ],
+    "country": "bi",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BgGZXgZW7QpHnE",
@@ -85,32 +85,9 @@
     "languages": [
       "fra",
       "run"
-    ]
-  },
-  {
-    "nanoid": "phsXu4HVFHc0np",
-    "name": "Radio Isanganiro",
-    "stream_urls": [
-      "https://isanganiro.ice.infomaniak.ch/isanganiro-64.mp3"
     ],
     "country": "bi",
-    "languages": [
-      "fra",
-      "run"
-    ]
-  },
-  {
-    "nanoid": "8lCAmzzGOVaVw5",
-    "name": "Radio Nderagakura",
-    "sources": {
-      "streams": [
-        "https://eu10.fastcast4u.com/nderagakura/;"
-      ]
-    },
-    "languages": [
-      "fra",
-      "run"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8lCAmzzGOVaVw5",
@@ -138,7 +115,9 @@
     "languages": [
       "fra",
       "run"
-    ]
+    ],
+    "country": "bi",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vhL1POTXLc8tV0",
@@ -151,32 +130,9 @@
     "languages": [
       "fra",
       "run"
-    ]
-  },
-  {
-    "nanoid": "CvnYVFEx9wsxL3",
-    "name": "RTRI",
-    "stream_urls": [
-      "https://stream-175.zeno.fm/wbdf30rtxd0uv"
     ],
     "country": "bi",
-    "languages": [
-      "fra",
-      "run"
-    ]
-  },
-  {
-    "nanoid": "JqC9BH7MHan3In",
-    "name": "Santanna Radio Music",
-    "sources": {
-      "streams": [
-        "https://stream-175.zeno.fm/cd8nn31as2zuv"
-      ]
-    },
-    "languages": [
-      "fra",
-      "run"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZipmYqJYDFIBwr",
@@ -219,6 +175,8 @@
     "languages": [
       "fra",
       "run"
-    ]
+    ],
+    "country": "bi",
+    "isGeoBlocked": false
   }
 ]

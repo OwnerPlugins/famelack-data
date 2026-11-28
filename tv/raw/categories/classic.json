@@ -57,25 +57,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DpsmEfOvybzUqG",
-    "name": "Cucuta Retro TV",
-    "stream_urls": [
-      "https://mist01.homestream.fun/hls/ntvlive/0_1/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "tabafcg5kRDnTr",
     "name": "Film Atölyesi: Şener Şen Filmleri",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/p0LwwcbDNnE"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/AEwNCbcVDEY"
+      ]
+    },
     "languages": [
       "tur"
     ],
@@ -90,30 +78,20 @@
         "https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8"
       ]
     },
-    "languages": [],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gqYzSwa2RAVqh0",
-    "name": "GEM Classic",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
     "languages": [
-      "fas"
+      "eng"
     ],
-    "country": "tr",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
     "nanoid": "rk4CX2TtGGZ6cO",
     "name": "Gülşah Film: Kemal Sunal Filmleri",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/8U4l3X6mD2w"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/CrB2M8gKWo0"
+      ]
+    },
     "languages": [
       "tur"
     ],
@@ -123,10 +101,11 @@
   {
     "nanoid": "3wl0iIzYmV2xgp",
     "name": "Kemal Sunal: Filmleri ve Sahneleri",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/_pRHXDSK8sA"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/uA2Lffjey3g"
+      ]
+    },
     "languages": [
       "tur"
     ],
@@ -152,7 +131,7 @@
     "name": "Land Of The Lost",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/AsdMaUsl2U4"
+        "https://www.youtube-nocookie.com/embed/v6Uq4U7kd2Y"
       ]
     },
     "languages": [
@@ -162,7 +141,21 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "odbTAV6ttz1zzI",
+    "nanoid": "KgB26NNa0dj75a",
+    "name": "PBS Retro",
+    "sources": {
+      "streams": [
+        "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "eCX0RwFfFIFc73",
     "name": "Persiana Nostalgia",
     "sources": {
       "streams": [
@@ -172,7 +165,7 @@
     "languages": [
       "fas"
     ],
-    "country": "fr",
+    "country": "ir",
     "isGeoBlocked": false
   },
   {
@@ -224,7 +217,8 @@
     "sources": {
       "streams": [
         "https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8",
-        "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8"
+        "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8",
+        "https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8"
       ]
     },
     "languages": [
@@ -234,12 +228,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "kZO43cSl7drftm",
+    "name": "Rotana Classic",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "9WIN5KhtEj3GSs",
     "name": "Shout! Studios: Bonanza",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/OSbfim9NrBA"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GBYh9HrMKgM"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -249,10 +258,11 @@
   {
     "nanoid": "i3xr0qWNj713tk",
     "name": "Shout! Studios: Bonanza (Español)",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/5b6OCLQzXYY"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/yZ9q_XdtT_M"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -262,36 +272,11 @@
   {
     "nanoid": "ZUiCxfI2YHTlLz",
     "name": "Shout! Studios: Elvira's Movie Macabre",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Qgt-Niv_Zr0"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ckOe6Tf2kvWSZr",
-    "name": "Shout! Studios: Godzilla",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/OFPuDVZq-5E"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fYdwb5ywlM6LyP",
-    "name": "Shout! Studios: The Little Rascals",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/CPj8BRGdQnw"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/p5n-5Rls4rQ"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -303,7 +288,8 @@
     "name": "Smotrim 100% Klassika",
     "sources": {
       "streams": [
-        "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8"
+        "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8",
+        "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8"
       ]
     },
     "languages": [
@@ -359,7 +345,7 @@
     "name": "The Carol Burnett Show",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/e17b8de5-e8b7-415a-8377-5707a2f9a727/playlist.m3u8"
+        "https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8"
       ]
     },
     "languages": [
@@ -369,14 +355,29 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ryYTatp6aBuswR",
-    "name": "TokuSHOUTsu: Retro Godzilla Marathon",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/HNBissI65X0"
-    ],
+    "nanoid": "i5p0X5SsyFECKS",
+    "name": "The Loop",
+    "sources": {
+      "streams": [
+        "https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8"
+      ]
+    },
     "languages": [
-      "jpn"
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vsipvP55Drqkn2",
+    "name": "Timeless TV",
+    "sources": {
+      "streams": [
+        "https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -400,7 +401,7 @@
     "name": "TokuSHOUTsu: Kamen Rider Series",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-87ytMOm-tE"
+        "https://www.youtube-nocookie.com/embed/kmAate4pT6Y"
       ]
     },
     "languages": [
@@ -597,20 +598,6 @@
     "sources": {
       "streams": [
         "https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KveLLwWt3iDNsT",
-    "name": "Wanted: Dead or Alive",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/d5171dc7-f8c6-469c-81eb-e1ffaaed5721/playlist.m3u8"
       ]
     },
     "languages": [

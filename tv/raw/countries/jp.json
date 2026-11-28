@@ -30,10 +30,11 @@
   {
     "nanoid": "K2Py26x9khAHLi",
     "name": "ANN News",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/5_XMa5A7ACc"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/coYw-eVU0Ks"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -57,35 +58,37 @@
   {
     "nanoid": "AY9El1RUmBJaPD",
     "name": "Earthquake Alert Channel",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/iHFhMGWlvXQ"
-    ],
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WLlmpJqTZQSCc0",
-    "name": "eat News",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/5_Dk8msQTQg"
-    ],
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WLlmpJqTZQSCc0",
-    "name": "eat News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JDQLBA8E4rI"
+        "https://www.youtube-nocookie.com/embed/6cSqfcag4tM"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iAAKFVIzXYEola",
+    "name": "Fukuoka TNC News Broadcast",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/A76bj7NZSs0"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EJU67zKw2oX8W5",
+    "name": "HBC Hokkaido News 24",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/NFRjO0_AcbM"
       ]
     },
     "languages": [
@@ -123,6 +126,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "G0HNzTOFDVRXMe",
+    "name": "JapaNews24",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xbI8qfB8ZQs"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "DYc6FdzoKztkkH",
     "name": "KBC News",
     "sources": {
@@ -151,38 +168,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pfwAikq4d2rvpc",
-    "name": "KYT Kagoshima Yomiuri Television",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/nCPXTzZMBaE"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "I6PZ8XlrYGQMPu",
-    "name": "Luiger: Japanese City Pop Radio",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/G5x_DqYSbUo"
-    ],
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LXJZE9lLeFU629",
     "name": "MRO",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/d0Y2tPqUzBg"
+        "https://www.youtube-nocookie.com/embed/LiuD3KS6Ay0"
       ]
     },
     "languages": [
@@ -208,49 +198,16 @@
   {
     "nanoid": "GUSggBQ6IDRV8m",
     "name": "Neko Atsume's Yard",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/KvdBC_mqC2A"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GbczJ3odUt4"
+      ]
+    },
     "languages": [
       "eng"
     ],
     "country": "jp",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bt1m1v4h1CmExI",
-    "name": "NHK World-Japan",
-    "stream_urls": [
-      "https://liveh12.vtvprime.vn/hls/NHKWORLD/03.m3u8",
-      "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
-      "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
-      "https://nhk.lls.pbs.org/index.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/f0lYkdA-Gtw"
-    ],
-    "languages": [
-      "eng",
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "bt1m1v4h1CmExI",
-    "name": "NHK World-Japan",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/IimtbuqYIE8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "vMc3oAwSMrTDCX",
@@ -269,10 +226,11 @@
   {
     "nanoid": "en6lXive6kcLPT",
     "name": "Pokémon Kids TV English",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/QHaRmHBwpk4"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/HpxyHcKpouY"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -284,7 +242,7 @@
     "name": "Pokémon Kids TV Japanese",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DLBD5eiRzko"
+        "https://www.youtube-nocookie.com/embed/9N90nJ2gdw0"
       ]
     },
     "languages": [
@@ -294,12 +252,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PjUU6ZmfuLbOka",
-    "name": "RCC News 24",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ZKGMTQ-cXFM"
-    ],
+    "nanoid": "wXR8eBaeZKqj0W",
+    "name": "QVC",
+    "sources": {
+      "streams": [
+        "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -307,12 +266,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PjUU6ZmfuLbOka",
-    "name": "RCC News 24",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/WUoQ9X3pvVA"
-    ],
+    "nanoid": "a5vR6lvVTEno0g",
+    "name": "RBC News 24",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Pu_yjra492Q"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -324,7 +284,7 @@
     "name": "RCC News 24",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/fFjVclXAYKk"
+        "https://www.youtube-nocookie.com/embed/uKZAB-EWw8E"
       ]
     },
     "languages": [
@@ -336,10 +296,11 @@
   {
     "nanoid": "dS0Hi9Oo1lT24W",
     "name": "RKB News 24",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/bZwHNNOF-Gc"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/S4BepJ5XQWA"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -363,10 +324,14 @@
   {
     "nanoid": "VFHPY4Y8ToG3zS",
     "name": "Shop Channel",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Vq3jz0c7oMs"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream3.shopch.jp/HLS/master.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Vq3jz0c7oMs"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -378,7 +343,7 @@
     "name": "STV News Hokkaido",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Wvqa1Csp5Vk"
+        "https://www.youtube-nocookie.com/embed/1RNSgjU9KkM"
       ]
     },
     "languages": [
@@ -430,24 +395,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PMnW8x6cQgamlD",
-    "name": "Tokai TV News ONE",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/stRQSrq9d6M"
-    ],
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QlJob3NpyaPaoh",
-    "name": "TOS News",
+    "nanoid": "ToMXBmes3Kja4W",
+    "name": "TeNY Niigata News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/b_7InZC9hRI"
+        "https://www.youtube-nocookie.com/embed/UemTp5s26W0"
       ]
     },
     "languages": [
@@ -457,12 +409,55 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gQ2en9MAQkGVDm",
-    "name": "YTV News",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/7V7q8REJcV0"
+    "nanoid": "PMnW8x6cQgamlD",
+    "name": "Tokai TV News ONE",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hgogqv0lZpE"
+      ]
+    },
+    "languages": [
+      "jpn"
     ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ldMuaEv5ZnKJiR",
+    "name": "TV Kanazawa News",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/QdJWeODVjvA"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HVdEMkaLsWHdoq",
+    "name": "UTY News 24h",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/CQFZblF3seM"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o94Wa6r2SObZ5m",
+    "name": "Weathernews",
+    "sources": {
+      "streams": [
+        "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8"
+      ]
+    },
     "languages": [
       "jpn"
     ],

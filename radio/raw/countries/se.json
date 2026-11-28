@@ -1,5 +1,75 @@
 [
   {
+    "nanoid": "2UymXmmnRwnpmx",
+    "name": "Bandit Alternative",
+    "sources": {
+      "streams": [
+        "https://wr05-ice.stream.khz.se/wr05_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lQuI02Mo1HEZBu",
+    "name": "Bandit Ballads",
+    "sources": {
+      "streams": [
+        "https://wr21-ice.stream.khz.se/wr21_aac"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aX71dkD40nYRm7",
+    "name": "Bandit Classic Rock",
+    "sources": {
+      "streams": [
+        "https://wr11-ice.stream.khz.se/wr11_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aSsu6k6yPCQ9mp",
+    "name": "Bandit Metal",
+    "sources": {
+      "streams": [
+        "https://wr03-ice.stream.khz.se/wr03_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DK0EiesqZXobZA",
+    "name": "Bandit Rock 106.3",
+    "sources": {
+      "streams": [
+        "https://fm02-ice.stream.khz.se/fm02_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Hy7mXMtPnvlW9l",
     "name": "Banjalučki Sevdah Radio Šeherčani",
     "sources": {
@@ -9,7 +79,9 @@
     },
     "languages": [
       "bos"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f4kZCErFL7i3C4",
@@ -22,7 +94,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3a53OHyMTtRdcC",
@@ -36,19 +110,39 @@
     "languages": [
       "eng",
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hkyQUbJXZW7GWe",
+    "name": "Dagnys Jukebox",
+    "sources": {
+      "streams": [
+        "https://stream.dagnysjukebox.se/dagny"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kP42UcgLqxApFC",
     "name": "Dansbandskanalen",
-    "stream_urls": [
-      "https://stream.dbmedia.se/dbk96",
-      "https://stream.dbmedia.se/dbkMP3"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://stream.dbmedia.se/dbkMP3",
+        "https://stream.dbmedia.se/dbk96",
+        "https://fm09-ice.stream.khz.se/fm09_mp3"
+      ]
+    },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xz2QDkAyLYCTC9",
@@ -56,6 +150,20 @@
     "sources": {
       "streams": [
         "https://wr15-ice.stream.khz.se/wr15_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4joyzLQgXL2c69",
+    "name": "ericade.radio",
+    "sources": {
+      "streams": [
+        "https://radio.ericade.net/sc/stream/1/"
       ]
     },
     "languages": [
@@ -94,28 +202,19 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sQOy8o18tsM3uW",
-    "name": "Gold 102.4",
+    "nanoid": "nMTjAg2sl0FKCH",
+    "name": "Guldkanalen 60-tal",
     "sources": {
       "streams": [
-        "https://live-bauerse-fm.sharp-stream.com/goldfm_web_se_aacp"
+        "https://stream.dbmedia.se/gk60talMP3",
+        "https://stream.dbmedia.se/gk60tal96"
       ]
     },
     "languages": [
       "swe"
-    ]
-  },
-  {
-    "nanoid": "nMTjAg2sl0FKCH",
-    "name": "Guldkanalen 60-tal",
-    "stream_urls": [
-      "https://stream.dbmedia.se/gk60talMP3",
-      "https://stream.dbmedia.se/gk60tal96"
     ],
     "country": "se",
-    "languages": [
-      "swe"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g5EkI0JGbS4fDi",
@@ -127,7 +226,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "psKlN2LnhQPVFd",
@@ -140,7 +241,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vZWZmL2tA5jE2C",
@@ -153,7 +256,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4iOhIy8LT5r0kl",
@@ -165,7 +270,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OKWYDvcvBw5aqp",
@@ -177,19 +284,52 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qPlAxEVfPex9wr",
     "name": "Hitcity",
-    "stream_urls": [
-      "https://stream.hitcity.se/live"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://stream.hitcity.se/live"
+      ]
+    },
     "languages": [
       "eng",
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kWTb2TD303CGmu",
+    "name": "HitMix 90's",
+    "sources": {
+      "streams": [
+        "https://wr19-ice.stream.khz.se/wr19_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o6uyuhB5kHdL2h",
+    "name": "Julkanalen",
+    "sources": {
+      "streams": [
+        "https://fm10-ice.stream.khz.se/fm10_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "66n11slZZfCfBx",
@@ -201,7 +341,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hU1hS1kvlvj5BJ",
@@ -213,7 +355,23 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O31kbhqGhcEIPs",
+    "name": "Lugna Favoriter",
+    "sources": {
+      "streams": [
+        "https://fm03-ice.stream.khz.se/fm03_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7DfSjNz0o8O1Re",
@@ -225,7 +383,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GPqX3JLsYPRXaf",
@@ -238,7 +398,23 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q35Vp2cGsAhcFZ",
+    "name": "Northern Metal Radio",
+    "sources": {
+      "streams": [
+        "https://dc5.serverse.com/proxy/lvzgnvcj/stream"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xQMKceNwEo27PP",
@@ -250,7 +426,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cbOGtgqtdwwVza",
@@ -262,7 +440,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hcPWuyZhK4mjOx",
@@ -274,7 +454,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GmU6oUV48YE3cd",
@@ -286,7 +468,65 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mrODluGfJfwqnS",
+    "name": "Polushon Radio",
+    "sources": {
+      "streams": [
+        "https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "azjZhknCVRul0b",
+    "name": "Power Club",
+    "sources": {
+      "streams": [
+        "https://wr06-ice.stream.khz.se/wr06_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LgguBI6IRs4K57",
+    "name": "Power Hit Radio",
+    "sources": {
+      "streams": [
+        "https://fm04-ice.stream.khz.se/fm04_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "14wfZdjS9i5fim",
+    "name": "Power Street",
+    "sources": {
+      "streams": [
+        "https://wr07-ice.stream.khz.se/wr07_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hyyIPbnxDoNwvy",
@@ -298,7 +538,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OmNek9yxEPHC8P",
@@ -310,7 +552,23 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HckbghkzrBXgX3",
+    "name": "Radio Gbg SEVDAH",
+    "sources": {
+      "streams": [
+        "https://stream.radiogbg.se:8050/relay4"
+      ]
+    },
+    "languages": [
+      "bos"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "57WJvrYYGNs9eh",
@@ -322,7 +580,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Kbkfs65tjWg6yo",
@@ -334,19 +594,24 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8Pfayvxg1ZJdkQ",
     "name": "Radio Nostalgi",
-    "stream_urls": [
-      "https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp",
-      "https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3",
+        "https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp"
+      ]
+    },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EcdzSGM8Oato8n",
@@ -371,19 +636,7 @@
       ]
     },
     "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "EcdzSGM8Oato8n",
-    "name": "Radio Orinoco",
-    "sources": {
-      "streams": [
-        "https://icecast.radio-orinoco.com/orinoco"
-      ]
-    },
-    "languages": [
-      "spa"
+      "swe"
     ],
     "country": "se",
     "isGeoBlocked": false
@@ -398,7 +651,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NNFjfrgU7nDMzE",
@@ -410,7 +665,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sjI2fwCktBRSYJ",
@@ -422,7 +679,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vAdsUqls94aImS",
@@ -434,7 +693,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3y4rZ2M3A35ZA4",
@@ -446,7 +707,9 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DD1AlhgY5QGbYy",
@@ -458,31 +721,51 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "IvIHeSxpok36zk",
-    "name": "Retro FM Skåne",
+    "nanoid": "mbODwvVZDAPyCk",
+    "name": "RIX FM",
     "sources": {
       "streams": [
-        "https://live-bauerse-fm.sharp-stream.com/retrofm_aacp"
+        "https://fm01-ice.stream.khz.se/fm01_mp3"
       ]
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "JYgXH2Gq4crNQt",
-    "name": "Rockklassiker 106.7",
+    "nanoid": "I8q8wCzs3nkEs5",
+    "name": "RIX FM 106.7",
     "sources": {
       "streams": [
-        "https://edge-bauerse-01-gos2.sharp-stream.com/rockklassiker_instream_se_mp3"
+        "https://fm01-ice.stream.khz.se/fm01_aac"
       ]
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "k2AdvKm3S4RWWr",
+    "name": "RIX FM Fresh",
+    "sources": {
+      "streams": [
+        "https://wr04-ice.stream.khz.se/wr04_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rDoX3LFeyLZvTF",
@@ -494,7 +777,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "v1Y0unadGCjOJ3",
@@ -503,6 +788,34 @@
       "streams": [
         "https://streams.scenesat.com/main/mobile.aac",
         "https://streams.scenesat.com/main/hq.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qdMFBYp6VTGG1g",
+    "name": "Skärgårdsradion",
+    "sources": {
+      "streams": [
+        "https://fm06-ice.stream.khz.se/fm06_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xfCqXIaGhSfPLF",
+    "name": "Soul Classics",
+    "sources": {
+      "streams": [
+        "https://wr08-ice.stream.khz.se/wr08_mp3"
       ]
     },
     "languages": [
@@ -521,43 +834,82 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "yCWd16TmQD9xFx",
-    "name": "Svensk Folkmusik",
+    "nanoid": "tsA07NyZqpGzSy",
+    "name": "Star 70's",
     "sources": {
       "streams": [
-        "https://mediaserv38.live-streams.nl:8107/stream"
+        "https://wr10-ice.stream.khz.se/wr10_mp3"
       ]
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "9pc86yz7rEZurF",
-    "name": "Svensk Pop",
+    "nanoid": "N46E70DI4Wag3O",
+    "name": "Star 80's",
     "sources": {
       "streams": [
-        "https://edge-bauerse-02-thn.sharp-stream.com/svenskpop_se_mp3"
+        "https://wr02-ice.stream.khz.se/wr02_mp3"
       ]
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RzZLsKQmn2uNqu",
+    "name": "Star FM",
+    "sources": {
+      "streams": [
+        "https://fm05-ice.stream.khz.se/fm05_aac",
+        "https://fm05-ice.stream.khz.se/fm05_mp3"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mlsdkmixzFk2Cp",
+    "name": "Sveriges Radio Ekot",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/ekotdirekt-aac-320"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "20vpwxYzY6xMCD",
     "name": "Sveriges Radio P1",
-    "stream_urls": [
-      "https://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http",
-      "https://edge1.sr.se/p1-aac-320"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://edge1.sr.se/p1-aac-320",
+        "https://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http",
+        "https://live1.sr.se/p1-aac-320"
+      ]
+    },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qwnLcAMNQwkNmn",
@@ -571,15 +923,34 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "f9cGpj4GCZvbPA",
+    "name": "Sveriges Radio P2 Språk och Musik",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p2sm-aac-320"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5lTMkcAWxNIp8o",
     "name": "Sveriges Radio P3",
-    "stream_urls": [
-      "https://edge1.sr.se/p3-aac-320"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://edge1.sr.se/p3-aac-320",
+        "https://live1.sr.se/p3-aac-320",
+        "https://live1.sr.se/p3-mp3-96"
+      ]
+    },
     "languages": [
       "swe"
     ],
@@ -684,15 +1055,121 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O9C6wOQMOMg3Da",
+    "name": "Sveriges Radio P4 Jämtland",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4jmtl-aac-320",
+        "https://ljud1-cdn.sr.se/lc/p4jmtl.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Uu4cZxQb96tlEK",
+    "name": "Sveriges Radio P4 Jönköping",
+    "sources": {
+      "streams": [
+        "https://ljud1-cdn.sr.se/lc/p4jkpg.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nLWnZrejGqqNT4",
+    "name": "Sveriges Radio P4 Kalmar",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4kalm-mp3-96",
+        "https://ljud1-cdn.sr.se/lc/p4kalm.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XRByFpJVloH6rA",
+    "name": "Sveriges Radio P4 Kristianstad",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4krist-mp3-96",
+        "https://ljud1-cdn.sr.se/lc/p4krist.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7AqZVosJKPxfFk",
+    "name": "Sveriges Radio P4 Kronoberg",
+    "sources": {
+      "streams": [
+        "https://ljud1-cdn.sr.se/lc/p4kron.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EOFvpVYO3fFOOo",
     "name": "Sveriges Radio P4 Malmöhus",
-    "stream_urls": [
-      "https://sverigesradio.se/topsy/direkt/207-hi.mp3"
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4malm-mp3-96",
+        "https://sverigesradio.se/topsy/direkt/207-hi.mp3",
+        "https://ljud1-cdn.sr.se/lc/p4malm.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
     ],
     "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0b6AIHQagvJ4H8",
+    "name": "Sveriges Radio P4 Norrbotten",
+    "sources": {
+      "streams": [
+        "https://ljud1-cdn.sr.se/lc/p4nbtn.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RDhj84oD60jyUC",
+    "name": "Sveriges Radio P4 Örebro",
+    "sources": {
+      "streams": [
+        "https://ljud1-cdn.sr.se/lc/p4oreb.m3u8"
+      ]
+    },
     "languages": [
       "swe"
     ],
@@ -773,33 +1250,57 @@
   {
     "nanoid": "P8cXW8aNxeF94Y",
     "name": "Sveriges Radio P4 Stockholm",
-    "stream_urls": [
-      "https://live1.sr.se/p4sth-aac-32",
-      "https://edge1.sr.se/p4sth-aac-320"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://edge1.sr.se/p4sth-aac-320",
+        "https://live1.sr.se/p4sth-aac-32",
+        "https://ljud1-cdn.sr.se/lc/p4sth.m3u8"
+      ]
+    },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vd20Ub5YurnYNX",
+    "name": "Sveriges Radio P4 Uppland",
+    "sources": {
+      "streams": [
+        "https://ljud1-cdn.sr.se/lc/p4uppl.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "l1QXZwM2h2aBAw",
     "name": "Sveriges Radio P4 Värmland",
-    "stream_urls": [
-      "https://live1.sr.se/p4vrml-aac-320"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4vrml-aac-320",
+        "https://ljud1-cdn.sr.se/lc/p4vrml.m3u8"
+      ]
+    },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "chLDzGHNEs9A0w",
     "name": "Sveriges Radio P4 Väst",
-    "stream_urls": [
-      "https://live1.sr.se/p4vast-mp3-96"
-    ],
-    "country": "se",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p4vast-mp3-96",
+        "https://ljud1-cdn.sr.se/lc/p4vast.m3u8"
+      ]
+    },
     "languages": [
       "swe"
     ],
@@ -826,8 +1327,8 @@
     "name": "Sveriges Radio P4 Västernorrland",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4vnrl-aac-320",
         "https://live1.sr.se/p4vnrl-mp3-96",
+        "https://live1.sr.se/p4vnrl-aac-320",
         "https://ljud1-cdn.sr.se/lc/p4vnrl.m3u8"
       ]
     },
@@ -853,26 +1354,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "u2pEYj1Kybj99S",
-    "name": "The Best of ericade.radio",
-    "stream_urls": [
-      "https://radio.ericade.net/sc/stream/2/"
-    ],
-    "country": "se",
+    "nanoid": "7k0wmVsk9jZAiw",
+    "name": "Sveriges Radio P6",
+    "sources": {
+      "streams": [
+        "https://live1.sr.se/p6-aac-320"
+      ]
+    },
     "languages": [
       "swe"
-    ]
-  },
-  {
-    "nanoid": "4joyzLQgXL2c69",
-    "name": "The ERICADE Radio Network",
-    "stream_urls": [
-      "https://radio.ericade.net/sc/stream/1/"
     ],
     "country": "se",
-    "languages": [
-      "swe"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u2pEYj1Kybj99S",
@@ -899,19 +1392,9 @@
     },
     "languages": [
       "swe"
-    ]
-  },
-  {
-    "nanoid": "d4HmkADCBuWWAg",
-    "name": "Vinyl FM",
-    "sources": {
-      "streams": [
-        "https://edge-bauerse-06-thn.sharp-stream.com/vinylfm_instream_se_mp3"
-      ]
-    },
-    "languages": [
-      "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aHhpVQgm65aOAr",
@@ -923,6 +1406,8 @@
     },
     "languages": [
       "swe"
-    ]
+    ],
+    "country": "se",
+    "isGeoBlocked": false
   }
 ]

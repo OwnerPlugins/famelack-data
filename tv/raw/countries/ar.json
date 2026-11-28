@@ -70,12 +70,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "J1WOONREf0ZqGK",
-    "name": "América TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/zcWXboTnous"
-    ],
+    "nanoid": "oAIpvCmMsadPPD",
+    "name": "America TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/zcWXboTnous"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -90,19 +91,6 @@
         "https://stream1.sersat.com/hls/argentinisima.m3u8"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4UYhangJgL9ixy",
-    "name": "Atcco Canal 2",
-    "stream_urls": [
-      "https://ola1.com.ar/atccohd/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],
@@ -182,10 +170,11 @@
   {
     "nanoid": "zn3NIcdYjMvD3s",
     "name": "C5N",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/SF06Qy1Ct6Y"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/rZtTUCxpPuI"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -263,11 +252,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dP9dVYSF14RSuM",
-    "name": "Canal 2 Misiones",
+    "nanoid": "VpgtgckDtqTAhJ",
+    "name": "Canal 2 NexTV Rafaela",
     "sources": {
       "streams": [
-        "https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8"
+        "https://edge.enhdtv.com/nexthd/index.m3u8"
       ]
     },
     "languages": [
@@ -277,11 +266,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VpgtgckDtqTAhJ",
-    "name": "Canal 2 NexTV Rafaela",
+    "nanoid": "KMxUj9qmliXrXn",
+    "name": "Canal 3 Arroyito",
     "sources": {
       "streams": [
-        "https://edge.enhdtv.com/nexthd/index.m3u8"
+        "https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8"
       ]
     },
     "languages": [
@@ -307,10 +296,39 @@
   {
     "nanoid": "HiSqdLo7Vz02nV",
     "name": "Canal 3 Las Heras",
-    "stream_urls": [
-      "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
-    "youtube_urls": [],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "orfuIaNTEmG6BY",
+    "name": "Canal 3 Pinamar",
+    "sources": {
+      "streams": [
+        "https://intelincloud01.com.ar/hls/cn3/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kmjpquId56QTiI",
+    "name": "Canal 4 Esquel",
+    "sources": {
+      "streams": [
+        "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -320,23 +338,11 @@
   {
     "nanoid": "D3rtXC7Gev4etZ",
     "name": "Canal 4 Posadas",
-    "stream_urls": [
-      "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5VJcSR2emAtR9y",
-    "name": "Canal 4 Teleaire",
-    "stream_urls": [
-      "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -349,6 +355,20 @@
     "sources": {
       "streams": [
         "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5VJcSR2emAtR9y",
+    "name": "Canal 4 Teleaire",
+    "sources": {
+      "streams": [
+        "https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8"
       ]
     },
     "languages": [
@@ -400,25 +420,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Lp6abhRcVXYInw",
-    "name": "Canal 5 TV Chepes",
-    "sources": {
-      "streams": [
-        "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "IMtD1PHBND4aSz",
     "name": "Canal 6 ERTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/t4E8UDcTmWQ"
+        "https://www.youtube-nocookie.com/embed/8xUXQlOQ0D0"
       ]
     },
     "languages": [
@@ -442,26 +448,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IMtD1PHBND4aSz",
-    "name": "Canal 6 ERTV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/vu9GGKuz7Fo"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RjGzeK99LgjrbF",
-    "name": "Canal 6 Posadas",
-    "stream_urls": [
-      "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "Dc90aqSkVbLUNa",
+    "name": "Canal 6 Viento Recio",
+    "sources": {
+      "streams": [
+        "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -471,10 +464,11 @@
   {
     "nanoid": "1Lh8QNqMEer0yM",
     "name": "Canal 7 Jujuy",
-    "stream_urls": [
-      "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -527,10 +521,67 @@
   {
     "nanoid": "zBHIZ3xX6aJN4H",
     "name": "Canal 8 San Juan",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/HkPRM-ecymI"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/K7gtCWpnFNY"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Cs5KBo5YCWbQ9V",
+    "name": "Canal 9 Link",
+    "sources": {
+      "streams": [
+        "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SqghNOXg1M31wz",
+    "name": "Canal 10 Goya",
+    "sources": {
+      "streams": [
+        "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pGg9E7GpQgpIle",
+    "name": "Canal 11 de la Costa",
+    "sources": {
+      "streams": [
+        "https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PuW297EqMbYniL",
+    "name": "Canal 11 Machagai",
+    "sources": {
+      "streams": [
+        "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -554,10 +605,11 @@
   {
     "nanoid": "Gu6k19yrwk0QaT",
     "name": "Canal 13 San Juan",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/wVQoPOqYd6Y"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/XAHmue7bycM"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -565,11 +617,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aoSHf7umzvQAal",
-    "name": "Canal 13 San Luis",
+    "nanoid": "1qHKipk7DPiuoD",
+    "name": "Canal 20 Villa Maria",
     "sources": {
       "streams": [
-        "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8"
+        "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8"
       ]
     },
     "languages": [
@@ -595,13 +647,14 @@
   {
     "nanoid": "IKwTslDp6GIv1l",
     "name": "Canal 26",
-    "stream_urls": [
-      "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
-      "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/kWmZrqOr_t0"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/zDFgA18CvCA"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -665,6 +718,48 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "MaonGrlqkdtlLv",
+    "name": "Canal 79 Santa Clara del Mar",
+    "sources": {
+      "streams": [
+        "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dsRy8tOTgBsAJD",
+    "name": "Canal 79 Villa Maza",
+    "sources": {
+      "streams": [
+        "https://streamconex.com:19360/villamaza/villamaza.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "16ZV6lbP1V61Qg",
+    "name": "Canal 99 Miramar",
+    "sources": {
+      "streams": [
+        "https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Hvu2X8tr7iZ6t2",
     "name": "Canal de la Ciudad",
     "sources": {
@@ -681,12 +776,11 @@
   {
     "nanoid": "K4DoGz5aRpSeyC",
     "name": "Canal E",
-    "stream_urls": [
-      "https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/tytTT629brE"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Vc53jfp-SkE"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -750,11 +844,67 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TyUx4dR3i3hPtN",
-    "name": "Celta TV",
+    "nanoid": "gIVpxumuFFQfY2",
+    "name": "Canal Showsport",
     "sources": {
       "streams": [
-        "https://vivo.solumedia.com:19360/celta/celta.m3u8"
+        "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5RVA7yz4BPlJbJ",
+    "name": "Canal TDC",
+    "sources": {
+      "streams": [
+        "https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TAS6xjp5V4DYwH",
+    "name": "Canal Universidad",
+    "sources": {
+      "streams": [
+        "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cgvTkLP9OSObzh",
+    "name": "Caras TV",
+    "sources": {
+      "streams": [
+        "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vUd9BZTcBgBOm3",
+    "name": "Catamarca TV",
+    "sources": {
+      "streams": [
+        "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR="
       ]
     },
     "languages": [
@@ -785,17 +935,6 @@
         "https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8"
       ]
     },
-    "languages": [],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OpvFhpo06aVAeg",
-    "name": "Ciudad Magazine",
-    "stream_urls": [
-      "https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],
@@ -803,12 +942,98 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0mvjkeLc7VCHKV",
-    "name": "Crónica TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/JC7f3EUDaqw"
+    "nanoid": "sYvKtrPKv77vYD",
+    "name": "Chacra TV",
+    "sources": {
+      "streams": [
+        "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gwy1ac4V2q1IQ8",
+    "name": "Chamame TV",
+    "sources": {
+      "streams": [
+        "https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LF6pZoScIFxw9W",
+    "name": "Ciudad TV Resistencia",
+    "sources": {
+      "streams": [
+        "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2AGk1JCz9glYtB",
+    "name": "Correa Radiovision",
+    "sources": {
+      "streams": [
+        "https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c2k5mg9wITshic",
+    "name": "Corrientes TV",
+    "sources": {
+      "streams": [
+        "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mrbOEcmtP5KVxY",
+    "name": "Cosmos Tv",
+    "sources": {
+      "streams": [
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VgCWRw9yOKndDY",
+    "name": "Cronica TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hw4uHyct4vg"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -832,26 +1057,12 @@
   {
     "nanoid": "XCDnk2h8lWn1vm",
     "name": "Diputados TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/85q4bg3jqJo"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional HD",
     "sources": {
-      "streams": [
-        "https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8"
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/6Rx2CMf6QiU"
       ]
     },
     "languages": [
-      "por",
       "spa"
     ],
     "country": "ar",
@@ -859,11 +1070,12 @@
   },
   {
     "nanoid": "aDVjvDueowqzIg",
-    "name": "Disney Jr. Latin America",
-    "stream_urls": [
-      "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
-    ],
-    "youtube_urls": [],
+    "name": "Disney Jr. Latin America South",
+    "sources": {
+      "streams": [
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -917,7 +1129,7 @@
     "name": "El Observador 107.9",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/iamKYmkcpoo"
+        "https://www.youtube-nocookie.com/embed/RUOoqkF1pcE"
       ]
     },
     "languages": [
@@ -943,10 +1155,11 @@
   {
     "nanoid": "zJRHZOB2I3XI0b",
     "name": "El Once Radio",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/QcyJONgBcvM"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/lh4wNpPVQe8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -956,19 +1169,9 @@
   {
     "nanoid": "jmvOzd7z4EjBpz",
     "name": "El Once TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/7iHtgx6JcA8"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jmvOzd7z4EjBpz",
-    "name": "El Once TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6v6iCX_2WDA"
+        "https://www.youtube-nocookie.com/embed/6LExsdO6K8E"
       ]
     },
     "languages": [
@@ -996,7 +1199,7 @@
     "name": "El Tres TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gVE3zCjlqbg"
+        "https://www.youtube-nocookie.com/embed/tBjeGyFdDsI"
       ]
     },
     "languages": [
@@ -1035,11 +1238,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "MzJbIfUKCeqrsU",
+    "name": "Folcloreando TV",
+    "sources": {
+      "streams": [
+        "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4Jx43q3AoFe9Yv",
     "name": "Garage TV Latin America",
     "sources": {
       "streams": [
         "https://stream1.sersat.com/hls/garagetv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "05SDuHyb6rt5nK",
+    "name": "Itel TV Canal 2",
+    "sources": {
+      "streams": [
+        "https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1064,12 +1295,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zMB5rraDUsaO0a",
-    "name": "La Nación+",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/DVZ2rJQb_0g"
+    "nanoid": "sYySyZ6SawKV9K",
+    "name": "La 100",
+    "sources": {
+      "streams": [
+        "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NsUYoIH4Dx24ML",
+    "name": "La Nacion +",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/FEWZjXJ7M0c"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1133,20 +1379,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nuoLE51tcZs1oV",
-    "name": "Mercurio Noticias",
-    "sources": {
-      "streams": [
-        "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "hUmeKtS1x9uzCD",
     "name": "Metro TV",
     "sources": {
@@ -1161,88 +1393,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "pMCepeL3e37mkl",
-    "name": "Metro",
-    "sources": {
-      "streams": [
-        "https://edgectc.com/METRO/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nxOuJBvN9WDNwl",
-    "name": "Milennio TV",
-    "stream_urls": [
-      "https://videostream.shockmedia.com.ar:19360/milenniotv/milenniotv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jhtVZGk1rHoaP8",
     "name": "Misiones Cuatro",
-    "stream_urls": [
-      "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SJ2RasqPmCjz9X",
-    "name": "MusicTop",
-    "stream_urls": [
-      "https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nxOuJBvN9WDNwl",
-    "name": "Milennio TV",
     "sources": {
       "streams": [
-        "https://videostream.shockmedia.com.ar:19360/milenniotv/milenniotv.m3u8"
-      ]
-    },
-    "languages": [],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "yurfvvnKGexwJR",
-    "name": "Multivision Federal",
-    "sources": {
-      "streams": [
-        "https://videostream.shockmedia.com.ar:19360/multivisionfederal/multivisionfederal.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "83vfpPczQc0o3d",
-    "name": "Neo TV",
-    "sources": {
-      "streams": [
-        "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8"
+        "https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1410,10 +1565,11 @@
   {
     "nanoid": "o5d38JZC1UjVec",
     "name": "Radio Mitre",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/7_bv3sMx7Yk"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/4kHIIA_Dp3Y"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1435,11 +1591,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DGW7X316G3HOtG",
-    "name": "Radio Sublime Gracia TV",
+    "nanoid": "ZndXA4jhlJE41i",
+    "name": "Radio TV Neuquen",
     "sources": {
       "streams": [
-        "https://5f700d5b2c46f.streamlock.net/sublime/sublime/playlist.m3u8"
+        "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1449,11 +1605,53 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qtaPOAnUqcYU1F",
-    "name": "Radio Yguazu TV",
+    "nanoid": "Hx90u1anKdO6J6",
+    "name": "Radio UP",
     "sources": {
       "streams": [
-        "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8"
+        "https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OHcrWMUWjd8Gk0",
+    "name": "Retroclub",
+    "sources": {
+      "streams": [
+        "https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hsjdwZKuRgc1SI",
+    "name": "RTN",
+    "sources": {
+      "streams": [
+        "https://media.neuquen.gov.ar/rtn/television/media.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZVdZUGsT6T6GhO",
+    "name": "Senillosa TV",
+    "sources": {
+      "streams": [
+        "https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1491,20 +1689,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bOQ2ElnoGQqKTy",
-    "name": "Somos Entre Rios",
-    "sources": {
-      "streams": [
-        "https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "4mdYQiNJkinqB7",
     "name": "T5 Satelital",
     "sources": {
@@ -1523,22 +1707,9 @@
     "name": "Telediario Digital",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/bgiTGdTmfKQ"
+        "https://www.youtube-nocookie.com/embed/6KHuWQSNdpA"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Go5SKBRSJ9PYYw",
-    "name": "Telediario Digital",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ZbeD5YWec18"
-    ],
     "languages": [
       "spa"
     ],
@@ -1550,7 +1721,7 @@
     "name": "Telefe Rosario",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/xZs1FYosI3E"
+        "https://www.youtube-nocookie.com/embed/kHdrrb49HuA"
       ]
     },
     "languages": [
@@ -1592,7 +1763,7 @@
     "name": "Televisión Pública",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YCjVyOeej3o"
+        "https://www.youtube-nocookie.com/embed/Dr1obrM-Mac"
       ]
     },
     "languages": [
@@ -1602,11 +1773,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "C4INN3f93tsfyG",
-    "name": "Televisión Pública",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/ooBm3DinDNQ"
+    "nanoid": "0RDZ86LiXSDIjn",
+    "name": "TIV Television",
+    "sources": {
+      "streams": [
+        "https://videohd.live:19360/8008/8008.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "ar",
     "isGeoBlocked": false
@@ -1626,11 +1801,39 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "y5rT2vxc7ZhUkg",
-    "name": "TV Solidaria",
+    "nanoid": "CrbLDK4J6DlzaV",
+    "name": "TV Canal 72",
     "sources": {
       "streams": [
-        "https://canadaremar2.todostreaming.es/live/argentina-web.m3u8"
+        "https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Aq3NehcnZez39K",
+    "name": "TV Publica Fueguina",
+    "sources": {
+      "streams": [
+        "https://nd106.republicaservers.com/hls/c8094/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lz2AEaZjXqIAQp",
+    "name": "TV Publica Marcos Paz",
+    "sources": {
+      "streams": [
+        "https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8"
       ]
     },
     "languages": [
@@ -1657,10 +1860,12 @@
   {
     "nanoid": "3ZLaMvkVe8VBbx",
     "name": "Unife TV",
-    "stream_urls": [
-      "https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8",
+        "https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1668,13 +1873,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3ZLaMvkVe8VBbx",
-    "name": "Unife TV",
-    "stream_urls": [
-      "https://5dcabf026b188.streamlock.net/StreamUnife/livestream/playlist.m3u8",
-      "https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "HowIZnmgVTXqy2",
+    "name": "Uniteve",
+    "sources": {
+      "streams": [
+        "https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1698,10 +1903,11 @@
   {
     "nanoid": "njbWsA8ODBjdM0",
     "name": "Urbana Play 104.3 FM",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/93bR1DeY7mI"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/kd7ZiW5gsDg"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1723,39 +1929,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "oE6gzLLhM2BK32",
-    "name": "VTV",
+    "nanoid": "wwa4Rk6raNFsPZ",
+    "name": "VIVE TV",
     "sources": {
       "streams": [
-        "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8"
+        "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "oE6gzLLhM2BK32",
-    "name": "VTV",
-    "stream_urls": [
-      "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7AOOQRJwDktOpp",
-    "name": "X Level Media",
-    "stream_urls": [
-      "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],

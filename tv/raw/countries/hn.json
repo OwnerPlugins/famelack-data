@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "s9X4YAShDqXlxy",
-    "name": "AZA TV HD",
-    "sources": {
-      "streams": [
-        "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "D3xI1Y5GazlQoS",
     "name": "Azteca Honduras",
     "sources": {
@@ -126,20 +112,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VW0YFydw9mhrOx",
-    "name": "Deportes TVC",
-    "sources": {
-      "streams": [
-        "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8vLOrCAwtecYqt",
     "name": "Dios Te Ve",
     "sources": {
@@ -159,20 +131,6 @@
     "sources": {
       "streams": [
         "https://s.emisoras.tv:8081/diostevekids/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZreOUgZXhpXpOB",
-    "name": "Dios Tv Talanga",
-    "sources": {
-      "streams": [
-        "https://tv.webmedialive.com/unciontv/live/playlist.m3u8"
       ]
     },
     "languages": [
@@ -229,20 +187,6 @@
     "sources": {
       "streams": [
         "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "YFN0Wt8jkUTjZN",
-    "name": "HCH",
-    "sources": {
-      "streams": [
-        "https://live.streamhch.com/live/streams/hch1.m3u8"
       ]
     },
     "languages": [
@@ -366,33 +310,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "onHiflHrZAd53s",
-    "name": "Litoral Atlantico HD",
-    "sources": {
-      "streams": [
-        "https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6yEAB7wBSHJOpu",
-    "name": "Mas Noticias Television",
-    "stream_urls": [
-      "https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "052OEa16dMrwDi",
     "name": "Metro TV",
     "sources": {
@@ -509,7 +426,7 @@
     "name": "Sula TV",
     "sources": {
       "streams": [
-        "https://tv.webmedialive.com/sulatv/live/playlist.m3u8"
+        "https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8"
       ]
     },
     "languages": [
@@ -547,39 +464,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vrzSBLwEYUrESe",
-    "name": "TeleDanli",
-    "sources": {
-      "streams": [
-        "https://live20.bozztv.com/giatv/giatv-canal9/canal9/chunks.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "THKN8j8NPbhAcj",
     "name": "Telemas",
     "sources": {
       "streams": [
         "https://s.emisoras.tv:8081/telemas/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bogtDcaAWtOFRz",
-    "name": "Telerayo",
-    "sources": {
-      "streams": [
-        "https://s.emisoras.tv:8081/telerayo/index.m3u8"
       ]
     },
     "languages": [
@@ -607,22 +496,9 @@
     "name": "Television Metropolis 19.2",
     "sources": {
       "streams": [
-        "https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8"
+        "https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "r9T8ukgsfSELlS",
-    "name": "Television Metropolis 19.2",
-    "stream_urls": [
-      "https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],
@@ -635,6 +511,34 @@
     "sources": {
       "streams": [
         "https://viewhn.com/canal30/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qWRNlLMLdjrPV7",
+    "name": "TV Centro 27.2 HD",
+    "sources": {
+      "streams": [
+        "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OPNVhQbPeZ6MyD",
+    "name": "TV Centro HD",
+    "sources": {
+      "streams": [
+        "https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8"
       ]
     },
     "languages": [

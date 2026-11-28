@@ -1,26 +1,15 @@
 [
   {
-    "nanoid": "o7f2wdALXEzHZs",
-    "name": "Ajman TV",
-    "sources": {
-      "streams": [
-        "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
-      "eng"
-    ],
-    "country": "ae",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2TkyVV55zzBzz3",
     "name": "Al Arabiya Business",
-    "stream_urls": [
-      "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/27TJ45U-HJ8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -44,10 +33,14 @@
   {
     "nanoid": "axtrtUohLCP3GM",
     "name": "Al Mashhad",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/E6_BZFj-Sls"
-    ],
+    "sources": {
+      "streams": [
+        "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/KcjkM1wwLe0"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -125,26 +118,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "YYEqzQiS4ARl9R",
-    "name": "Al-Arabiya Business",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/rXnG4eiVVdM"
-    ],
-    "languages": [
-      "ara"
-    ],
-    "country": "ae",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "L928jkxbfp0TYR",
     "name": "Alarabiya",
-    "stream_urls": [
-      "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
-      "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_arabiya/live.livx/playlist.m3u8",
+        "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/n7eQejkXbnM"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -180,11 +165,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TjCGvjeo3v58MN",
-    "name": "Bee Movies: بث مباشر افلام عربي",
+    "nanoid": "QFKHFoExvGyTwt",
+    "name": "Cartoon Network",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Va6QU9n3q18"
+        "https://www.youtube-nocookie.com/embed/DCOwDr3NaeA"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "URU3r9PZvWBdLZ",
+    "name": "CNBC Arabia",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/OLbqCS3OrPM"
       ]
     },
     "languages": [
@@ -231,6 +230,20 @@
     },
     "languages": [
       "fas"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DgkoxRlTPJUaap",
+    "name": "NTV UAE HD",
+    "sources": {
+      "streams": [
+        "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
+      ]
+    },
+    "languages": [
+      "mal"
     ],
     "country": "ae",
     "isGeoBlocked": false
@@ -379,12 +392,12 @@
   {
     "nanoid": "RC2hZ1z0vrHMtE",
     "name": "Sharjah TV",
-    "stream_urls": [
-      "https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8",
-      "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-      "https://svs.itworkscdn.net/smc1live/smc1.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+        "https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -394,14 +407,16 @@
   {
     "nanoid": "lHA8lYSDtLC5LR",
     "name": "Sky News Arabia",
-    "stream_urls": [
-      "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-      "https://stream.skynewsarabia.com/hls/sna.m3u8",
-      "https://stream.skynewsarabia.com/ott/ott.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/U--OjmpjF5o"
-    ],
+    "sources": {
+      "streams": [
+        "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+        "https://stream.skynewsarabia.com/hls/sna.m3u8",
+        "https://stream.skynewsarabia.com/ott/ott.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/ppgTP8xQQsM"
+      ]
+    },
     "languages": [
       "ara"
     ],

@@ -9,7 +9,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9EzUBMpOO1s7pT",
@@ -17,40 +19,46 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_192AAC.aac",
-        "https://22353.live.streamtheworld.com/FM702_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_SC"
+        "https://27743.live.streamtheworld.com/FM702_SC",
+        "https://22183.live.streamtheworld.com/FM702_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q5VXjYoxA1vtlT",
     "name": "919",
     "sources": {
       "streams": [
-        "https://edge.iono.fm/xice/112_medium.aac",
-        "https://edge.iono.fm/xice/112_low.aac"
+        "https://edge.iono.fm/xice/112_low.aac",
+        "https://edge.iono.fm/xice/112_medium.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DzVh7Rs4WbbB6T",
     "name": "947",
     "sources": {
       "streams": [
-        "https://25653.live.streamtheworld.com/FM947AAC_SC",
-        "https://27873.live.streamtheworld.com/FM947_SC",
-        "https://28033.live.streamtheworld.com/FM947_SC"
+        "https://25533.live.streamtheworld.com/FM947_SC",
+        "https://27913.live.streamtheworld.com/FM947_SC",
+        "https://22663.live.streamtheworld.com/FM947AAC_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pU6KFnCrAeg6SH",
@@ -62,44 +70,74 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "UEL4CizobsJz0W",
-    "name": "Al-Ansaar Radio",
+    "nanoid": "KdjVgYVbuA2IH0",
+    "name": "Aganang FM Radio",
     "sources": {
       "streams": [
-        "https://al-ansaar.simplestreaming.co.za/radio/8000/radio.mp3",
-        "https://al-ansaar.simplestreaming.co.za/listen/al-ansaar_radio/radio.mp3"
+        "https://streaming.fabrik.fm/aganangfm/echocast/audio/low/index.m3u8"
       ]
     },
     "languages": [
-      "eng"
-    ]
+      "afr",
+      "eng",
+      "sot",
+      "tsn",
+      "xho"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6izJI1IUxXMZJQ",
     "name": "Algoa FM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/54_high.mp3"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/54_high.mp3"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SvxvICXMyYJSBZ",
     "name": "Amapiano FM",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/xs6zeac1ts8uv",
-        "https://stream-37.zeno.fm/xs6zeac1ts8uv"
+        "https://stream-37.zeno.fm/xs6zeac1ts8uv",
+        "https://stream.zeno.fm/xs6zeac1ts8uv"
       ]
     },
     "languages": [
       "eng",
       "xho",
       "zul"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "99Jl6qlaK8X3AG",
+    "name": "Āti Awa Toa FM",
+    "sources": {
+      "streams": [
+        "https://icast1.streamcom.net/Atiawa"
+      ]
+    },
+    "languages": [
+      "eng",
+      "mri"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "W4sGGUcVBR08mw",
@@ -107,6 +145,20 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/ybape2qbmf9uv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WR9uDCvWqCOnIw",
+    "name": "Big Indie Giant Radio",
+    "sources": {
+      "streams": [
+        "https://puma.streemlion.com:1950/stream"
       ]
     },
     "languages": [
@@ -125,35 +177,34 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1eTWNO60e1i0Uj",
     "name": "BOX Chillwave",
-    "stream_urls": [
-      "https://play.streamafrica.net/chillwave",
-      "https://boxradio-edge-00.streamafrica.net/chillwave"
-    ],
+    "sources": {
+      "streams": [
+        "https://play.streamafrica.net/chillwave",
+        "https://boxradio-edge-00.streamafrica.net/chillwave"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dVYZ4EomfyftPw",
     "name": "BOX Dreamscapes",
-    "stream_urls": [
-      "https://boxradio-edge-00.streamafrica.net/dreamscapes"
-    ],
+    "sources": {
+      "streams": [
+        "https://boxradio-edge-00.streamafrica.net/dreamscapes"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "8rg4fzawNAqBJg",
-    "name": "Bush Radio 89.5 FM",
-    "stream_urls": [
-      "https://zas4.ndx.co.za:9100/stream"
-    ],
-    "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8rg4fzawNAqBJg",
@@ -163,7 +214,11 @@
         "https://zas4.ndx.co.za:9100/stream"
       ]
     },
-    "languages": [],
+    "languages": [
+      "afr",
+      "eng",
+      "xho"
+    ],
     "country": "za",
     "isGeoBlocked": false
   },
@@ -172,14 +227,31 @@
     "name": "Cape Talk",
     "sources": {
       "streams": [
-        "https://22183.live.streamtheworld.com/CAPE_TALK_SC",
-        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC",
-        "https://25683.live.streamtheworld.com/CAPE_TALK_SC"
+        "https://22733.live.streamtheworld.com/CAPE_TALK_SC",
+        "https://25533.live.streamtheworld.com/CAPE_TALK_SC",
+        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IApQ8NGHp38Nnt",
+    "name": "Cape Town Classic",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xhls/fmr_live_high.m3u8"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZRuA2OomlhijQM",
@@ -193,16 +265,21 @@
       "eng",
       "tso",
       "ven"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "57qe9n2OxS7MeE",
     "name": "Cassette Radio",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/cassette_radio/radio.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/cassette_radio/radio.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i60YifkEJVTuKm",
@@ -214,34 +291,56 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Edtl1wjNbUvvgW",
     "name": "ChaiFM",
-    "stream_urls": [
-      "https://zas1.ndx.co.za:8008/stream"
+    "sources": {
+      "streams": [
+        "https://zas1.ndx.co.za:8008/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tDN7ajQT90NVvP",
     "name": "Channel Africa",
-    "stream_urls": [
-      "https://27743.live.streamtheworld.com/CA247AAC.aac"
+    "sources": {
+      "streams": [
+        "https://27743.live.streamtheworld.com/CA247AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
+      "nya",
+      "por",
+      "swa"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "26uk27QEISHKfl",
     "name": "Cii Radio",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/109_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/109_medium.aac"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9YeBLfu77ATefQ",
@@ -253,7 +352,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wwxkAaROCxZmWQ",
@@ -265,92 +366,150 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HAy4ZG9q8i2zn2",
     "name": "Diamond Radio",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/diamond_fm/radio.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/diamond_fm/radio.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qvvT68dHKq4J1E",
     "name": "East Coast Gold",
-    "stream_urls": [
-      "https://live.ecr.co.za/ecrgoldhigh.mp3"
+    "sources": {
+      "streams": [
+        "https://live.ecr.co.za/ecrgoldhigh.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6FZOKj01MdUOhM",
     "name": "East Coast Radio",
-    "stream_urls": [
-      "https://live.ecr.co.za/ecrhigh.mp3",
-      "https://edge.iono.fm/xice/ecr_live_medium.aac",
-      "https://live.ecr.co.za/ecrlow.aac"
-    ],
-    "country": "za",
+    "sources": {
+      "streams": [
+        "https://live.ecr.co.za/ecrhigh.mp3",
+        "https://live.ecr.co.za/ecrlow.aac",
+        "https://edge.iono.fm/xice/ecr_live_medium.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4CLwRbTwevs2OT",
     "name": "Eden FM",
-    "stream_urls": [
-      "https://iceant.antfarm.co.za/EdenFM"
+    "sources": {
+      "streams": [
+        "https://iceant.antfarm.co.za/EdenFM"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "xho"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "op7EbH173gy4K4",
-    "name": "Fresh 87.6 FM",
-    "stream_urls": [
-      "https://stream-173.zeno.fm/ut4p7ak2uhhvv"
+    "nanoid": "5dGMWy5ywMoSqq",
+    "name": "Fine Music Radio",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xhls/fmr_live_medium.m3u8"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eTj1QSqORvtbnf",
+    "name": "Gagasi FM",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/gagasi/echocast/audio/low/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "zul"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pG7eIXtDoKwuAB",
     "name": "Gay SA Radio",
-    "stream_urls": [
-      "https://zas1.ndx.co.za:8018/stream"
-    ],
+    "sources": {
+      "streams": [
+        "https://zas1.ndx.co.za:8018/stream"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NFgCdYyPDHvPAR",
     "name": "Good Hope FM",
-    "stream_urls": [
-      "https://27873.live.streamtheworld.com/GOODHOPEFMAAC.aac"
+    "sources": {
+      "streams": [
+        "https://27873.live.streamtheworld.com/GOODHOPEFMAAC.aac"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wJxrKShTu8Mz5j",
     "name": "GospelBluesRadio",
-    "stream_urls": [
-      "https://gospelblues365.com/listen/gospelbluesradio/radio"
-    ],
+    "sources": {
+      "streams": [
+        "https://gospelblues365.com/listen/gospelbluesradio/radio"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Cm3prLavauXKTo",
     "name": "GROOTfm 90.5",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/330_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/330_medium.aac"
+      ]
+    },
+    "languages": [
+      "afr"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aDcIS77cPImCH8",
@@ -363,29 +522,9 @@
     "languages": [
       "afr",
       "eng"
-    ]
-  },
-  {
-    "nanoid": "b2v3cqTE4grPa1",
-    "name": "HelderbergFM",
-    "sources": {
-      "streams": [
-        "https://helderberg.highquality.radiostream.co.za/"
-      ]
-    },
-    "languages": [
-      "afr",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "vCb37ekU0qc2Nz",
-    "name": "Hot 102.7 FM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/57_high.aac"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b2v3cqTE4grPa1",
@@ -412,25 +551,49 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vCb37ekU0qc2Nz",
+    "name": "Hot 102.7 FM",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/57_high.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wc9AOpruBoIT6a",
+    "name": "Hot 102.7 FM Club",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/306_high.aac"
+      ]
+    },
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ympNITteOkkeX6",
     "name": "Ikwekwezi FM",
-    "stream_urls": [
-      "https://27873.live.streamtheworld.com/IKWEKWEZIAAC.aac"
+    "sources": {
+      "streams": [
+        "https://27873.live.streamtheworld.com/IKWEKWEZIAAC.aac"
+      ]
+    },
+    "languages": [
+      "nbl"
     ],
     "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "3Xyl1a4hWGAGqv",
-    "name": "Impala Radio",
-    "stream_urls": [
-      "https://maggie.torontocast.com:8014/stream"
-    ],
-    "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3Xyl1a4hWGAGqv",
@@ -440,7 +603,39 @@
         "https://maggie.torontocast.com:8014/stream"
       ]
     },
-    "languages": [],
+    "languages": [
+      "afr"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TigX3uH29zKAAD",
+    "name": "Inanda FM 88.4",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "zul"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ux0I3m6e6kyUpL",
+    "name": "Izwi lomzansi 98.0 FM",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "zul"
+    ],
     "country": "za",
     "isGeoBlocked": false
   },
@@ -455,18 +650,23 @@
       ]
     },
     "languages": [
-      "eng",
-      "afr"
-    ]
+      "afr",
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4x6Ys9Dud4Oei4",
     "name": "Joy Gospel Radio",
-    "stream_urls": [
-      "https://servidor17.brlogic.com:7012/live"
-    ],
+    "sources": {
+      "streams": [
+        "https://servidor17.brlogic.com:7012/live"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wqjKodsPnJC3Vk",
@@ -482,47 +682,54 @@
       "sot",
       "tsn",
       "tso",
-      "zul",
-      "ven"
-    ]
-  },
-  {
-    "nanoid": "YZAsItMEJj7ACh",
-    "name": "K8TLEGO FM",
-    "stream_urls": [
-      "https://streamingv2.shoutcast.com/k8tlego-fm"
+      "ven",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lNTwoI6n0L7nUt",
     "name": "Kakarela Community Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/845opvifkhytv"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/845opvifkhytv"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OONS5mkuBbjW6L",
     "name": "Kasie FM",
-    "stream_urls": [
-      "https://s44.myradiostream.com/9128/listen.mp3"
+    "sources": {
+      "streams": [
+        "https://s44.myradiostream.com/9128/listen.mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "sot",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hRrhbnusH3OR60",
     "name": "Kaya 959",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/82_medium.aac"
-    ],
-    "country": "za",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/82_medium.aac",
+        "https://edge.iono.fm/xhls/82_high.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OD44m68emNgkKY",
@@ -534,7 +741,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OElUpn3HUXveVn",
@@ -546,25 +755,54 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nvmx2viLwovtZQ",
     "name": "Lekoa FM",
-    "stream_urls": [
-      "https://zas1-2-3-6.ndx.co.za/stream/lekoafm"
+    "sources": {
+      "streams": [
+        "https://zas1-2-3-6.ndx.co.za/stream/lekoafm"
+      ]
+    },
+    "languages": [
+      "eng",
+      "sot",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g1gpIsb2GxwVr2",
     "name": "Lesedi FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LESEDIAAC_SC"
+    "sources": {
+      "streams": [
+        "https://27863.live.streamtheworld.com/LESEDIAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LESEDIAAC_SC"
+      ]
+    },
+    "languages": [
+      "sot"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "t78wpSEcmNR1Xh",
+    "name": "Life & Style Radio",
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xhls/165_high.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i46M2YhUJY2JsV",
@@ -591,25 +829,70 @@
     "languages": [
       "eng",
       "xho"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ee9Bqkn0js2a8G",
+    "name": "Lotus FM",
+    "sources": {
+      "streams": [
+        "https://27863.live.streamtheworld.com/LOTUSFMAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng",
+      "guj",
+      "hin",
+      "tam",
+      "tel",
+      "urd"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FD0XZZrdX1J86D",
+    "name": "Magic 828",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/magic828/echocast/audio/low/index.m3u8",
+        "https://streaming.fabrik.fm/magic828/echocast/audio/high/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OsTFLF2yskLgD3",
     "name": "Maluti FM",
-    "stream_urls": [
-      "https://cast3.my-control-panel.com/proxy/malutifm/stream"
+    "sources": {
+      "streams": [
+        "https://cast3.my-control-panel.com/proxy/malutifm/stream"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1yUNfbhdABagSh",
     "name": "MC 90.3 FM",
-    "stream_urls": [
-      "https://zas4.ndx.co.za:9066/stream"
-    ],
+    "sources": {
+      "streams": [
+        "https://zas4.ndx.co.za:9066/stream"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nw0xkKsnJBO8oG",
@@ -621,7 +904,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JZtPhJH01I4sDk",
@@ -638,12 +923,16 @@
   {
     "nanoid": "O9fO5J5BLrJnUZ",
     "name": "Metro FM",
-    "stream_urls": [
-      "https://25283.live.streamtheworld.com/METROFMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/METROFM_SC"
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/METROFM_SC"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zoasbQdUlglsJP",
@@ -656,16 +945,21 @@
     "languages": [
       "afr",
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nwkbvyPOJHupFS",
     "name": "Mirchi SA Radio",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/mirchi/radio.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/mirchi/radio.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g716BP9HpJiSS0",
@@ -677,43 +971,49 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CxQGklsbdBYmR0",
     "name": "More Bounce To The Ounce",
-    "stream_urls": [
-      "https://streaming.coollective.nl:8443/MoBounce"
-    ],
+    "sources": {
+      "streams": [
+        "https://streaming.coollective.nl:8443/MoBounce"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KOj80khy8kVnsU",
     "name": "Motsweding FM",
-    "stream_urls": [
-      "https://28933.live.streamtheworld.com/MOTSWEDINGAAC.aac"
+    "sources": {
+      "streams": [
+        "https://28933.live.streamtheworld.com/MOTSWEDINGAAC.aac"
+      ]
+    },
+    "languages": [
+      "tsn"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z2FAXJBICcO0qG",
     "name": "Munghana Lonene FM",
-    "stream_urls": [
-      "https://27793.live.streamtheworld.com/MUNGANALONENEAAC.aac"
+    "sources": {
+      "streams": [
+        "https://27793.live.streamtheworld.com/MUNGANALONENEAAC.aac"
+      ]
+    },
+    "languages": [
+      "tso"
     ],
     "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "lmgZ1bEfebeHFB",
-    "name": "Mzansi Urban Radio",
-    "stream_urls": [
-      "https://live.urbanza.co.za/radio/8000/mzansiurban"
-    ],
-    "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lmgZ1bEfebeHFB",
@@ -737,7 +1037,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KDIHStPC7PY4cY",
@@ -749,7 +1051,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5n8I2ATUjZQP7R",
@@ -761,7 +1065,9 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8u2ZUVLPDPbb26",
@@ -773,7 +1079,9 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KkcoRhVq3aAbTg",
@@ -785,52 +1093,86 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "um48PbB5gsKSw0",
     "name": "Pan African Space Station",
-    "stream_urls": [
-      "https://pass.out.airtime.pro/pass_a"
-    ],
+    "sources": {
+      "streams": [
+        "https://pass.out.airtime.pro/pass_a"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hQdL0GG8qkljPp",
     "name": "PEP Feel Good FM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/feelgood_live_high.aac"
-    ],
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/feelgood_live_high.aac"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S17jSyy1DJhhGS",
     "name": "PERRONFM 95.1",
-    "stream_urls": [
-      "https://zas7.ndx.co.za:8044/stream"
+    "sources": {
+      "streams": [
+        "https://zas7.ndx.co.za:8044/stream"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4DphEQY0d0NPvu",
     "name": "Phalaphala FM",
-    "stream_urls": [
-      "https://29083.live.streamtheworld.com/PHALAPHALAAAC.aac"
+    "sources": {
+      "streams": [
+        "https://29083.live.streamtheworld.com/PHALAPHALAAAC.aac"
+      ]
+    },
+    "languages": [
+      "ven"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bIvVHaMCKGZIbf",
     "name": "Pitch Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/etw8vx9knm0uv"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/etw8vx9knm0uv"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rHpco7ZT3puCX2",
+    "name": "Plaas Radio - Rad's Vibes",
+    "sources": {
+      "streams": [
+        "https://radio.eclipse-streaming.co.za/listen/plaas_radio/radio.mp3"
+      ]
+    },
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5mzCcoA7apOAOD",
@@ -842,7 +1184,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TTWukhSzYTN4z6",
@@ -854,25 +1198,53 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WhsV6MNNSl308x",
+    "name": "Radio 2000",
+    "sources": {
+      "streams": [
+        "https://27863.live.streamtheworld.com/RADIO2000AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J3d2m3K5YYQwaO",
     "name": "Radio Atlantis 107.9 FM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/127_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/127_medium.aac"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "xho"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BiYHTsBK0d1Je3",
     "name": "Radio Fynbos",
-    "stream_urls": [
-      "https://stream-152.zeno.fm/w0cyqt4cyy8uv"
+    "sources": {
+      "streams": [
+        "https://stream-152.zeno.fm/w0cyqt4cyy8uv"
+      ]
+    },
+    "languages": [
+      "afr"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bqcnmwMzyTIRK3",
@@ -884,27 +1256,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BA6AaY96SvZMsL",
     "name": "Radio Laeveld",
-    "stream_urls": [
-      "https://zas2.ndx.co.za:8046/stream"
-    ],
-    "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "G8iMsXcdgeFqDL",
-    "name": "Radio Namakwaland 93.4 FM",
-    "stream_urls": [
-      "https://zas3.ndx.co.za:8034/stream"
-    ],
-    "country": "za",
+    "sources": {
+      "streams": [
+        "https://zas2.ndx.co.za:8046/stream"
+      ]
+    },
     "languages": [
-      "afr"
-    ]
+      "afr",
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G8iMsXcdgeFqDL",
@@ -923,20 +1292,31 @@
   {
     "nanoid": "7f51mkMZmd3XqW",
     "name": "Radio Namaste",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/radio_namaste/radio.mp3"
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/radio_namaste/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hin"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VpbqNYNhA7EWXs",
     "name": "Radio Pulpit 657 AM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/189_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/189_medium.aac"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q2fPPJS7eByvWv",
@@ -948,16 +1328,26 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SVn7esLkO5NBu8",
     "name": "Radio Teemaneng",
-    "stream_urls": [
-      "https://zas2.ndx.co.za:8006/stream"
+    "sources": {
+      "streams": [
+        "https://zas2.ndx.co.za:8006/stream"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "tsn",
+      "xho"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jwJVQSSCbxtfek",
@@ -969,61 +1359,97 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nlXjHosqphv87s",
     "name": "Radio Turf",
-    "stream_urls": [
-      "https://iceant.eclipse-streaming.co.za/radio-turf.mp3"
+    "sources": {
+      "streams": [
+        "https://iceant.eclipse-streaming.co.za/radio-turf.mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "nso"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "acHCzuu5iECmhn",
     "name": "Radio Veritas",
-    "stream_urls": [
-      "https://zas5.ndx.co.za:9618/stream"
+    "sources": {
+      "streams": [
+        "https://zas5.ndx.co.za:9618/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "por",
+      "sot",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E7YL2gMQ0s4dhd",
     "name": "Radio Vilakku",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/radio_vilakku/radio.mp3"
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/radio_vilakku/radio.mp3"
+      ]
+    },
+    "languages": [
+      "tam"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vbgyywSWcf4iGr",
     "name": "Radio Yaadein",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/radioyaadein/radio.mp3"
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/radioyaadein/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hin"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SpgF8JX8CT8R6f",
     "name": "Radio Zibonele 98.2 FM",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/74_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/74_medium.aac"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "xho"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "B26UOzDRDzVgT7",
     "name": "RadioCross",
-    "stream_urls": [
-      "https://gospelblues365.com/listen/radiocross/radiocross.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://gospelblues365.com/listen/radiocross/radiocross.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yEnwET2L2zcmZa",
@@ -1036,25 +1462,28 @@
     "languages": [
       "afr",
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IuunPtS3llAIHf",
     "name": "RISE fm",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/73_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/73_medium.aac"
+      ]
+    },
+    "languages": [
+      "eng",
+      "nbl",
+      "nso",
+      "ssw",
+      "tso",
+      "zul"
     ],
     "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "8CsxJhk8qZsZnl",
-    "name": "RockaFM",
-    "stream_urls": [
-      "https://live.urbanza.co.za/listen/roccafm/rockafm"
-    ],
-    "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gQGV9et3WbhEFG",
@@ -1066,16 +1495,37 @@
     },
     "languages": [
       "afr"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P24kL0H7X4dS9K",
+    "name": "RSG",
+    "sources": {
+      "streams": [
+        "https://25583.live.streamtheworld.com/RSGAAC.aac"
+      ]
+    },
+    "languages": [
+      "afr"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qnVeJfRmhwgtQ2",
     "name": "SAFFA OnAir World Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/k8cqvwu2za0uv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/k8cqvwu2za0uv"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FWNGLVCMcjYR5v",
@@ -1101,7 +1551,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QZcDwSdJMDaIAJ",
@@ -1127,7 +1579,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lGlnnwzEAeUHAQ",
@@ -1140,16 +1594,9 @@
     "languages": [
       "afr",
       "eng"
-    ]
-  },
-  {
-    "nanoid": "YQp86fTnDfnSk5",
-    "name": "Springbok Radio",
-    "stream_urls": [
-      "https://springbokradio.xyz:8443/main"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YQp86fTnDfnSk5",
@@ -1159,55 +1606,66 @@
         "https://springbokradio.xyz:8443/main"
       ]
     },
-    "languages": [],
+    "languages": [
+      "afr",
+      "eng"
+    ],
     "country": "za",
     "isGeoBlocked": false
   },
   {
     "nanoid": "Dm7h9dBciAyX8k",
     "name": "TAMBO FM",
-    "stream_urls": [
-      "https://listen.radioking.com/radio/326599/stream/374668"
-    ],
+    "sources": {
+      "streams": [
+        "https://listen.radioking.com/radio/326599/stream/374668"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "DR0LeDTR5HZs0c",
-    "name": "The Better dot FM",
-    "stream_urls": [
-      "https://radio.eclipse-streaming.co.za/listen/the_better_dot_fm/radio.mp3"
-    ],
-    "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tf62hjLxZ1dI5E",
     "name": "The Grind Radio",
-    "stream_urls": [
-      "https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3"
-    ],
+    "sources": {
+      "streams": [
+        "https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KfXtkyqflyHBeM",
     "name": "Thobela FM",
-    "stream_urls": [
-      "https://22183.live.streamtheworld.com/THOBELAAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac"
+    "sources": {
+      "streams": [
+        "https://22183.live.streamtheworld.com/THOBELAAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac"
+      ]
+    },
+    "languages": [
+      "nso"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "18hUpFGKWRpvdo",
     "name": "Tru FM",
-    "stream_urls": [
-      "https://27743.live.streamtheworld.com/TRUFMAAC.aac"
+    "sources": {
+      "streams": [
+        "https://27743.live.streamtheworld.com/TRUFMAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng",
+      "xho"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wHOKaVAlPf0b8k",
@@ -1219,7 +1677,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YnfLHG5nEaeysO",
@@ -1231,28 +1691,21 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ISD0NMxNGmW3Df",
     "name": "UbuntuFM Radio International",
-    "stream_urls": [
-      "https://streaming.coollective.nl:8443/RadioXYZ"
-    ],
-    "country": "za",
-    "languages": []
-  },
-  {
-    "nanoid": "koENG4uGsqQxmY",
-    "name": "Ukhozi FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/UKHOZIFMAAC_SC"
+        "https://streaming.coollective.nl:8443/RadioXYZ"
       ]
     },
-    "languages": [
-      "zul"
-    ]
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "koENG4uGsqQxmY",
@@ -1271,11 +1724,30 @@
   {
     "nanoid": "G7ZXTeI8suCVaR",
     "name": "UltraCol FM",
-    "stream_urls": [
-      "https://vm65162.streamerr.co/listen/ultracol_/radio.mp3"
+    "sources": {
+      "streams": [
+        "https://vm65162.streamerr.co/listen/ultracol_/radio.mp3"
+      ]
+    },
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ymiUGh4aHkcDB6",
+    "name": "uMgungundlovu FM 107.6",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n7cyTeponAaJPa",
@@ -1287,16 +1759,21 @@
     },
     "languages": [
       "xho"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aL119ZanHrjhdj",
     "name": "Urban Fusion Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/wcy3kh4pqv8uv"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/wcy3kh4pqv8uv"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nstxlH87CnAj5g",
@@ -1308,51 +1785,117 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "msu5BMlig5tYeD",
     "name": "VCR 90.6 FM Stereo",
-    "stream_urls": [
-      "https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3"
+    "sources": {
+      "streams": [
+        "https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng",
+      "sot"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eQ3qLNkViy22XN",
     "name": "Viva Nation Radio",
-    "stream_urls": [
-      "https://servidor34-3.brlogic.com:7056/live"
-    ],
+    "sources": {
+      "streams": [
+        "https://servidor34-3.brlogic.com:7056/live"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZdClUAy9qVMNEM",
     "name": "Vuma FM 103.0",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/77_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/77_medium.aac"
+      ]
+    },
+    "languages": [
+      "eng",
+      "zul"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kSds186QRedTMw",
+    "name": "XK FM 107.9",
+    "sources": {
+      "streams": [
+        "https://23543.live.streamtheworld.com/XKFMAAC_SC"
+      ]
+    },
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kChlyJSbi9bcV3",
+    "name": "YFM",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RZ3nXhiZaGcJ6q",
+    "name": "You FM 89.8",
+    "sources": {
+      "streams": [
+        "https://streaming.fabrik.fm/youfm/echocast/audio/low/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "tsn"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CZxSE9XIvFzwUp",
     "name": "ZoeLive Radio",
-    "stream_urls": [
-      "https://live.urbanza.co.za/radio/8010/zoeliveradio"
-    ],
+    "sources": {
+      "streams": [
+        "https://live.urbanza.co.za/radio/8010/zoeliveradio"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "99Jl6qlaK8X3AG",
-    "name": "Āti Awa Toa FM",
-    "stream_urls": [
-      "https://icast1.streamcom.net/Atiawa"
-    ],
+    "nanoid": "1uVWMam3pM6RB3",
+    "name": "zoibi FM",
+    "sources": {
+      "streams": [
+        "https://radio.eclipse-streaming.co.za/listen/zoibi_fm/mainout",
+        "https://radio.eclipse-streaming.co.za/listen/zoibi_fm/zoibifm.mp3"
+      ]
+    },
+    "languages": [],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   }
 ]

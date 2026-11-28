@@ -42,6 +42,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "1hR84SIj6p8xoC",
+    "name": "Himlen TV7",
+    "sources": {
+      "streams": [
+        "https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "MFBhdF22oHPsQx",
     "name": "Komala TV",
     "sources": {
@@ -56,59 +70,30 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "04GOTYhpn6ZcuB",
-    "name": "Love Magazine",
-    "stream_urls": [
-      "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
+    "nanoid": "BvK3O8hdKgrGDc",
+    "name": "Kunskapskanalen",
+    "sources": {
+      "streams": [
+        "https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls"
+      ]
+    },
+    "languages": [
+      "swe"
     ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "se",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
-    "nanoid": "K6jDHU82waG31p",
-    "name": "Love Pets",
-    "stream_urls": [
-      "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "An1Is33qOccMLw",
-    "name": "Miracle TV",
-    "stream_urls": [
-      "https://live.miracleonline.org/hls/miracle1.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "2HIWnf5qai2JwL",
+    "name": "Miracle Channel",
+    "sources": {
+      "streams": [
+        "https://live.miracleonline.org/hls/miracle1.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LWXmSBrEE8B8bT",
-    "name": "Myzen Fit",
-    "stream_urls": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsungen-samsungse/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "G98RV2eeyHyp1d",
-    "name": "The Chat Show Channel",
-    "stream_urls": [
-      "https://amg00426-littledotstudio-thechatshow-samsungse-n39q0.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungse/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "se",
     "isGeoBlocked": false
   },
@@ -120,7 +105,9 @@
         "https://amg00426-littledotstudio-realcrimebeta-samsungse-lpne7.amagi.tv/playlist/amg00426-littledotstudio-realcrimebeta-samsungse/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "se",
     "isGeoBlocked": true
   },
@@ -132,7 +119,9 @@
         "https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls"
       ]
     },
-    "languages": [],
+    "languages": [
+      "swe"
+    ],
     "country": "se",
     "isGeoBlocked": true
   },
@@ -172,7 +161,9 @@
         "https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtunase-samsungse/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "se",
     "isGeoBlocked": false
   },
@@ -184,7 +175,9 @@
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungse/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "se",
     "isGeoBlocked": false
   },
@@ -196,7 +189,9 @@
         "https://amg00654-itvstudios-worldofloveisland-samsungse-nbyj3.amagi.tv/playlist/amg00654-itvstudios-worldofloveisland-samsungse/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "se",
     "isGeoBlocked": true
   }

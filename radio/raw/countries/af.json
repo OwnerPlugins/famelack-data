@@ -1,16 +1,17 @@
 [
   {
-    "nanoid": "12u2jEAEmz9dyj",
-    "name": "Ariana FM 93.5",
+    "nanoid": "GSasE2ANTnxBEu",
+    "name": "Ambient Space Meditation Radio",
     "sources": {
       "streams": [
-        "https://streams.radio.co/sa3345aaa8/listen"
+        "https://immortalharmony.out.airtime.pro:8000/immortalharmony_a"
       ]
     },
     "languages": [
-      "pus",
-      "fas"
-    ]
+      "eng"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "12u2jEAEmz9dyj",
@@ -30,23 +31,16 @@
   {
     "nanoid": "0lGwsWkiMgDuya",
     "name": "Enikass Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/9e880vgncd0uv"
-    ],
-    "country": "af",
-    "languages": []
-  },
-  {
-    "nanoid": "YPW3DFNxwXFFJ3",
-    "name": "Radio Jawanan",
     "sources": {
       "streams": [
-        "https://s3.radio.co/s3a13a855f/listen"
+        "https://stream.zeno.fm/9e880vgncd0uv"
       ]
     },
     "languages": [
-      "fas"
-    ]
+      "pus"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YPW3DFNxwXFFJ3",
@@ -76,30 +70,5 @@
     ],
     "country": "af",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dft1aoxs5ESU5m",
-    "name": "Salam Watandar",
-    "sources": {
-      "streams": [
-        "https://s10.myradiostream.com/:12238/;"
-      ]
-    },
-    "languages": [
-      "pus",
-      "fas"
-    ]
-  },
-  {
-    "nanoid": "dft1aoxs5ESU5m",
-    "name": "Salam Watandar",
-    "stream_urls": [
-      "https://s10.myradiostream.com/:12238/;"
-    ],
-    "country": "af",
-    "languages": [
-      "pus",
-      "fas"
-    ]
   }
 ]

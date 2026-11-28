@@ -14,6 +14,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vNzaBFNwp2L4XM",
+    "name": "AKTV",
+    "sources": {
+      "streams": [
+        "https://akativi.siar.us/live/akativi.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aGem6cqP5Ol9m7",
     "name": "Al Wafa Tarim",
     "sources": {
@@ -29,12 +43,29 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "o2PfBDwt7tySj4",
+    "name": "Angel TV Indonesia",
+    "sources": {
+      "streams": [
+        "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ind",
+      "tam"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "UWAiuQmeRUZ75q",
     "name": "Aquarius Musikindo: Frekuensi",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/tCEHd8BfywI"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/DomFZ-KEGo0"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -42,11 +73,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "wgCHFkD8F6PNpc",
-    "name": "Astha TV",
+    "nanoid": "TKjF9Dh5jBDraW",
+    "name": "Ashiil TV",
     "sources": {
       "streams": [
-        "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8"
+        "https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -91,19 +122,6 @@
         "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8"
       ]
     },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "VgtTp0h6GjIzCV",
-    "name": "Banyumas TV",
-    "stream_urls": [
-      "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "ind"
     ],
@@ -209,20 +227,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "ksjOnBMCR8R7y0",
-    "name": "Dhamma TV",
-    "sources": {
-      "streams": [
-        "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "baEpAaJEKajwBU",
     "name": "Dhoho TV",
     "sources": {
@@ -307,10 +311,43 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sGIxGHruoXGkMd",
+    "name": "Gazwah TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GEVAdqF9JW8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hae4Rh59QFhZLW",
+    "name": "I Am Channel",
+    "sources": {
+      "streams": [
+        "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4XTEtIon4adh6d",
     "name": "Indonesiana.TV",
-    "stream_urls": [
-      "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8"
+    "sources": {
+      "streams": [
+        "https://tvstreamcast.com/indonesiana.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
     ],
     "country": "id",
     "isGeoBlocked": false
@@ -344,19 +381,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0xr9dDKplwszmy",
-    "name": "Kids TV",
-    "stream_urls": [
-      "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Ootv8lcMdtj5Da",
     "name": "Kilisuci TV",
     "sources": {
@@ -382,18 +406,47 @@
       "ind"
     ],
     "country": "id",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "G44834irSD7ffK",
     "name": "KOMPASTV JAWA TIMUR",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/pwrAxz9JIRk"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/mYwiAL2AFsk"
+      ]
+    },
     "languages": [
       "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e5EXvO8ucfhlsQ",
+    "name": "Leo Si Penjaga Alam",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Goei2Jla1kI"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0KL7HXYYAtsJlk",
+    "name": "Lingkar TV",
+    "sources": {
+      "streams": [
+        "https://lingkartv.my.id/hls/lingkartv.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "jav"
     ],
     "country": "id",
     "isGeoBlocked": false
@@ -415,24 +468,11 @@
   {
     "nanoid": "ImH0HN1MdNlCn0",
     "name": "Madu TV",
-    "stream_urls": [
-      "https://lingkartv.my.id/hls/lingkartv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind",
-      "jav"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "76VjihbmJOrWcW",
-    "name": "Madani TV",
-    "stream_urls": [
-      "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://re1.siar.us/madutv/hd720/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -456,13 +496,13 @@
   {
     "nanoid": "zrn3dK1AY8AcF8",
     "name": "Marhaban TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/0f8IIfZGD0Y"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/XKRpoSai9bc"
+      ]
+    },
     "languages": [
-      "ind",
-      "jav"
+      "ind"
     ],
     "country": "id",
     "isGeoBlocked": false
@@ -499,12 +539,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5ymJPukuov4P1F",
-    "name": "MTATV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Cg-Q9Pky0dc"
-    ],
+    "nanoid": "VYzPIJkb2iBgYd",
+    "name": "MGSTV",
+    "sources": {
+      "streams": [
+        "https://mgstv.siar.us/live/mgstv.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -512,11 +553,40 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "AdvqXD9VdsJSYL",
-    "name": "MTA TV",
+    "nanoid": "tbxK2dQgHC237S",
+    "name": "Moji",
+    "sources": {
+      "streams": [
+        "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "AL5enZ9zRbuM0T",
+    "name": "MQTV",
     "sources": {
       "streams": [
         "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L5BvWuf8rlqBr4",
+    "name": "Music Information Channel",
+    "sources": {
+      "streams": [
+        "https://mic.siar.us/mic/live/mic.m3u8"
       ]
     },
     "languages": [
@@ -540,20 +610,39 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "WBUDfuwdrsRZbo",
+    "name": "PKTV",
+    "sources": {
+      "streams": [
+        "https://streaming.id18.tunnel.my.id/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ha2zWLoq5d13uY",
+    "name": "Radar Lampung TV",
+    "sources": {
+      "streams": [
+        "https://www.streaming.radartv.co.id/hls/test.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3v2UZx2WqrnRDM",
     "name": "Radar Tasikmalaya TV",
-    "stream_urls": [
-      "https://www.streaming.radartv.co.id/hls/test.m3u8"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Ha2zWLoq5d13uY",
-    "name": "Radar Lampung TV",
     "sources": {
       "streams": [
-        "https://www.streaming.radartv.co.id/hls/test.m3u8"
+        "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8"
       ]
     },
     "languages": [
@@ -563,38 +652,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Ha2zWLoq5d13uY",
-    "name": "Radar Lampung TV",
+    "nanoid": "VC5E0MneSZlKkr",
+    "name": "Rajawali TV",
     "sources": {
       "streams": [
-        "https://www.streaming.radartv.co.id/hls/test.m3u8"
+        "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8"
       ]
     },
     "languages": [
       "ind"
     ],
     "country": "id",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "2osdXOCanj9JNQ",
     "name": "RCTV",
-    "stream_urls": [
-      "https://v10.siar.us/rctv/live/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GyYMyUUtPptNeI",
-    "name": "Rinjani TV",
     "sources": {
       "streams": [
-        "https://rinjanitv.cloud/hls/tvkabel.m3u8"
+        "https://v10.siar.us/rctv/live/playlist.m3u8"
       ]
     },
     "languages": [
@@ -647,92 +723,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qWijccdHGumaJp",
-    "name": "Salira TV",
-    "stream_urls": [
-      "https://live.salira.tv:3870/stream/play.m3u8",
-      "https://live.salira.tv/p/3870/hybrid/play.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "4WttbEI2P66IMh",
     "name": "Sangaji TV",
-    "stream_urls": [
-      "https://cdn.gunadarma.ac.id/streams/sangajitv/ingestsangajitv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2XkFMpRoLYu9Ma",
-    "name": "Selaparang TV",
-    "stream_urls": [
-      "https://selaparangtv.siar.us/live/selaparangtv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eQt3qfpQWLo9FO",
-    "name": "Serambinews",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/LcS4BwRmf-U"
-    ],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2XkFMpRoLYu9Ma",
-    "name": "Selaparang TV",
     "sources": {
       "streams": [
-        "https://selaparangtv.siar.us/live/selaparangtv.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eQt3qfpQWLo9FO",
-    "name": "Serambinews",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/CPRklH1scAY"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2XkFMpRoLYu9Ma",
-    "name": "Selaparang TV",
-    "sources": {
-      "streams": [
-        "https://selaparangtv.siar.us/live/selaparangtv.m3u8"
+        "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8"
       ]
     },
     "languages": [
@@ -744,22 +739,9 @@
   {
     "nanoid": "pJu6TwMXSbyJfF",
     "name": "SMTV",
-    "stream_urls": [
-      "https://e.siar.us/live/smtv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0cfFq7pSzUjjN2",
-    "name": "Sriwijaya TV",
     "sources": {
       "streams": [
-        "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8"
+        "https://e.siar.us/live/smtv.m3u8"
       ]
     },
     "languages": [
@@ -769,32 +751,117 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3tK786c3qywsHt",
-    "name": "Stara TV",
-    "stream_urls": [
-      "https://bandung.staratv.id/hls/0/stream.m3u8",
-      "https://cianjur.staratv.id/hls/0/stream.m3u8",
-      "https://jakarta.staratv.id/hls/0/stream.m3u8",
-      "https://malang.staratv.id/hls/0/stream.m3u8",
-      "https://parahyangan.staratv.id/hls/0/stream.m3u8",
-      "https://stream.staratv.id/hls/0/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "ig8Heof5b0HbF8",
+    "name": "Stara TV Bandung",
+    "sources": {
+      "streams": [
+        "https://bandung.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
     "languages": [
       "ind",
-      "jav",
       "sun"
     ],
     "country": "id",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RW7rOnO3B5Miyc",
-    "name": "Syafiq Riza Basalamah",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/UBEBkz6SKTk"
+    "nanoid": "KbDB4QEpUzNUxH",
+    "name": "Stara TV Bojonegoro",
+    "sources": {
+      "streams": [
+        "https://bojonegoro.staratv.id/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "jav"
     ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wQh13Um5b8b6uA",
+    "name": "Stara TV Cianjur",
+    "sources": {
+      "streams": [
+        "https://cianjur.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "sun"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZoNXvmHxoV9FP6",
+    "name": "Stara TV Jakarta",
+    "sources": {
+      "streams": [
+        "https://jakarta.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2p68S1VfZNBPKr",
+    "name": "Stara TV Malang",
+    "sources": {
+      "streams": [
+        "https://malang.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "jav"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VlTqmmCrkrzowb",
+    "name": "Stara TV Parahyangan",
+    "sources": {
+      "streams": [
+        "https://parahyangan.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "sun"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JQzmFk2NU8wzUf",
+    "name": "Stara TV Sumedang & Majalengka",
+    "sources": {
+      "streams": [
+        "https://stream.staratv.id/hls/0/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "sun"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8hJ23CyupQeWvg",
+    "name": "Suara Surabaya Visual Radio",
+    "sources": {
+      "streams": [
+        "https://ssfm.siar.us/ssfm/live/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -830,12 +897,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Pu17TwY3OoDiLo",
-    "name": "TV Mu",
-    "stream_urls": [
-      "https://app.viloud.tv/hls/channel/631ffbd301331b3156250098cc22ff46.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "DoFmcYHnbbjDFG",
+    "name": "TATV",
+    "sources": {
+      "streams": [
+        "https://v2.siar.us/tatv/live.sdp/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -843,12 +911,41 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Q5bB6xe7tPE7vf",
-    "name": "TV Tabalong",
-    "stream_urls": [
-      "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8"
+    "nanoid": "x4lyf4pNwLJhfT",
+    "name": "The Indonesia Channel",
+    "sources": {
+      "streams": [
+        "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MldkU5TeMLyeQs",
+    "name": "TV 9 Nusantara",
+    "sources": {
+      "streams": [
+        "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Pu17TwY3OoDiLo",
+    "name": "TV Mu",
+    "sources": {
+      "streams": [
+        "https://e.siar.us/live/tvmu.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -870,6 +967,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "kdo7FgfMM2HTEd",
+    "name": "tvOne",
+    "sources": {
+      "streams": [
+        "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "LoQgh9Xj1nCTfY",
     "name": "tvOneNews",
     "sources": {
@@ -884,56 +995,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ErFWkMSxFwXSsS",
+    "nanoid": "ItdiUzCLxUhI0G",
     "name": "TVRI",
-    "stream_urls": [
-      "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
-      "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ind",
-      "jav"
-    ],
-    "country": "id",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "OS0pJpfqrL4sYH",
-    "name": "TVRI Sport",
-    "stream_urls": [
-      "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -941,12 +1009,13 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "g5xZd9yme6tjFT",
-    "name": "U Channel",
-    "stream_urls": [
-      "https://ams.juraganstreaming.com:5443/LiveApp/streams/uchannel1.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "XJ4dEYCzTYDhWM",
+    "name": "TVRI Aceh",
+    "sources": {
+      "streams": [
+        "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -954,13 +1023,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PEvAzPEqyCSHPP",
-    "name": "UFA Live 24",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/U07ButY35So"
-    ],
-    "youtube_urls": [],
+    "nanoid": "F0wNTAcxVnBo4B",
+    "name": "TVRI Bali",
+    "sources": {
+      "streams": [
+        "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -1393,7 +1462,7 @@
     "name": "UFA Live 24",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NjGIXHrMfWs"
+        "https://www.youtube-nocookie.com/embed/I6c1Ol8dCTo"
       ]
     },
     "languages": [
@@ -1403,12 +1472,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ZAvkusD7l4cZyu",
-    "name": "VTV",
-    "stream_urls": [
-      "https://flv.intechmedia.net/live/ch107.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "SlDXX35NImvk2c",
+    "name": "UGTV",
+    "sources": {
+      "streams": [
+        "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],
@@ -1416,12 +1486,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4ZQahFuCJWYmYi",
-    "name": "Wesal TV",
-    "stream_urls": [
-      "https://ams.juraganstreaming.com:5443/LiveApp/streams/wesaltv.m3u8"
+    "nanoid": "fz84FedeohFcUa",
+    "name": "USM TV",
+    "sources": {
+      "streams": [
+        "https://play.fsa-stream.my.id/hls/siaran.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
     ],
-    "youtube_urls": [],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1lNNrVKg7dpBUl",
+    "name": "YOY International",
+    "sources": {
+      "streams": [
+        "https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8"
+      ]
+    },
     "languages": [
       "ind"
     ],

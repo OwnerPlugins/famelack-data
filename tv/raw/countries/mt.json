@@ -1,16 +1,17 @@
 [
   {
-    "nanoid": "Egywa5AKvhGwrQ",
-    "name": "NET",
-    "stream_urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/22.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "R3BPTHW4pSeK4c",
+    "name": "Med.TV",
+    "sources": {
+      "streams": [
+        "https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8"
+      ]
+    },
     "languages": [
-      "mlt"
+      "eng"
     ],
     "country": "mt",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UsJXOMx0kW72JG",
@@ -25,59 +26,5 @@
     ],
     "country": "mt",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "UOaikakVsJCVG5",
-    "name": "Parliament of Malta",
-    "stream_urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/23.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "mlt"
-    ],
-    "country": "mt",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "q0dmzp63aDVtoc",
-    "name": "TVM",
-    "stream_urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/19.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng",
-      "mlt"
-    ],
-    "country": "mt",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "RZf6sd1eGccVGj",
-    "name": "TVMsport+",
-    "stream_urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/29.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng",
-      "mlt"
-    ],
-    "country": "mt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "sU1UtLHoIJ54wV",
-    "name": "Smash TV",
-    "stream_urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "mlt"
-    ],
-    "country": "mt",
-    "isGeoBlocked": false
   }
 ]

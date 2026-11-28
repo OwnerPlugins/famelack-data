@@ -44,11 +44,12 @@
   {
     "nanoid": "cIkg0H43fAL4zk",
     "name": "Carac 2",
-    "stream_urls": [
-      "https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8",
-      "https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8",
+        "https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8"
+      ]
+    },
     "languages": [
       "fra"
     ],
@@ -58,11 +59,12 @@
   {
     "nanoid": "uPhFpY546jefo6",
     "name": "Carac 3",
-    "stream_urls": [
-      "https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8",
-      "https://lfmmd.vedge.infomaniak.com/livecast/smil:lfmmd.smil/manifest.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://lfmmd.vedge.infomaniak.com/livecast/smil:lfmmd.smil/manifest.m3u8",
+        "https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8"
+      ]
+    },
     "languages": [
       "fra"
     ],
@@ -84,6 +86,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9VPpCwl1z0AmOB",
+    "name": "Carac 5",
+    "sources": {
+      "streams": [
+        "https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Ii3WUTM9GvbeCB",
     "name": "Die Neue Zeit TV",
     "sources": {
@@ -93,19 +109,6 @@
     },
     "languages": [
       "deu"
-    ],
-    "country": "ch",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0RqtIAyVI7N1Ym",
-    "name": "Drita TV",
-    "stream_urls": [
-      "https://dritatv.protokolldns.xyz/dritaweb5587989/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "sqi"
     ],
     "country": "ch",
     "isGeoBlocked": false
@@ -139,20 +142,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dL9dqEvKPfjTXy",
-    "name": "QS24.tv",
-    "sources": {
-      "streams": [
-        "https://h030.video-stream-hosting.de/quantisana-live/_definst_/smil:livestream.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "ch",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "mb7i550xYVEaod",
     "name": "Radio 3i",
     "sources": {
@@ -181,14 +170,29 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EzfREO7iOpkG6H",
-    "name": "RTV Islam",
-    "stream_urls": [
-      "https://protokolldns.xyz/rtvislamweb554/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "eKoQeYm6DDNAow",
+    "name": "RTL Zwei Schweiz",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "sqi"
+      "deu"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X40NOmB4EUipXj",
+    "name": "RTS 1",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "ch",
     "isGeoBlocked": false
@@ -222,6 +226,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oQkctlzeFCiWNI",
+    "name": "SRF info",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OeC5ZVzNRndtBe",
     "name": "TeleTicino",
     "sources": {
@@ -236,12 +255,41 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "SA3bEAPUBdNvht",
+    "nanoid": "zi0G4CpWbSYUlF",
     "name": "WaterBear",
-    "stream_urls": [
-      "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "94qqqNSYE94h74",
+    "name": "Wedo Big Stories",
+    "sources": {
+      "streams": [
+        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g0PpJtocUEkjq0",
+    "name": "Wedo TV Amor",
+    "sources": {
+      "streams": [
+        "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],

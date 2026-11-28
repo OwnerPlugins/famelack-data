@@ -9,19 +9,9 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "zmcjY7fnmFaADt",
-    "name": "5000 Bergen",
-    "sources": {
-      "streams": [
-        "https://bergen5000.radioca.st/stream"
-      ]
-    },
-    "languages": [
-      "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vfVWjR1FdlRSJi",
@@ -32,9 +22,11 @@
       ]
     },
     "languages": [
-      "nor",
-      "eng"
-    ]
+      "eng",
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ms9AGxk0aSYR9F",
@@ -47,7 +39,9 @@
     "languages": [
       "nor",
       "sme"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k4A6mKGgawpGff",
@@ -59,7 +53,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ORSIs3VVbgeAIg",
@@ -87,7 +83,9 @@
     "languages": [
       "eng",
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "61vvp92QUYkLq3",
@@ -99,7 +97,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H8KAzIGLzLPPGH",
@@ -112,7 +112,37 @@
     "languages": [
       "eng",
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LV5ns6tIF7vD18",
+    "name": "Metro Classic",
+    "sources": {
+      "streams": [
+        "https://live-nors.sharp-stream.com/nors3.mp3"
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NJKaj6frA7k4jl",
+    "name": "Nærkanalen",
+    "sources": {
+      "streams": [
+        "https://stream.radiomeloy.no:8003/radiomeloy"
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DU7AqkZIdgLV1P",
@@ -125,7 +155,9 @@
     "languages": [
       "eng",
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xYJEMYJRUwhixO",
@@ -137,7 +169,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UjSEv5656d3O7z",
@@ -149,21 +183,23 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xjyEwOdXbfMEnZ",
     "name": "NRK Jazz",
-    "stream_urls": [
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/jazz_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_jazz_aac_h",
-      "https://lyd.nrk.no/nrk_radio_jazz_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_jazz_mp3_l"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/jazz"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JkGVKpH1Bx8kMy",
@@ -175,7 +211,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "toGa2uxE9JGszr",
@@ -187,21 +225,23 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kQhRuOho8vnTz3",
     "name": "NRK Nyheter",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_alltid_nyheter_aac_h",
-      "https://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_l",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h",
-      "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/nyheter"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/nyheter"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7t8S3c2xy2v9vG",
@@ -213,7 +253,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bJ4UqZXlLG8aI8",
@@ -225,7 +267,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LDRFYCHlcMpDkq",
@@ -237,7 +281,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c0994wAqODrRZ3",
@@ -249,7 +295,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tC3i7Zun23iZJv",
@@ -275,7 +323,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8RSHQWQEgLmjqa",
@@ -287,28 +337,18 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g2P515UkHJG7C5",
     "name": "NRK P1 Nordland",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_nordland_mp3_h",
-      "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk4"
-    ],
-    "country": "no",
-    "languages": [
-      "nor"
-    ]
-  },
-  {
-    "nanoid": "yTWAeOR7xGy89I",
-    "name": "NRK P1 Oslo og Akershus",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_l"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/nrk_radio_p1_nordland_mp3_h"
+      ]
+    },
     "languages": [
       "nor"
     ],
@@ -332,50 +372,59 @@
   {
     "nanoid": "qVEs4dEq295wOh",
     "name": "NRK P1 Rogaland",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_rogaland_mp3_m",
-      "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk9"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "51sv7jFDTZfGWp",
     "name": "NRK P1 Sogn og Fjordane",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_sogn_og_fjordane_mp3_h",
-      "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7",
-      "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DAOpnIhwkyoTwS",
+    "name": "NRK P1 Sørlandet",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/nrk_radio_p1_sorlandet_mp3_h"
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Mw6l9CQwCEkgph",
     "name": "NRK P1 Stor-Oslo",
     "sources": {
       "streams": [
-        "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_h"
+        "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_h",
+        "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_l"
       ]
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "DAOpnIhwkyoTwS",
-    "name": "NRK P1 Sørlandet",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_sorlandet_mp3_h"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u9DPwpajkJZbZ2",
@@ -387,33 +436,37 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VfMd0LtQ7rooEp",
     "name": "NRK P1 Troms",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_troms_mp3_h",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk3_aac_h"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/nrk_radio_p1_troms_mp3_h"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Atj50UgeT3OQmg",
     "name": "NRK P1 Trøndelag",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_l",
-      "https://lyd.nrk.no/nrk_radio_p1_trondelag_aac_l",
-      "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk5"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk5"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BcZiexrBiGyh8M",
@@ -425,73 +478,51 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "aDUklOGsPHZduo",
-    "name": "NRK P1 Østfold",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1_ostfold_mp3_h",
-      "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk15",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk15_mp3_h"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L6FQHhMjJogXDb",
     "name": "NRK P1+",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p1pluss_aac_h",
-      "https://lyd.nrk.no/nrk_radio_p1pluss_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p1pluss_mp3_l"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1pluss"
+      ]
+    },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "KLpuD203L1ma3z",
-    "name": "NRK P13",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p13_aac_h",
-      "https://lyd.nrk.no/nrk_radio_p13_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p13_mp3_l"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JZ1s8Qh2C70aHy",
     "name": "NRK P2",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p2_aac_h",
-      "https://lyd.nrk.no/nrk_radio_p2_mp3_l",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p2"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "festkjIEcqLsgS",
     "name": "NRK P3",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_p3_aac_h",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p3_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_p3_mp3_l"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p3"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pythVIBBJeiRQu",
@@ -503,32 +534,39 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "RhV7YYWQybhWct",
-    "name": "NRK Sport",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_sport_aac_h",
-      "https://lyd.nrk.no/nrk_radio_sport_mp3_m",
-      "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KLpuD203L1ma3z",
+    "name": "NRK P13",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/nrk_radio_p13_mp3_h",
+        "https://lyd.nrk.no/nrk_radio_p13_aac_h",
+        "https://lyd.nrk.no/nrk_radio_p13_mp3_l"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vovi8ixV1GRGl1",
-    "name": "NRK Super",
-    "stream_urls": [
-      "https://lyd.nrk.no/nrk_radio_super_mp3_h",
-      "https://lyd.nrk.no/nrk_radio_super_aac_h"
-    ],
-    "country": "no",
+    "name": "NRK Radio Super",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/radio_super"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2QuNdznWwzdfvU",
@@ -541,18 +579,23 @@
     "languages": [
       "nor",
       "sme"
-    ]
-  },
-  {
-    "nanoid": "NJKaj6frA7k4jl",
-    "name": "Nærkanalen",
-    "stream_urls": [
-      "https://stream.radiomeloy.no:8003/radiomeloy"
     ],
     "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RhV7YYWQybhWct",
+    "name": "NRK Sport",
+    "sources": {
+      "streams": [
+        "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/sport"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dEUX2ZpvwwC75A",
@@ -677,19 +720,23 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "sMr0neOpE177bb",
-    "name": "P11 Bandit",
-    "stream_urls": [
-      "https://p11.p4groupaudio.com/P11_MM",
-      "https://p11.p4groupaudio.com/P11_AH"
     ],
     "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pwbhignJHUUATK",
+    "name": "P11 Dance",
+    "sources": {
+      "streams": [
+        "https://p11.p4groupaudio.com/P11_MH"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rk3wX1bAwM8sdA",
@@ -701,7 +748,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4bJWFrGLilUj4j",
@@ -713,7 +762,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RpqP3fzzLxvkLr",
@@ -725,7 +776,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zmjKUaSdngMHdu",
@@ -737,88 +790,51 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "psP3aImD0ev6PE",
-    "name": "P4 Lyden av Norge",
-    "stream_urls": [
-      "https://p4.p4groupaudio.com/P04_MH",
-      "https://p4.p4groupaudio.com/P04_AH",
-      "https://p4.p4groupaudio.com/P04_MM"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "9L1EA7q5NniPA3",
-    "name": "P5 Hits",
-    "stream_urls": [
-      "https://p4.p4groupaudio.com/P05_MM",
-      "https://p5.p4groupaudio.com/P05_MM"
-    ],
-    "country": "no",
+    "nanoid": "DmDvSjrKkxJBRH",
+    "name": "Power Rock Radio",
+    "sources": {
+      "streams": [
+        "https://live-nors.sharp-stream.com/nors4.mp3"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "2nG5qfrPKKzWr7",
-    "name": "P5 Nonstop Hits",
-    "stream_urls": [
-      "https://p5n.p4groupaudio.com/P05AAH"
-    ],
-    "country": "no",
+    "nanoid": "fZakHKACUh9lQa",
+    "name": "Radio 3 Bodø",
+    "sources": {
+      "streams": [
+        "https://stream.radio3.no/Radio3Bodo48"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "jfFgcwzEr3P5YY",
-    "name": "P6 Rock",
-    "stream_urls": [
-      "https://p6.p4groupaudio.com/P06_MM"
-    ],
-    "country": "no",
+    "nanoid": "iNUeAge0T9QqVw",
+    "name": "Radio 3,16",
+    "sources": {
+      "streams": [
+        "https://streaming.radio.co:80/se326fb378/listen"
+      ]
+    },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "1lAVLg64jjGUmH",
-    "name": "P7 Klem",
-    "stream_urls": [
-      "https://p7.p4groupaudio.com/P07_MM",
-      "https://p7.p4groupaudio.com/P07_AH"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
-  },
-  {
-    "nanoid": "3GWyffNlpNjvLJ",
-    "name": "P8 Pop",
-    "stream_urls": [
-      "https://p8.p4groupaudio.com/P08_MM"
-    ],
-    "country": "no",
-    "languages": [
-      "nor"
-    ]
-  },
-  {
-    "nanoid": "1rVE1DznGIXvF2",
-    "name": "P9 Retro",
-    "stream_urls": [
-      "https://p9.p4groupaudio.com/P09_MH"
-    ],
-    "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6FewcgRrvtiJsL",
@@ -830,30 +846,23 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "fZakHKACUh9lQa",
-    "name": "Radio 3 Bodø",
-    "stream_urls": [
-      "https://stream.radio3.no/Radio3Bodo48"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "WIB2DEkcbiT9IG",
-    "name": "Radio Bardufoss",
+    "nanoid": "JQRJx9QiOo8uu4",
+    "name": "Radio Ålesund",
     "sources": {
       "streams": [
-        "https://stream.bardufoss.no/radiobardufoss192"
+        "https://audio.radioaalesund.no/aalesund_mq"
       ]
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WIB2DEkcbiT9IG",
@@ -879,7 +888,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AWPJu5ii7jEU0C",
@@ -891,7 +902,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WLxkUPnVmrV6by",
@@ -947,7 +960,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GtSwh8SWcjsn9p",
@@ -973,7 +988,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n14XbzRl5N2abC",
@@ -986,7 +1003,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OWs7Qv50EYRGN7",
@@ -998,7 +1017,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cpoBX8uxkNq2go",
@@ -1010,19 +1031,24 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WEznzblazOhjJn",
     "name": "Radio Topp 40",
-    "stream_urls": [
-      "https://live-bauerno.sharp-stream.com/top40_no_mp3",
-      "https://live-bauerno.sharp-stream.com/top40_no_aac"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://live-bauerno.sharp-stream.com/top40_no_aac",
+        "https://live-bauerno.sharp-stream.com/top40_no_mp3"
+      ]
+    },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dKmCzppmM5R7SY",
@@ -1034,7 +1060,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zeTTs8clQvym9c",
@@ -1046,7 +1074,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ELgYrGixxBJoDO",
@@ -1058,42 +1088,9 @@
     },
     "languages": [
       "nor"
-    ]
-  },
-  {
-    "nanoid": "JQRJx9QiOo8uu4",
-    "name": "Radio Ålesund",
-    "stream_urls": [
-      "https://audio.radioaalesund.no/aalesund_mq"
     ],
     "country": "no",
-    "languages": [
-      "nor"
-    ]
-  },
-  {
-    "nanoid": "8DGpVRexygBiSH",
-    "name": "radiOrakel",
-    "stream_urls": [
-      "https://stream.radiorakel.no/radiorakel_hq",
-      "https://stream.radiorakel.no/fm993.mp3"
-    ],
-    "country": "no",
-    "languages": [
-      "nor"
-    ]
-  },
-  {
-    "nanoid": "KFYQHRVe3B1LpL",
-    "name": "Sørlandsradioen",
-    "sources": {
-      "streams": [
-        "https://nettradio.sorlandsradioen.no/sorlandsradioen_hq"
-      ]
-    },
-    "languages": [
-      "nor"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1gLywQo6bIkdL0",
@@ -1105,7 +1102,9 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9qb3gqK8HddDAs",
@@ -1117,17 +1116,23 @@
     },
     "languages": [
       "nor"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rzBF9tUBzii7pD",
     "name": "Tune Tribe Radio",
-    "stream_urls": [
-      "https://tunetriberadio.com:8556/listen/tune_tribe_radio/radio.mp3"
-    ],
-    "country": "no",
+    "sources": {
+      "streams": [
+        "https://tunetriberadio.com:8556/listen/tune_tribe_radio/radio.mp3",
+        "https://tunetriberadio.com:8556/hls/tune_tribe_radio/live.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   }
 ]

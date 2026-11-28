@@ -9,7 +9,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YR1pejgoUPSXMU",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lhazTcUhT7viIH",
@@ -33,16 +37,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "qUROOXMdWxAej2",
-    "name": "181.fm - True Blues",
-    "stream_urls": [
-      "https://listen.181fm.com/181-blues_128k.mp3"
+    "nanoid": "PbZ5aLoL8cFurl",
+    "name": "5MBS 99.9 FM",
+    "sources": {
+      "streams": [
+        "https://stream01.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-64-aac"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "country": "us",
-    "languages": []
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EoBUTYQrmAfNzq",
@@ -54,32 +67,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "PbZ5aLoL8cFurl",
-    "name": "5MBS 99.9 FM",
-    "stream_urls": [
-      "https://stream.sigile.net/5mbs-128-mp3",
-      "https://stream01.sigile.net/5mbs-128-mp3"
     ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "ij1fDiz2nf59NO",
-    "name": "88.5 WXPN",
-    "sources": {
-      "streams": [
-        "https://wxpnhi.xpn.org/xpnhi",
-        "https://wxpn.xpn.org/xpnmp3hi"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zq6vaZ4wkCsORP",
@@ -91,7 +81,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6Ne72gmu5sZfXz",
@@ -103,7 +95,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lkrKsFvDu3j2u9",
@@ -115,19 +109,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "Zggh2YAAjtg59Q",
-    "name": "A Fine Jazz Gumbo Radio",
+    "nanoid": "T3DQjaE7SvBrDw",
+    "name": "102.3 FM",
     "sources": {
       "streams": [
-        "https://streaming.smartradio.ch:9502/stream"
+        "https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qUROOXMdWxAej2",
+    "name": "181.fm - True Blues",
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-blues_128k.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ivB7vvYC9XzWou",
+    "name": "181.FM True Blues",
+    "sources": {
+      "streams": [
+        "https://listen.181fm.com/181-blues_128k.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zggh2YAAjtg59Q",
@@ -153,7 +179,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "99CSVt6HBIFY4S",
@@ -166,7 +194,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LAETDLcHr525RR",
@@ -178,19 +208,9 @@
     },
     "languages": [
       "fra"
-    ]
-  },
-  {
-    "nanoid": "u2o2ddMJhDeIFj",
-    "name": "American Road Radio",
-    "sources": {
-      "streams": [
-        "https://c5.radioboss.fm:18224/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vfVWjR1FdlRSJi",
@@ -201,9 +221,11 @@
       ]
     },
     "languages": [
-      "nor",
-      "eng"
-    ]
+      "eng",
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rqNPzQIcqFMnTM",
@@ -229,7 +251,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5VbjBHckopD9xL",
@@ -241,7 +265,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pvqvqj95V2KzZw",
@@ -253,7 +279,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MHbiQDDMkkwvnd",
@@ -266,18 +294,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "aTsFOdDVrmF6Ur",
-    "name": "Black Rabbit",
-    "stream_urls": [
-      "https://rfcm.streamguys1.com/jazzsk-mp3"
     ],
-    "country": "bo",
-    "languages": [
-      "spa"
-    ]
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Br5CZlrGnjH1iz",
@@ -289,7 +308,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XPJGtNWKIwkoOX",
@@ -302,19 +323,24 @@
     "languages": [
       "eng",
       "ukr"
-    ]
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ecGokxk0NY77u2",
     "name": "Blues Music Fan Radio",
     "sources": {
       "streams": [
-        "https://orbit.citrus3.com:8052/stream"
+        "https://orbit.citrus3.com:8052/stream",
+        "https://ais-sa2.cdnstream1.com/1992_128.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eDgdoWgffIK9C1",
@@ -325,9 +351,11 @@
       ]
     },
     "languages": [
-      "eng",
-      "ell"
-    ]
+      "ell",
+      "eng"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OSIhbLejzrejdz",
@@ -340,7 +368,23 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NC8EqN2lYsI05i",
+    "name": "BluesRadio UK",
+    "sources": {
+      "streams": [
+        "https://streaming06.liveboxstream.uk/proxy/david125/stream"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GSKKrd02IbjFVg",
@@ -352,45 +396,55 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S8LZBefhfsWdGt",
     "name": "BluesWave Radio",
-    "stream_urls": [
-      "https://blueswave.radio:8100/icyblues",
-      "https://blueswave.radio:8000/blueswave",
-      "https://blueswave.radio:8100/hifiblues"
-    ],
-    "country": "gr",
+    "sources": {
+      "streams": [
+        "https://blueswave.radio:8100/hifiblues",
+        "https://blueswave.radio:8000/blueswave",
+        "https://blueswave.radio:8100/icyblues"
+      ]
+    },
     "languages": [
       "ell",
       "eng"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VokPfmsBqj5byQ",
     "name": "Bottle o' Groove",
     "sources": {
       "streams": [
-        "https://n0a.radiojar.com/n8buhxbsk9duv",
-        "https://n06.radiojar.com/n8buhxbsk9duv"
+        "https://n06.radiojar.com/n8buhxbsk9duv",
+        "https://n0a.radiojar.com/n8buhxbsk9duv"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9HgI9dJWSulgUt",
     "name": "Calm Radio - Blues",
-    "stream_urls": [
-      "https://streams.calmradio.com:3728/stream/"
-    ],
-    "country": "ca",
+    "sources": {
+      "streams": [
+        "https://streams.calmradio.com:3728/stream"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oMz6OTIHutA0tt",
@@ -402,7 +456,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KKL3PVY6H4vEF5",
@@ -414,21 +470,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZrCstzXFkTYM6N",
     "name": "CBC Music Atlantic",
     "sources": {
       "streams": [
-        "https://26183.live.streamtheworld.com/CBH_CBC_SC",
+        "https://17813.live.streamtheworld.com/CBH_CBC_SC",
         "https://26733.live.streamtheworld.com/CBH_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041055/ES_R2AHF/master.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sWPwK2IyQi5Z5w",
@@ -441,7 +501,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PHaQxHW0IxE1Dq",
@@ -449,24 +511,15 @@
     "sources": {
       "streams": [
         "https://22983.live.streamtheworld.com/CBR1FM_CBC_SC",
-        "https://26373.live.streamtheworld.com/CBR1FM_CBC_SC",
-        "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8"
+        "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
+        "https://27033.live.streamtheworld.com/CBR1FM_CBC_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "OKIXMr0QO8pnd7",
-    "name": "Classic 21 Blues",
-    "stream_urls": [
-      "https://radios.rtbf.be/wr-c21-blues-128.mp3"
     ],
-    "country": "be",
-    "languages": [
-      "fra"
-    ]
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OKIXMr0QO8pnd7",
@@ -492,7 +545,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "be",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cMc6GzZfUV3vJS",
@@ -504,7 +559,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "W8fzVAXAItT9ld",
@@ -516,18 +573,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "KkuIcAUxkCH73J",
-    "name": "Dux Radio",
-    "stream_urls": [
-      "https://radio.duxradio.ro:8002/stream"
     ],
-    "country": "ro",
-    "languages": [
-      "ron"
-    ]
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KkuIcAUxkCH73J",
@@ -553,19 +601,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "n8yOYNLDiUZevp",
-    "name": "EBS Blues",
-    "sources": {
-      "streams": [
-        "https://azura.ebsmedia.ro/listen/blues/blues128.mp3"
-      ]
-    },
-    "languages": [
-      "ron"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PgASbfaQHmy6Gz",
@@ -579,18 +617,38 @@
     "languages": [
       "eng",
       "jpn"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xagLqu889Abf9M",
+    "name": "EklectyWaves",
+    "sources": {
+      "streams": [
+        "https://play.radioking.io/eklectywaves-the-sharing-radio"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LTsLDS3aVpIWRQ",
     "name": "Ella Radio - Blues",
-    "stream_urls": [
-      "https://stream.ella-radio.de/ella-blues/mp3-192/"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://stream.ella-radio.de/ella-blues/mp3-192"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kwmvA68r6edxaD",
@@ -602,7 +660,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VNtUJrFgFvouMg",
@@ -615,7 +675,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BBCZdpwzha6ZN3",
@@ -627,20 +689,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6vKF5T3dpg2eNT",
     "name": "Exclusively Muddy Waters",
     "sources": {
       "streams": [
-        "https://streaming.exclusive.radio/er/muddywaters/icecast.audio",
-        "https://2.mystreaming.net/er/muddywaters/icecast.audio"
+        "https://2.mystreaming.net/er/muddywaters/icecast.audio",
+        "https://streaming.exclusive.radio/er/muddywaters/icecast.audio"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3ShvxH6GqIvx1e",
@@ -652,7 +718,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5yW468FwOEROuW",
@@ -665,46 +733,38 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "CaH6zkqeux88Nq",
-    "name": "FluxFM XJAZZ",
-    "stream_urls": [
-      "https://fluxfm.streamabc.net/flx-xjazz-aacplus-64-9057824",
-      "https://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412",
-      "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663"
     ],
-    "country": "de",
-    "languages": [
-      "deu"
-    ]
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "HuTfJAwQ561RDd",
-    "name": "Friends of 'CSB",
-    "stream_urls": [
-      "https://s20.myradiostream.com:18792/listen.mp3"
-    ],
-    "country": "us",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "CaH6zkqeux88Nq",
-    "name": "FluxFM XJAZZ",
+    "nanoid": "V41LNh1ePj1e51",
+    "name": "FluxFM - XJAZZ",
     "sources": {
       "streams": [
         "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663",
-        "https://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412",
-        "https://fluxfm.streamabc.net/flx-xjazz-aacplus-64-9057824"
+        "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663?sABC=6nso1516%230%236rpss038nqr8rq96q0145688375p5296%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1794839830",
+        "https://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D8ff3I5VJaQaNR",
+    "name": "Folk & Blues Radio",
+    "sources": {
+      "streams": [
+        "https://play-radio-stream3.hndt.com/now/XWfN89gh/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
     "isGeoBlocked": false
   },
   {
@@ -731,7 +791,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1lAMppI0VxQR0v",
@@ -745,7 +807,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9ohAyO2ea8r1QK",
@@ -757,7 +821,24 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PXJNu3UTO9ZUVN",
+    "name": "Groove FM",
+    "sources": {
+      "streams": [
+        "https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8",
+        "https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fin"
+    ],
+    "country": "fi",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rebMTc9EgLpskJ",
@@ -769,7 +850,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6VgZfGiJ9sISje",
@@ -781,7 +864,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8llsQz2HHmdPkJ",
@@ -793,7 +878,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "za",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2FoZMR7rKKYZIb",
@@ -805,7 +892,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oqWNQtoame0mbX",
@@ -817,7 +906,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "shjowljB3KQuUW",
@@ -829,7 +920,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aWaB8uima0qJy9",
@@ -841,7 +934,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vmbv1ViGxeZhs3",
@@ -853,7 +948,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pLtlc0vCouebe8",
+    "name": "JAM 66 Radio",
+    "sources": {
+      "streams": [
+        "https://eu4.fastcast4u.com/proxy/jam66?mp=/1"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Mdmmnb3ZpjBHdw",
@@ -865,7 +976,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wRJwInv2WoQ8FH",
@@ -877,7 +990,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NkB75MbnLP3g8Q",
@@ -889,7 +1004,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aUTBR00Pudo1yP",
@@ -901,7 +1018,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GfF1XguRaS399Q",
@@ -913,44 +1032,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T5EJ29PiTSZTMU",
     "name": "JazzW3",
-    "stream_urls": [
-      "https://air.jazz.w3.at/jazzw3.mp3",
-      "https://air.jazz.w3.at/jazzw3.ogg"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://air.jazz.w3.at/jazzw3.mp3",
+        "https://air.jazz.w3.at/jazzw3.ogg"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "Rp73QbjFiUFzH0",
+    "nanoid": "qUL4KV2T4inRdY",
     "name": "JB Radio",
     "sources": {
       "streams": [
-        "https://mediacp.jb-radio.net:8001/aac"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Rp73QbjFiUFzH0",
-    "name": "JB Radio",
-    "sources": {
-      "streams": [
-        "https://mediacp.jb-radio.net:8001/aac"
+        "https://mediacp.jb-radio.net:8001/aac",
+        "https://mediacp.jb-radio.net:8001/flac"
       ]
     },
     "languages": [
       "eng"
     ],
-    "country": "us",
+    "country": "ca",
     "isGeoBlocked": false
   },
   {
@@ -964,7 +1077,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "il",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rkRh7Rivx1Kit0",
@@ -976,7 +1091,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b3g1Rhsxq28UKk",
@@ -988,7 +1105,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GFwavUpIhmC4Vf",
@@ -1014,7 +1133,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "giiPsqSX7HOSrs",
@@ -1026,18 +1147,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "mp",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "viSCqolqt6ojnU",
     "name": "KMHD Jazz Radio",
-    "stream_urls": [
-      "https://api.spreaker.com/v2/episodes/57033473/play.mp3"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://api.spreaker.com/v2/episodes/57033473/play.mp3",
+        "https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZWMTFdLRR8xzI5",
@@ -1049,19 +1176,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "FxmfFgtRuMC4sN",
-    "name": "KNKX",
-    "sources": {
-      "streams": [
-        "https://knkx-live-a.edge.audiocdn.com/6284_128k"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FxmfFgtRuMC4sN",
@@ -1083,13 +1200,15 @@
     "sources": {
       "streams": [
         "https://18443.live.streamtheworld.com/KAWCAM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCAM_SC",
-        "https://18363.live.streamtheworld.com/KAWCAM_SC"
+        "https://19253.live.streamtheworld.com/KAWCAM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCAM_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "W6IAgW1hjnmCED",
@@ -1102,7 +1221,9 @@
     "languages": [
       "eng",
       "fra"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CSBpowZVmoF0Ej",
@@ -1115,7 +1236,9 @@
     "languages": [
       "eng",
       "fra"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dKqgcfo0EO5WXn",
@@ -1127,7 +1250,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8SCuoxNnOYWXDx",
@@ -1139,7 +1264,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T2GVWLBCNJryEN",
@@ -1151,7 +1278,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qJTGf0YHZrPR5H",
@@ -1164,7 +1293,9 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "it",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zKPWGXS6Dicogs",
@@ -1176,7 +1307,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hDv580zU7qEZXT",
@@ -1188,7 +1321,9 @@
     },
     "languages": [
       "por"
-    ]
+    ],
+    "country": "br",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "edqcI3fCyA14SZ",
@@ -1200,7 +1335,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "loWIy5Fkr53SfT",
@@ -1226,16 +1363,23 @@
     },
     "languages": [
       "por"
-    ]
+    ],
+    "country": "br",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KOj80khy8kVnsU",
     "name": "Motsweding FM",
-    "stream_urls": [
-      "https://28933.live.streamtheworld.com/MOTSWEDINGAAC.aac"
+    "sources": {
+      "streams": [
+        "https://28933.live.streamtheworld.com/MOTSWEDINGAAC.aac"
+      ]
+    },
+    "languages": [
+      "tsn"
     ],
     "country": "za",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lUeCenUAYSNaTF",
@@ -1247,7 +1391,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TxYxntwWUpWLJj",
@@ -1259,7 +1405,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DLF4dBJIIYaQoR",
+    "name": "Music City Roadhouse",
+    "sources": {
+      "streams": [
+        "https://ais-edge09-live365-dal02.cdnstream.com/a73754",
+        "https://streaming.live365.com/a73754",
+        "https://ais-edge37-live365-dal02.cdnstream.com/a73754"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2BnQJiENSDHEap",
@@ -1271,7 +1435,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zWE0uNMOhKOptZ",
@@ -1283,7 +1449,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "THJTXxapRx4C4K",
@@ -1295,7 +1463,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q3hMPDdAv9U8ci",
@@ -1307,7 +1477,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Oi62SGIfWJfxR5",
@@ -1319,7 +1491,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vKtzLmh56tiv0K",
@@ -1331,18 +1505,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "lUITXMxY9ESYqy",
-    "name": "Oak Grove Radio 98.5 FM",
-    "stream_urls": [
-      "https://nv8q.dyndns.org:8000/listen.mp3"
     ],
     "country": "us",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lUITXMxY9ESYqy",
@@ -1368,30 +1533,39 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c0TO6am5hizMnT",
     "name": "Original Fast Radio",
-    "stream_urls": [
-      "https://az-de-01.worldradiobeat.com:8000/live"
-    ],
-    "country": "rs",
+    "sources": {
+      "streams": [
+        "https://az-de-01.worldradiobeat.com:8000/live",
+        "https://az-de-01.worldradiobeat.com/listen/originalfastradio/live"
+      ]
+    },
     "languages": [
       "srp"
-    ]
+    ],
+    "country": "rs",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zUqndeUTGOq7l0",
     "name": "OÜI FM Blues 'n' Rock",
-    "stream_urls": [
-      "https://ouifmbluesnrock.ice.infomaniak.ch/ouifmbluesnrock-64.aac",
-      "https://ouifmbluesnrock.ice.infomaniak.ch/ouifmbluesnrock-128.mp3"
-    ],
-    "country": "fr",
+    "sources": {
+      "streams": [
+        "https://ouifmbluesnrock.ice.infomaniak.ch/ouifmbluesnrock-64.aac",
+        "https://ouifmbluesnrock.ice.infomaniak.ch/ouifmbluesnrock-128.mp3"
+      ]
+    },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uDtbLoEPZ9FKmE",
@@ -1403,7 +1577,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iwhuD9PnKNeB3X",
@@ -1415,7 +1591,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eXypwErfvxzn8b",
@@ -1427,7 +1605,9 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w31qAqraWAGFrQ",
@@ -1439,7 +1619,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RVpRrThYcgDoW8",
@@ -1451,7 +1633,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "24F2wP9EbspgXy",
@@ -1463,7 +1647,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ytAPHch16DIn94",
@@ -1475,7 +1661,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E9sO3p7Dt21aeu",
@@ -1487,7 +1675,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vftGcX0Qua3O2j",
@@ -1501,7 +1691,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KyPu6hlhwjqmOS",
@@ -1509,27 +1701,31 @@
     "sources": {
       "streams": [
         "https://regiocast.streamabc.net/regc-boblivenational-mp3-192-4076554",
-        "https://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de",
+        "https://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer",
         "https://streams.radiobob.de/bob-classicrock/mp3-192/homepage"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eyx4ukQvwH3r1P",
     "name": "RADIO BOB! Southern Rock",
-    "stream_urls": [
-      "https://streams.radiobob.de/southernrock/aac-64/streams.radiobob.de/",
-      "https://streams.radiobob.de/southernrock/mp3-192/streams.radiobob.de/",
-      "https://streams.radiobob.de/southernrock/mp3-192/mediaplayer",
-      "https://streams.radiobob.de/southernrock/aac-64/mediaplayer"
-    ],
-    "country": "de",
+    "sources": {
+      "streams": [
+        "https://streams.radiobob.de/southernrock/mp3-192/mediaplayer",
+        "https://streams.radiobob.de/southernrock/mp3-192/streams.radiobob.de",
+        "https://streams.radiobob.de/southernrock/aac-64/streams.radiobob.de"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "I4Ph2RvzDp7N07",
@@ -1542,7 +1738,9 @@
     "languages": [
       "eng",
       "rus"
-    ]
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BwVeED7UHTImlr",
@@ -1554,7 +1752,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "I5vh8EUiEC2Y2W",
@@ -1566,19 +1766,38 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CfKZZTnXpTJ3Q9",
+    "name": "Rádio Fonlord",
+    "sources": {
+      "streams": [
+        "https://a5.asurahosting.com:6530/radio.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qJakHbXcAwcHJp",
     "name": "Radio Forty Plus",
     "sources": {
       "streams": [
-        "https://s1.slotex.pl:7178/listen.xtl"
+        "https://s1.slotex.pl:7178/listen.xtl",
+        "https://s1.slotex.pl/shoutcast/7178/stream"
       ]
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "amKdimdn76VFRD",
@@ -1590,7 +1809,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cvcPInlCBus4Hr",
@@ -1602,18 +1823,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "TZ25dJva9g6wak",
-    "name": "Radio Key West",
-    "stream_urls": [
-      "https://streaming.live365.com/a26040"
-    ],
-    "country": "us",
+    "nanoid": "XUq0Ej5tmdDB7b",
+    "name": "Rádio LAM",
+    "sources": {
+      "streams": [
+        "https://stream1.svrdedicado.org/8028/stream"
+      ]
+    },
     "languages": [
-      "eng"
-    ]
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cupRbHdHX7Q8Lk",
@@ -1625,7 +1851,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5fa7IYjoDKo2Mn",
@@ -1637,43 +1865,23 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cx5c0JICDv86TR",
     "name": "Radio Nowhere",
-    "stream_urls": [
-      "https://i.streams.ovh:9364/stream",
-      "https://i.streams.ovh:2200/sc/radionow/stream"
-    ],
-    "country": "gr",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "w4TFpIyrbwGcGq",
-    "name": "Radio OIOM",
-    "stream_urls": [
-      "https://s3.slotex.pl:7240/stream"
-    ],
-    "country": "pl",
-    "languages": [
-      "pol"
-    ]
-  },
-  {
-    "nanoid": "w4TFpIyrbwGcGq",
-    "name": "Radio OIOM",
     "sources": {
       "streams": [
-        "https://s3.slotex.pl:7240/stream"
+        "https://i.streams.ovh:2200/sc/radionow/stream",
+        "https://i.streams.ovh:9364/stream"
       ]
     },
     "languages": [
-      "pol"
+      "eng"
     ],
-    "country": "pl",
+    "country": "gr",
     "isGeoBlocked": false
   },
   {
@@ -1686,7 +1894,23 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z5SC7Gh2uSNStE",
+    "name": "Radio Sampotaz",
+    "sources": {
+      "streams": [
+        "https://eu10.fastcast4u.com/sampotaz"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SmTxW3uWzAUton",
@@ -1697,9 +1921,11 @@
       ]
     },
     "languages": [
-      "pol",
-      "eng"
-    ]
+      "eng",
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vZvnw0BBUQgWCN",
@@ -1711,7 +1937,23 @@
     },
     "languages": [
       "ind"
-    ]
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NMJQHMp3OIg6mp",
+    "name": "Radio Siglos",
+    "sources": {
+      "streams": [
+        "https://siglos-mtgsoporte.radioca.st/;"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C6iUOCWVLPgUzJ",
@@ -1723,7 +1965,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y7AqJZaebYQG8b",
@@ -1735,7 +1979,9 @@
     },
     "languages": [
       "slv"
-    ]
+    ],
+    "country": "si",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pjc5tBLXT72ppi",
@@ -1747,7 +1993,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7kdnNZvoYq1TjX",
@@ -1759,7 +2007,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wMgEMkcsU1HYCE",
@@ -1771,7 +2021,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZWVaDlbGZ7ugiJ",
@@ -1783,7 +2035,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AkZgTssEKMQafd",
@@ -1795,7 +2049,9 @@
     },
     "languages": [
       "pol"
-    ]
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fVQcY5oJDQkYk0",
@@ -1807,7 +2063,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tg1pWBhJb5XDuC",
@@ -1819,21 +2077,25 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ahk2ICWEgb6Dpm",
     "name": "ROCK ANTENNE - Blues Rock",
     "sources": {
       "streams": [
-        "https://s9-webradio.rockantenne.de/blues-rock/stream/mp3",
         "https://s8-webradio.rockantenne.de/hair-metal/stream/mp3",
+        "https://s9-webradio.rockantenne.de/blues-rock/stream/mp3",
         "https://stream.rockantenne.de/hair-metal/stream/mp3"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KrWWUD8WXh71YH",
@@ -1845,7 +2107,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WwDZZpr4X2KNlC",
@@ -1857,7 +2121,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FZYrF5K1Wq17v5",
@@ -1869,7 +2135,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rne1BXS0yNE2jF",
@@ -1881,29 +2149,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "CfKZZTnXpTJ3Q9",
-    "name": "Rádio Fonlord",
-    "stream_urls": [
-      "https://a5.asurahosting.com:6530/radio.mp3"
     ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "XUq0Ej5tmdDB7b",
-    "name": "Rádio LAM",
-    "stream_urls": [
-      "https://stream1.svrdedicado.org/8028/stream"
-    ],
-    "country": "br",
-    "languages": [
-      "por"
-    ]
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YI1LxJxMeqAUkW",
@@ -1915,18 +2163,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "qAyVohlgjoa0MC",
-    "name": "Southern Rock Radio",
-    "stream_urls": [
-      "https://southern-rock_radio.stream.laut.fm/southern-rock_radio"
     ],
     "country": "de",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9qhA2oxOUW5TRo",
@@ -1938,7 +2177,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9s55Nu3sZ1jJiV",
@@ -1951,7 +2192,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9UuGdy3eTsnHIp",
@@ -1963,7 +2206,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C5geqO1RLmPZXu",
@@ -1975,7 +2220,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gk0KVX1ijDTlWY",
@@ -1987,7 +2234,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0AjGz5gyDClKcl",
@@ -1999,7 +2248,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YlEq3Fcvs0r4mi",
+    "name": "The Coast",
+    "sources": {
+      "streams": [
+        "https://live.amperwave.net/manifest/caradio-koztfmaac-hlsc3.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "psDddhipsLLOHz",
@@ -2011,7 +2276,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G41PuFVtQ8DevC",
@@ -2023,7 +2290,9 @@
     },
     "languages": [
       "srp"
-    ]
+    ],
+    "country": "rs",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IiT3uCmctg36Mz",
@@ -2035,7 +2304,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QNgPzLb247q4lg",
@@ -2047,25 +2318,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iRVyKgqWSihNYv",
     "name": "WMSE 91.7 FM",
-    "stream_urls": [
-      "https://wmse.streamguys1.com/wmseliveaac"
+    "sources": {
+      "streams": [
+        "https://wmse.streamguys1.com/wmseliveaac"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SNeOctqQ7pID9a",
     "name": "WNHN-LP 94.7 FM",
-    "stream_urls": [
-      "https://seahorse.juststreamwith.us:8008/stream"
+    "sources": {
+      "streams": [
+        "https://seahorse.juststreamwith.us:8008/stream"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "us",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hpZdmxBUxjK87U",
@@ -2077,7 +2360,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eE6beCMeS1mXXr",
@@ -2089,7 +2374,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VC5tJ9TOsuttw2",
@@ -2101,7 +2388,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ugkAHajZmukTME",
@@ -2113,7 +2402,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "59yRTQb32NgX1v",
@@ -2126,20 +2417,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2jxAZN3VtjUqoQ",
     "name": "WWOZ 90.7 FM",
-    "stream_urls": [
-      "https://wwoz-sc.streamguys1.com/wwoz-lo.mp3",
-      "https://www.wwoz.org/listen/hi",
-      "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3"
-    ],
-    "country": "us",
+    "sources": {
+      "streams": [
+        "https://wwoz-sc.streamguys1.com/wwoz-lo.mp3",
+        "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
+        "https://www.wwoz.org/listen/hi"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sWKn7e6O88EAGh",
@@ -2151,17 +2447,50 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ij1fDiz2nf59NO",
+    "name": "WXPN",
+    "sources": {
+      "streams": [
+        "https://wxpn.xpn.org/xpnmp3hi"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vIGrGfidiiJ9ya",
     "name": "XO FM",
-    "stream_urls": [
-      "https://live.xo.fm/xofm128"
-    ],
-    "country": "lv",
+    "sources": {
+      "streams": [
+        "https://live.xo.fm/xofm128"
+      ]
+    },
     "languages": [
       "lav"
-    ]
+    ],
+    "country": "lv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sEKAYjulRkd8ux",
+    "name": "XPN2 - XPoNential Radio",
+    "sources": {
+      "streams": [
+        "https://wxpn.xpn.org/xpn2mp3hi"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   }
 ]

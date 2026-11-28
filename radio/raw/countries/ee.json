@@ -1,14 +1,18 @@
 [
   {
-    "nanoid": "4QFLpjzqiwMDrn",
-    "name": "All The Best Radio",
-    "stream_urls": [
-      "https://c4.radioboss.fm/stream/537"
-    ],
-    "country": "ee",
+    "nanoid": "LNCtg5L75GUA4z",
+    "name": "Äripäeva Raadio",
+    "sources": {
+      "streams": [
+        "https://liveplay.aripaev.ee/stream.mp3",
+        "https://www.aripaev.ee/raadio/stream.mp3"
+      ]
+    },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tYBYocapbIXXZ5",
@@ -20,7 +24,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P3u1QEQEymkvyq",
@@ -32,7 +38,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QwUSjcft0bR3De",
@@ -45,7 +53,9 @@
     "languages": [
       "eng",
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oM7nDZqE2S5hJX",
@@ -57,7 +67,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BiaRa8qNiPVSjB",
@@ -69,19 +81,9 @@
     },
     "languages": [
       "est"
-    ]
-  },
-  {
-    "nanoid": "xcGmAvDphRw1BU",
-    "name": "Elmari Tantsuõhtu",
-    "sources": {
-      "streams": [
-        "https://le06.euddn.net/ae8821b28a7ca7c6ddaf673b4ee3c0458a952561d983bb63ec515fa5d7770f7309dc7883405cad14b4e6d606be0c2e88cf797f09212f2fac552f26ffe4c1ce6aec65ef71ad9508fefc3ec62528c09b3ec49f63d556f3f18b205a4443f6074e9675c7e31610197735b447dc2343bf9fe282cfc05c4272b471b2bd5b07b254d9cf4ddd6dba52319f62a590b206d5144be1c6a4fb61bfa69e3344f293ba1432ef47ef3ea702ad52b3c3d19db1cce7f44d8b04927aef2c3cc776aaf8fa295de1faea/elmaritantsuohtu.aac"
-      ]
-    },
-    "languages": [
-      "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wKKIFs1nn8gof8",
@@ -108,7 +110,9 @@
     "languages": [
       "est",
       "fin"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "brgACYIJILQKtc",
@@ -120,7 +124,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LSTl6TD6P61teS",
@@ -132,7 +138,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tnNBlTdTKreVue",
@@ -144,7 +152,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jj1xXIBtlNVKUO",
@@ -157,43 +167,24 @@
     "languages": [
       "eng",
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pgJFT5uLm4dw3d",
     "name": "Kiss FM",
-    "stream_urls": [
-      "https://stream.skymedia.ee/live/KISS",
-      "https://edge02.cdn.bitflip.ee:8888/KISS"
+    "sources": {
+      "streams": [
+        "https://edge02.cdn.bitflip.ee:8888/KISS",
+        "https://stream.skymedia.ee/live/KISS"
+      ]
+    },
+    "languages": [
+      "est"
     ],
     "country": "ee",
-    "languages": [
-      "est"
-    ]
-  },
-  {
-    "nanoid": "sDFtxeQHTWFC2K",
-    "name": "Kiss FM Eurovision",
-    "sources": {
-      "streams": [
-        "https://stream.skymedia.ee/live/KissEurovisioon"
-      ]
-    },
-    "languages": [
-      "est"
-    ]
-  },
-  {
-    "nanoid": "syPId6MiWTTNKh",
-    "name": "Kiss FM Pride",
-    "sources": {
-      "streams": [
-        "https://stream.skymedia.ee/live/KissPride"
-      ]
-    },
-    "languages": [
-      "est"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pVYxdj3ByWtvPP",
@@ -205,7 +196,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lSx2Mzb6a5xVDS",
@@ -217,7 +210,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "knxiGtF9tO2WLJ",
@@ -229,7 +224,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zKEDkXzy8kR9vc",
@@ -241,7 +238,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9yNJzLN1vWLUft",
@@ -254,7 +253,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "utg2a6C1xhdEAL",
@@ -266,7 +267,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ol3nYEtsP3nYyf",
@@ -278,7 +281,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rUrfYvm3fk9LhZ",
@@ -290,7 +295,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dQDSakdQqecGiH",
@@ -316,7 +323,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Sla5XGWJzViS2v",
@@ -328,7 +337,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lk6Knq9SlIsYAu",
@@ -340,7 +351,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1NfjUmiRivwv2A",
@@ -352,7 +365,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bNwJHxrarDwv9v",
@@ -364,7 +379,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Yw54ujkoMbA7N8",
@@ -376,7 +393,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ddh8NNpVheutXr",
@@ -389,7 +408,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iLzEjN5wrP9NC2",
@@ -402,7 +423,9 @@
     "languages": [
       "est",
       "rus"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k95hKPa4OOrdK8",
@@ -414,19 +437,9 @@
     },
     "languages": [
       "est"
-    ]
-  },
-  {
-    "nanoid": "Nk1e2jJuocCm5Z",
-    "name": "Raadio Duo",
-    "sources": {
-      "streams": [
-        "https://le03.euddn.net/643e1d6549b37ef476e9291c8a2416f4c7a26fd8c57720075bfc75e9f8989cec756cd63e9bedeab335cb6d27c3cf06643a3b5e57c811be0e6789ef0d2b81e1d1a37bb18b37f32cd4af628f7044d43fa5f323de0c4edf8f1019b07a3fdeb4bac2410fbbe27a31a7c3f9c3d63da38af0935a770bf4447693219bf8317e70ab02c958b988455d7b1b47dc0715c9eaf503c9ecccde7213c5b4c9a328e2377aeac41517a186c7148f9b516b9cd799b32b8d8c/radioduo.aac"
-      ]
-    },
-    "languages": [
-      "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xVJ0iKIPS32M2H",
@@ -438,7 +451,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6Zv1dZeGPcwZke",
@@ -450,7 +465,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s8US1KTq9YcQxv",
@@ -462,19 +479,24 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0dEbhiPbRt4u85",
     "name": "Raadio Kuku",
-    "stream_urls": [
-      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3",
-      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_high.mp3"
-    ],
-    "country": "ee",
+    "sources": {
+      "streams": [
+        "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_high.mp3",
+        "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3"
+      ]
+    },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BMBAo8wca8ycEz",
@@ -486,7 +508,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AobFewmDDqjgjw",
@@ -498,7 +522,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K5HupnuPnptWba",
@@ -510,7 +536,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PkWQM77NQjvENH",
@@ -522,7 +550,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cwNtljXt0smGCn",
@@ -534,7 +564,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lOhmVbe4LZs40S",
@@ -546,7 +578,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FLvYvNIgO2t0fx",
@@ -558,45 +592,37 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8XyrSjyGBQNyYp",
     "name": "Retro FM",
     "sources": {
       "streams": [
-        "https://edge02.cdn.bitflip.ee:8888/RETRO",
         "https://stream.skymedia.ee/live/RETRO_AAC"
       ]
     },
     "languages": [
       "est"
-    ]
-  },
-  {
-    "nanoid": "8MQS2ylYFIDFxU",
-    "name": "Retro Love",
-    "sources": {
-      "streams": [
-        "https://edge05.cdn.bitflip.ee:8888/RetroJ6ulud"
-      ]
-    },
-    "languages": [
-      "eng",
-      "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OoBYQeOhsxFDgW",
     "name": "Ring FM",
-    "stream_urls": [
-      "https://cdn.treraadio.ee/tartustuudio",
-      "https://cdn.treraadio.ee/ringfm"
-    ],
-    "country": "ee",
+    "sources": {
+      "streams": [
+        "https://cdn.treraadio.ee/ringfm"
+      ]
+    },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a4Wzqyf93hj4U3",
@@ -608,20 +634,9 @@
     },
     "languages": [
       "est"
-    ]
-  },
-  {
-    "nanoid": "1Cb8o9qGVpZ5QD",
-    "name": "Rock FM Metal",
-    "sources": {
-      "streams": [
-        "https://edge04.cdn.bitflip.ee:8888/rckmetal"
-      ]
-    },
-    "languages": [
-      "eng",
-      "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KRBmaznSxNDKPd",
@@ -633,32 +648,24 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e0Fr6xGbgQJk3B",
     "name": "Sky Plus",
-    "stream_urls": [
-      "https://skymedia-live.bitflip.ee/SKYPLUS",
-      "https://stream.skymedia.ee/live/SKYPLUS"
-    ],
-    "country": "ee",
-    "languages": [
-      "est"
-    ]
-  },
-  {
-    "nanoid": "JopG1HRJdbAhuk",
-    "name": "Sky Plus D'N'B",
     "sources": {
       "streams": [
-        "https://edge01.cdn.bitflip.ee:8888/NRJdnb",
-        "https://edge03.cdn.bitflip.ee:8888/NRJdnb"
+        "https://stream.skymedia.ee/live/SKYPLUS",
+        "https://skymedia-live.bitflip.ee/SKYPLUS"
       ]
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ThxGIo5EOwkZvR",
@@ -670,7 +677,23 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pjog1m4ai2yw3c",
+    "name": "Sooviraadio",
+    "sources": {
+      "streams": [
+        "https://media.uunox.net:8888/;"
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hISwPTB6rsOPCm",
@@ -683,7 +706,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JNFAvywAaAjS6f",
@@ -695,7 +720,9 @@
     },
     "languages": [
       "est"
-    ]
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pbUFvPX46XU0LX",
@@ -722,13 +749,6 @@
     },
     "languages": [
       "est"
-    ]
-  },
-  {
-    "nanoid": "YmRVbeAX2KB7cv",
-    "name": "XFM",
-    "stream_urls": [
-      "https://sc2.treraadio.ee/ttesstttinggg"
     ],
     "country": "ee",
     "isGeoBlocked": false

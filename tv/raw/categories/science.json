@@ -1,5 +1,19 @@
 [
   {
+    "nanoid": "8RfZ4RajNstT0l",
+    "name": ".sci-fi",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/Sci-Fi/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "oMWoXuzyayZcUr",
     "name": "BFM Tech & Co",
     "sources": {
@@ -44,22 +58,9 @@
   {
     "nanoid": "pPdE8C8cpyAqht",
     "name": "Force Thirteen Earthquakes",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/19Y7R-lUndA"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "pPdE8C8cpyAqht",
-    "name": "Force Thirteen Earthquakes",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qTAzouknXD0"
+        "https://www.youtube-nocookie.com/embed/PL7y3_xxN8A"
       ]
     },
     "languages": [
@@ -71,14 +72,13 @@
   {
     "nanoid": "ioi3DtFwnFosJO",
     "name": "InWonder",
-    "stream_urls": [
-      "https://amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c4-cineverse-us-962.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderushd-cineverseus/playlist.m3u8",
-      "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
-      "https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-terncloud-amg00861c4-cineverse-us-962.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderushd-cineverseus/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -128,6 +128,35 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "peDShGqsLJPflR",
+    "name": "Popular Science",
+    "sources": {
+      "streams": [
+        "https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "Y81dwdN6U6jLTj",
+    "name": "Science & Vie TV",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
+      "tur"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "PsC2Ff8IrDt4Uv",
     "name": "Su_Root: Earthquake Monitoring",
     "sources": {
@@ -158,16 +187,31 @@
   {
     "nanoid": "M9HwvmHmrMZElD",
     "name": "Wonder",
-    "stream_urls": [
-      "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
-      "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
+        "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hjcr2JWy3WGd2Y",
+    "name": "YTN Science",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/6FbEE0gmnrE"
+      ]
+    },
+    "languages": [
+      "kor"
+    ],
+    "country": "kr",
     "isGeoBlocked": false
   }
 ]

@@ -129,20 +129,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "U0CRP1XJWZMip7",
-    "name": "Discover Pakistan",
-    "sources": {
-      "streams": [
-        "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "urd"
-    ],
-    "country": "pk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "WEB2GZQJXf5Tv5",
     "name": "earthTV Showcase",
     "sources": {
@@ -177,6 +163,7 @@
     "name": "Glazami Turista",
     "sources": {
       "streams": [
+        "https://s7.merlive.am/glazamituristahd/index.m3u8",
         "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -191,6 +178,7 @@
     "name": "GoTraveler",
     "sources": {
       "streams": [
+        "https://amg09501-questar-amg09501c1-vizio-us-2907.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-vizious/playlist.m3u8",
         "https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8"
       ]
     },
@@ -201,19 +189,19 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "xhShEAoVCAmfV9",
-    "name": "INTRAVEL",
-    "stream_urls": [
-      "https://amg00861-amg00861c10-firetv-us-4726.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c22-stirr-us-8773.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "681XV5aGJin4Gd",
+    "name": "INTRAVEL Philippines",
+    "sources": {
+      "streams": [
+        "https://amg00861-amg00861c10-firetv-us-4726.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c22-stirr-us-8773.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
-    "country": "nl",
+    "country": "ph",
     "isGeoBlocked": true
   },
   {
@@ -233,11 +221,11 @@
   {
     "nanoid": "50fISDUbgXCYss",
     "name": "Living Asia Channel",
-    "stream_urls": [
-      "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
-      "https://streams.comclark.com/pknsd/lac/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng",
       "tgl"
@@ -246,16 +234,45 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "goNrMuzefDwskd",
-    "name": "Maldives TV",
-    "stream_urls": [
-      "https://lana.psm.mv/live/mtv.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "o02BGagv6RgKXk",
+    "name": "MyDestination.TV",
+    "sources": {
+      "streams": [
+        "https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
-    "country": "mv",
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7So41AwRHhgiOh",
+    "name": "Nasha Tema",
+    "sources": {
+      "streams": [
+        "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IG7KP9uOfXV0Z7",
+    "name": "OEPM TV",
+    "sources": {
+      "streams": [
+        "https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -275,12 +292,27 @@
   {
     "nanoid": "XVHhDeQHjuS3Dt",
     "name": "Peer TV Alto Adige",
-    "stream_urls": [
-      "https://iptv.peer.biz/live/peertv-it.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://iptv.peer.biz/live/peertv-it.m3u8"
+      ]
+    },
     "languages": [
       "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "N6SFUaTsOKbZm2",
+    "name": "Peer TV South Tyrol",
+    "sources": {
+      "streams": [
+        "https://iptv.peer.biz/live/peertv-en.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "it",
     "isGeoBlocked": false
@@ -311,6 +343,20 @@
       "fas"
     ],
     "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p0jnHTBehgm826",
+    "name": "RTG TV",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/rtgtv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -401,19 +447,6 @@
   {
     "nanoid": "gc9aeOkbQG1vYx",
     "name": "Turistik TV",
-    "stream_urls": [
-      "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AOuzDU3o0FoYy3",
-    "name": "TV Parana Turismo",
     "sources": {
       "streams": [
         "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8"
@@ -423,6 +456,20 @@
       "spa"
     ],
     "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ztTWlTaxLQDSi1",
+    "name": "TV OFF",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/tvoff/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
     "isGeoBlocked": false
   },
   {
@@ -440,84 +487,32 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "svD8Xbtw5sD0Pb",
+    "name": "WIMN-TV",
+    "sources": {
+      "streams": [
+        "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "pr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "llFPiUxpykzPFc",
     "name": "大陸尋奇",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/In_HXlgUt8w"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/5H0bJf3gcH8"
+      ]
+    },
     "languages": [
       "zho"
     ],
     "country": "tw",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "travelxpBr1",
-    "name": "Travelxp (💬 🇧🇷)",
-    "stream_urls": [
-      "https://mediaworldwidelimited-travelxp-6-br.tcl.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ttvlChannelPh2",
-    "name": "Ttvl Channel (🔉💬🇬🇧)🇵🇭",
-    "stream_urls": [
-      "https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/travel_channel_sd/default/index.mpd?wowzasessionid=@iprtlk"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "travelPlusBr3",
-    "name": "Travel+ 🇧🇷",
-    "stream_urls": [
-      "https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6735a44b06737c4a461f60d7/bunnycontent_main.m3u8?wowzasessionid=@iprtlk"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "viagensBr4",
-    "name": "Viagens 🇧🇷",
-    "stream_urls": [
-      "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vamboraChannelBr5",
-    "name": "Vambora Channel 🇧🇷",
-    "stream_urls": [
-      "https://video07.logicahost.com.br/vamborachannel/vamborachannel/playlist.m3u8?wowzasessionid=@iprtlk"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "travelEscapesUs6",
-    "name": "Travel Escapes 🇺🇸",
-    "stream_urls": [
-      "https://b385eb878e03425999616e7aedfe3605.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCLTVPlus_TravelEscapes/playlist.m3u8?wowzasessionid=@iprtlk",
-      "https://videoelephantlimited-travelescapes-1-ca.tcltvplus.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk",
-      "https://videoelephantlimited-travelescapes-1-us.tcltvplus.wurl.tv/playlist.m3u8?wowzasessionid=@iprtlk"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "us",
     "isGeoBlocked": false
   }
 ]

@@ -28,12 +28,41 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hgyQQg5rlyVNkf",
+    "name": "Barbe TV",
+    "sources": {
+      "streams": [
+        "https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gbjWrJXWVWsaAG",
+    "name": "Canal 3",
+    "sources": {
+      "streams": [
+        "https://guastream.com:3172/stream/play.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "N4gLQ8UnMpP3sJ",
     "name": "Canal 6 Panadish",
-    "stream_urls": [
-      "https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -41,25 +70,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tkEITU2bEZ7qMi",
-    "name": "Canal 13 Esquipulas",
-    "stream_urls": [
-      "https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tkEITU2bEZ7qMi",
-    "name": "Canal 13 Esquipulas",
-    "stream_urls": [
-      "https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "qLBODwC245JzYB",
+    "name": "Canal 7",
+    "sources": {
+      "streams": [
+        "https://guastream.com:3695/stream/play.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -99,7 +116,7 @@
     "name": "Canal 100 Chinique",
     "sources": {
       "streams": [
-        "https://live20.bozztv.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8"
       ]
     },
     "languages": [
@@ -179,25 +196,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OJjfqTLSob6ySt",
-    "name": "Multivisión Canal 3",
-    "stream_urls": [
-      "https://stream.digitalgt.com:3136/live/multivisionlive.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Da460ZcoL5SJKT",
-    "name": "Multivisión Sports",
-    "stream_urls": [
-      "https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "0ZOxE1UhD8M7M9",
+    "name": "Multivision Canal 3",
+    "sources": {
+      "streams": [
+        "https://stream.digitalgt.com:3136/live/multivisionlive.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -321,7 +326,7 @@
     "name": "SIL TV",
     "sources": {
       "streams": [
-        "https://live20.bozztv.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8"
       ]
     },
     "languages": [
@@ -359,55 +364,29 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sjT63Yqrczmdqs",
-    "name": "Telecosta",
-    "sources": {
-      "streams": [
-        "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7Uu8scUABBBvE0",
-    "name": "Totovision",
-    "sources": {
-      "streams": [
-        "https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "sjT63Yqrczmdqs",
-    "name": "Telecosta",
-    "stream_urls": [
-      "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "fGTZi0sSjZTjHF",
     "name": "TV Florencia",
-    "stream_urls": [
-      "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8"
+      ]
+    },
     "languages": [
       "spa"
+    ],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r1oGqxJA7bXTXS",
+    "name": "TV Maya",
+    "sources": {
+      "streams": [
+        "https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "yua"
     ],
     "country": "gt",
     "isGeoBlocked": false
@@ -445,7 +424,7 @@
     "name": "World TV Guatemala",
     "sources": {
       "streams": [
-        "https://183.bozztv.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8"
       ]
     },
     "languages": [

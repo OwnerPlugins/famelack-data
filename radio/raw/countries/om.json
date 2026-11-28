@@ -1,5 +1,19 @@
 [
   {
+    "nanoid": "6uggOWnNznjVSy",
+    "name": "English Radio 90.4 FM",
+    "sources": {
+      "streams": [
+        "https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "om",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "nf8KMK09lDBFGX",
     "name": "Hala FM 102.7",
     "sources": {
@@ -9,7 +23,9 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "om",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JpK25BpTnPvdXI",
@@ -21,6 +37,22 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "om",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DLIfuVIczL0Y9C",
+    "name": "Oman Quran Radio",
+    "sources": {
+      "streams": [
+        "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "om",
+    "isGeoBlocked": false
   }
 ]

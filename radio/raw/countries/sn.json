@@ -23,7 +23,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iin5HX5zJBzgL1",
@@ -35,31 +37,23 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "hMGECPF1AWXxo4",
-    "name": "Central FM",
+    "nanoid": "6Q1yHScExSeYYZ",
+    "name": "BOSSEA FM 96.9",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/t2e45xqkunhvv"
+        "https://stream.zeno.fm/0wun2gtwdceuv"
       ]
     },
     "languages": [
       "fra"
-    ]
-  },
-  {
-    "nanoid": "x2B69z1jHwzjR1",
-    "name": "Diassing FM",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/veaguaqvvk8uv"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hMGECPF1AWXxo4",
@@ -99,7 +93,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "17I0cqbWTFWIkc",
@@ -111,7 +107,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9qQ45aVwAE1212",
@@ -123,7 +121,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T1DSjV2MD90V29",
@@ -135,19 +135,9 @@
     },
     "languages": [
       "fra"
-    ]
-  },
-  {
-    "nanoid": "2N2zJCYyQvNM27",
-    "name": "Manooré FM",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/sad0xwh0mg8uv"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PT32i1b34Gnp73",
@@ -159,7 +149,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4ArFKZyhMUuFa0",
@@ -171,7 +163,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vZ0KjVutJoMbau",
@@ -183,7 +177,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FsveDi7E4JiZR0",
@@ -195,7 +191,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O01fjyMYNmrkbZ",
@@ -207,19 +205,24 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gs0Xnrx7uId9gJ",
     "name": "Radio Thiossane",
-    "stream_urls": [
-      "https://stream.radiothiossane.com/",
-      "https://listen.senemultimedia.net:8112/stream"
-    ],
-    "country": "sn",
+    "sources": {
+      "streams": [
+        "https://listen.senemultimedia.net:8112/stream",
+        "https://stream.radiothiossane.com/"
+      ]
+    },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UhgQIr9HQSHPAh",
@@ -231,7 +234,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kxdXWDPWkbp8g4",
@@ -243,7 +248,51 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zXMJBMzeIxVn7b",
+    "name": "RTS Chaine Nationale",
+    "sources": {
+      "streams": [
+        "https://10gb1.acangroup.org:8000/chainenationale"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4C9XtyMyyfI4aE",
+    "name": "RTS Diourbel FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/4g1b35sts1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XGF7haDl61lyhH",
+    "name": "RTS Fatick FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/sc8bpmqts1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MVc0kJRl2eRjVz",
@@ -255,7 +304,23 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4hb9SOiqVWVJlL",
+    "name": "RTS Kolda FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/23h43y9pt1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4jDuI7I32R07f4",
@@ -267,7 +332,51 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4ZJZVFJWNiTRNx",
+    "name": "RTS Radio Saint Louis",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/8bztxg2ts1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PDXUipr0BvWuhD",
+    "name": "RTS RSI",
+    "sources": {
+      "streams": [
+        "https://10gb1.acangroup.org:8000/rsi"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HEU1HEvR6CA2QS",
+    "name": "RTS Sedhiou FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/0y9k4sprt1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e9B16ZTpA9QJlm",
@@ -279,7 +388,51 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n4L8ZvlT3uSfBH",
+    "name": "RTS Thies FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/q52916rss1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8llN6yHDqnDvsF",
+    "name": "RTS Touba Mbacke FM",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/0zrxvents1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iDDAcOJ5LWnnbd",
+    "name": "RTS Ziguinchor",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/ua9aunfqt1duv"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RcmXL9wZUDKZr7",
@@ -291,7 +444,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1DhcckEGaJxc6K",
@@ -303,7 +458,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "W2hi2SasPsxFEf",
@@ -315,7 +472,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b5NmOWfcy8Ayd1",
@@ -323,18 +482,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/rmg4rfewweruv"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
-  },
-  {
-    "nanoid": "hSCm39BWF2jDhI",
-    "name": "Walf FM",
-    "sources": {
-      "streams": [
-        "https://10gb1.acangroup.org:8000/walffm"
       ]
     },
     "languages": [
@@ -353,7 +500,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JUpRaYwL9X32NY",
@@ -366,7 +515,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BqEPmsTh5MhXMS",
@@ -378,6 +529,8 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
   }
 ]

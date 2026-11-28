@@ -2,15 +2,18 @@
   {
     "nanoid": "KzVe2SDq8kZ9uY",
     "name": "AFN 360 Guantanamo Bay",
-    "stream_urls": [
-      "https://28513.live.streamtheworld.com/AFNE_GMO_SC",
-      "https://23543.live.streamtheworld.com/AFNE_GMO_SC",
-      "https://27783.live.streamtheworld.com/AFNE_GMO_SC"
-    ],
-    "country": "cu",
+    "sources": {
+      "streams": [
+        "https://22653.live.streamtheworld.com/AFNE_GMO_SC",
+        "https://28513.live.streamtheworld.com/AFNE_GMO_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_GMO_SC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TnRAM0ClEIUWZv",
@@ -22,7 +25,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CKsxmkZtNatU1n",
@@ -41,25 +46,16 @@
   {
     "nanoid": "EI4mz7qSB1CwCS",
     "name": "CMKC Radio Revolución",
-    "stream_urls": [
-      "https://icecast.teveo.cu/Nbtz7HT3"
-    ],
-    "country": "cu",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "hdzA6jFpH910bE",
-    "name": "Cubanía Radio",
     "sources": {
       "streams": [
-        "https://streamingv2.shoutcast.com/cubania"
+        "https://icecast.teveo.cu/C9vVPN7h"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gmicEbEyDkNGM9",
@@ -71,7 +67,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wDy4hCj5PP7y8X",
@@ -83,18 +81,23 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "wDy4hCj5PP7y8X",
-    "name": "Neon Radio XL",
-    "stream_urls": [
-      "https://s12.myradiostream.com:16754/listen.m4a"
     ],
     "country": "cu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OsdEs4CxhmXKdL",
+    "name": "Radio 26",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/LsxKNz7b"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gYlIHV5Q102lej",
@@ -106,7 +109,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pmATnecqqC3Bll",
@@ -123,11 +128,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IjarSwMW9pjPhs",
+    "name": "Radio Banes",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/9cMzdkK7"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "f9ZrwRbR3XB3X8",
     "name": "Radio Baraguá 91.3 FM",
     "sources": {
       "streams": [
         "https://icecast.teveo.cu/3CMM7zph"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "otSbeEb0TxKdgw",
+    "name": "Radio Bayamo 98.6 FM",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/7hdNcTbM"
       ]
     },
     "languages": [
@@ -160,18 +193,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "Owdw54YR8ZN2Kj",
-    "name": "Radio Ciudad del Mar",
-    "stream_urls": [
-      "https://icecast.teveo.cu/CL7jRXqn"
     ],
     "country": "cu",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Owdw54YR8ZN2Kj",
@@ -188,17 +212,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "eWn9p1bfOlKPyj",
-    "name": "Radio Ciudad Monumento 95.3 FM",
-    "stream_urls": [
-      "https://icecast.teveo.cu/KR43FF7C"
-    ],
-    "country": "cu",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
     "nanoid": "gF72AZhqpEbILF",
     "name": "Radio CMHW",
     "sources": {
@@ -208,19 +221,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "bUb3AehlALm6xO",
-    "name": "Radio COCO",
-    "sources": {
-      "streams": [
-        "https://icecast.teveo.cu/fvc4RVRz"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bUb3AehlALm6xO",
@@ -251,34 +254,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "1YhBYqNSE8PiyN",
+    "name": "Radio Habana Cuba",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/McW3fLhs"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "n7a4Sb7lAsO0dw",
     "name": "Radio Jaruco 104.9 FM",
     "sources": {
       "streams": [
         "https://icecast.teveo.cu/KH9tVwrC"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "n7a4Sb7lAsO0dw",
-    "name": "Radio Jaruco 104.9 FM",
-    "stream_urls": [
-      "https://icecast.teveo.cu/KH9tVwrC"
-    ],
-    "country": "cu",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "HYCLudGxg2DkFr",
-    "name": "Radio Jiganí",
-    "sources": {
-      "streams": [
-        "https://icecast.teveo.cu/nkz3TCfR"
       ]
     },
     "languages": [
@@ -297,7 +291,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FRXh1a0fziuHn0",
+    "name": "Radio Mayabeque",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/Rsrm7P9h"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h5tiKfVXKlFAtw",
@@ -309,18 +319,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "FRXh1a0fziuHn0",
-    "name": "Radio Mayabeque",
-    "stream_urls": [
-      "https://icecast.teveo.cu/Rsrm7P9h"
     ],
     "country": "cu",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iqOztx1FjRPjR6",
@@ -332,7 +333,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w1GR2uoRZnvhlT",
@@ -344,19 +347,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vn5x1pALaKEbXy",
     "name": "Radio Rebelde",
-    "stream_urls": [
-      "https://icecast.teveo.cu/zrXXWK9F",
-      "https://icecast.teveo.cu/kHKL7tWd"
-    ],
-    "country": "cu",
+    "sources": {
+      "streams": [
+        "https://icecast.teveo.cu/zrXXWK9F",
+        "https://icecast.teveo.cu/kHKL7tWd"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sFMnvHVm81kwcy",
@@ -368,7 +376,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WIsULeHzEIVsLH",
@@ -380,7 +390,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xfRnvsrNjPWOjx",
@@ -406,25 +418,16 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "msPAua9SG5v6dE",
-    "name": "Radio Victoria",
-    "stream_urls": [
-      "https://icecast.teveo.cu/P77NJX4X",
-      "https://icecast.teveo.cu/F9tgnJVT"
     ],
     "country": "cu",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "msPAua9SG5v6dE",
     "name": "Radio Victoria",
     "sources": {
       "streams": [
+        "https://icecast.teveo.cu/F9tgnJVT",
         "https://icecast.teveo.cu/P77NJX4X"
       ]
     },
@@ -444,6 +447,8 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "cu",
+    "isGeoBlocked": false
   }
 ]

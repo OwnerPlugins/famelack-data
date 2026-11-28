@@ -1,5 +1,33 @@
 [
   {
+    "nanoid": "0ih1yXHxP5DmHz",
+    "name": "97 QFM",
+    "sources": {
+      "streams": [
+        "https://cdn-th2.livestreaming.in.th/shoutcast/8610"
+      ]
+    },
+    "languages": [
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "f8r4FkU4I4cEwI",
+    "name": "103 Like FM",
+    "sources": {
+      "streams": [
+        "https://radio10.plathong.net/7064/;stream.mp3"
+      ]
+    },
+    "languages": [
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "1d3KNVCMtqkoEZ",
     "name": "106 Family News Radio",
     "sources": {
@@ -9,18 +37,9 @@
     },
     "languages": [
       "tha"
-    ]
-  },
-  {
-    "nanoid": "0ih1yXHxP5DmHz",
-    "name": "97 QFM",
-    "stream_urls": [
-      "https://cdn-th2.livestreaming.in.th/shoutcast/8610"
     ],
     "country": "th",
-    "languages": [
-      "tha"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9F1LVzGlRbZChZ",
@@ -32,7 +51,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fgj1j6MEeS3q7E",
@@ -43,9 +64,11 @@
       ]
     },
     "languages": [
-      "tha",
-      "eng"
-    ]
+      "eng",
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tGgeP115ASbgq7",
@@ -57,19 +80,23 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "R2p6j2Gml5fJXD",
-    "name": "City Radio Pattaya 90.25 FM",
-    "stream_urls": [
-      "https://media.onair.one:8200/stream/1/"
     ],
     "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8o4vJbWlTeXKPL",
+    "name": "Chula Radio Plus 101.5 FM",
+    "sources": {
+      "streams": [
+        "https://media.curadio.chula.ac.th/live/liveradio128/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "tha",
-      "eng"
-    ]
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R2p6j2Gml5fJXD",
@@ -89,14 +116,17 @@
   {
     "nanoid": "YwnO8kodaovgm6",
     "name": "COOLfahrenheit",
-    "stream_urls": [
-      "https://coolism-web.cdn.byteark.com/;stream/1",
-      "https://coolism-web3rd.cdn.byteark.com/stream/1/"
-    ],
-    "country": "th",
+    "sources": {
+      "streams": [
+        "https://coolism-web.cdn.byteark.com/;stream/1",
+        "https://coolism-web3rd.cdn.byteark.com/stream/1/"
+      ]
+    },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x9CDprqgN0m2lZ",
@@ -108,16 +138,9 @@
     },
     "languages": [
       "tha"
-    ]
-  },
-  {
-    "nanoid": "le3uApwhXTAhkJ",
-    "name": "DPCloudev",
-    "stream_urls": [
-      "https://azuracast.saber.proxy.damp11113.xyz/listen/systest/radio.mp3"
     ],
     "country": "th",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KkX6mmoTIByBX0",
@@ -129,7 +152,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Lsb9vITqyT0X4r",
+    "name": "Flex 104.5 FM",
+    "sources": {
+      "streams": [
+        "https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HJQsjDyRBmPMt4",
@@ -141,7 +180,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vipSBiHvpqWSzw",
@@ -153,7 +194,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FdsGPW8B2hwDXK",
@@ -165,7 +208,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VjLp1NbXJPvWHA",
@@ -177,15 +222,18 @@
     },
     "languages": [
       "tha"
-    ]
-  },
-  {
-    "nanoid": "LfRGLlJFW8xa2w",
-    "name": "Mommaem Radio: Musichitz Looktung",
-    "stream_urls": [
-      "https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3"
     ],
     "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LRS2L9jbrrmJXh",
+    "name": "MCOT Chumphon 104.75 FM",
+    "sources": {
+      "streams": [
+        "https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8"
+      ]
+    },
     "languages": [
       "tha"
     ],
@@ -221,53 +269,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4seHg2lo4Nfag4",
-    "name": "Request Radio Dance",
-    "sources": {
-      "streams": [
-        "https://cast.requestradio.in.th:850//stream/3"
-      ]
-    },
-    "languages": [
-      "tha"
-    ]
-  },
-  {
-    "nanoid": "OjIF4O7MhisqL9",
-    "name": "Request Radio For Life",
-    "stream_urls": [
-      "https://cast.requestradio.in.th:830/stream/"
-    ],
-    "country": "th",
-    "languages": [
-      "tha"
-    ]
-  },
-  {
-    "nanoid": "8SVDRt5rn4HzCK",
-    "name": "Request Radio Inter",
-    "sources": {
-      "streams": [
-        "https://cast.requestradio.in.th:840//stream/3"
-      ]
-    },
-    "languages": [
-      "tha"
-    ]
-  },
-  {
-    "nanoid": "aA8sBLyJoHTmlj",
-    "name": "Talay 90.25 FM",
-    "sources": {
-      "streams": [
-        "https://stream.talay.asia/talay"
-      ]
-    },
-    "languages": [
-      "tha"
-    ]
-  },
-  {
     "nanoid": "iDx7m0Ga4XSZWT",
     "name": "Thai Lanna Radio 106.5 FM",
     "sources": {
@@ -277,18 +278,37 @@
     },
     "languages": [
       "tha"
-    ]
-  },
-  {
-    "nanoid": "bmaiEwKuBfMp0N",
-    "name": "Thai PBS",
-    "stream_urls": [
-      "https://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8"
     ],
     "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lpezO4TDatKHkK",
+    "name": "Thinking Radio 96.5 FM",
+    "sources": {
+      "streams": [
+        "https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8"
+      ]
+    },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D978qI8Y9Ps4Ky",
+    "name": "Top News",
+    "sources": {
+      "streams": [
+        "https://live.topnews.co.th/hls/topnews_a_240.m3u8"
+      ]
+    },
+    "languages": [
+      "tha"
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J93CWYjTNiGrcO",
@@ -300,7 +320,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dXzFNSoVJsKKXf",
@@ -312,7 +334,9 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TiZWzLjbcGSC2q",
@@ -324,6 +348,8 @@
     },
     "languages": [
       "tha"
-    ]
+    ],
+    "country": "th",
+    "isGeoBlocked": false
   }
 ]

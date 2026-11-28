@@ -2,15 +2,31 @@
   {
     "nanoid": "fp34BcAXOlbIfX",
     "name": "¡OPA!",
-    "stream_urls": [
-      "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/playlist.m3u8",
+        "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
     "country": "cr",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "3gZO8yQ0WOkQ8B",
+    "name": "88 Stereo",
+    "sources": {
+      "streams": [
+        "https://s1.tvdatta.com:3972/live/88stereolive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LA4o1ry7L0C9al",
@@ -57,12 +73,11 @@
   {
     "nanoid": "1LD9fRGKwL67SK",
     "name": "BestClasicosTV",
-    "stream_urls": [
-      "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
-      "https://acceso.mediosdecostarica.com:3873/live/bestclasicostvlive.m3u8",
-      "https://acceso.mediosdecostarica.com:3873/multi_live/play.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -72,87 +87,12 @@
   {
     "nanoid": "X0fe1ozGC5qVsh",
     "name": "Canal 1",
-    "stream_urls": [
-      "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9cN6rSKGfOi3ha",
-    "name": "Canal 3 KMK TV",
     "sources": {
       "streams": [
-        "https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8"
+        "https://vid.canal1cr.com:3424/multi_live/play.m3u8",
+        "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8"
       ]
     },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lhFBUBQYMx1tnO",
-    "name": "Canal 10",
-    "stream_urls": [
-      "https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "cr",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "f6C3TFfO0WUIqi",
-    "name": "Canal 11",
-    "sources": {
-      "streams": [
-        "https://d3mstgwjcwqz1y.cloudfront.net/ts:abr.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "Z3J6UkFFEng975",
-    "name": "Canal 17 TV Nosara",
-    "sources": {
-      "streams": [
-        "https://latamvdo.com:3870/hybrid/play.m3u8"
-      ]
-    },
-    "languages": [],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "O4M3Z3Jo7F6qrX",
-    "name": "Cartago Medios TV",
-    "stream_urls": [
-      "https://acceso.mediosdecostarica.com:3511/live/cartagomediostvlive.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Rbhi1IeYnyJ3gG",
-    "name": "Cedros TV",
-    "stream_urls": [
-      "https://eu1.servers10.com:8081/cedrostv/index.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "spa"
     ],
@@ -230,29 +170,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "xMyWNZNLNYysjq",
-    "name": "Enlace",
+    "nanoid": "0Bp1uWDwZ9RGmr",
+    "name": "Cristo Vision Canal 31",
     "sources": {
       "streams": [
-        "https://d2n1wzrr0aogf5.cloudfront.net/ts:abr.m3u8"
+        "https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8"
       ]
     },
     "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xMyWNZNLNYysjq",
-    "name": "Enlace",
-    "sources": {
-      "streams": [
-        "https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
       "spa"
     ],
     "country": "cr",
@@ -273,43 +198,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "WGsDfHy5YE0QGF",
-    "name": "GAMTV.cr",
+    "nanoid": "g2oDIGkwBMwsy6",
+    "name": "Extrema TV",
     "sources": {
       "streams": [
-        "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8"
+        "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8"
       ]
     },
     "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GD6GIT9MV0x6kz",
-    "name": "Garabito TV",
-    "sources": {
-      "streams": [
-        "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vPLx0tYa5CbY79",
-    "name": "Gex TV",
-    "sources": {
-      "streams": [
-        "https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
       "spa"
     ],
     "country": "cr",
@@ -361,10 +257,25 @@
   {
     "nanoid": "2TkyCEIMqFLsTQ",
     "name": "IQ Channel",
-    "stream_urls": [
-      "https://rtmp.info/iqtv/envivo/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://rtmp.info/iqtv/envivo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
-    "youtube_urls": [],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hWONN4ANlWd0XQ",
+    "name": "La Potente Radio TV",
+    "sources": {
+      "streams": [
+        "https://latamvdo.com:3626/hybrid/play.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -403,23 +314,11 @@
   {
     "nanoid": "fNzNQyxrdQA2dG",
     "name": "Multimedios Costa Rica",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/KMnZpEWrT3Q"
-    ],
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fNzNQyxrdQA2dG",
-    "name": "Multimedios Costa Rica",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/H0u-aVh715c"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/0286KDx8ZaE"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -462,7 +361,9 @@
         "https://video07.logicahost.com.br/oldieshits/oldieshits/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "spa"
+    ],
     "country": "cr",
     "isGeoBlocked": false
   },
@@ -551,12 +452,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GHvLc9YKjbjb4r",
-    "name": "Telefides",
-    "stream_urls": [
-      "https://s2.cwebtv.net:4433/telefides/telefides/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "djrpK6AnIX1OhR",
+    "name": "Tele Uno",
+    "sources": {
+      "streams": [
+        "https://5eac7b031d945.streamlock.net/TVUNO/TVUNO/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -662,12 +564,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tTy2o9iN37Hvi8",
-    "name": "Vintage Music",
-    "stream_urls": [
-      "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "Nc2Y8BrEFeOYAw",
+    "name": "Video Tour Channel",
+    "sources": {
+      "streams": [
+        "https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -689,11 +592,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tTy2o9iN37Hvi8",
-    "name": "Vintage Music",
+    "nanoid": "KTfqjR2nJysy7l",
+    "name": "VM Latino",
     "sources": {
       "streams": [
-        "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8"
+        "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lyisHWGyNS2hyW",
+    "name": "VoiceOver Radio TV",
+    "sources": {
+      "streams": [
+        "https://cloudvideo.servers10.com:8081/8198/index.m3u8"
       ]
     },
     "languages": [

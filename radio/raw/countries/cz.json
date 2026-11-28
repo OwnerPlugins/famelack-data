@@ -9,7 +9,9 @@
     },
     "languages": [
       "pus"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "33hExlkVtNSpQY",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "aze"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lLrn8IrrgGsuXP",
@@ -33,7 +37,9 @@
     },
     "languages": [
       "tuk"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fQ7rq1Qw08bxTa",
@@ -45,7 +51,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AF55NcAzjAWmGn",
@@ -57,7 +65,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "omyJb49LFhDZaN",
@@ -97,7 +107,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NBDPhGmLr3Fykr",
@@ -109,7 +121,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7I62X3sLf1JIs6",
@@ -121,7 +135,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "def3ITrvh2hBxf",
@@ -134,7 +150,9 @@
     "languages": [
       "ces",
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q8eK0q8skb0tmC",
@@ -146,7 +164,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ytnxi5CgU6SZeG",
@@ -158,7 +178,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YKAu3NAtfxPYNt",
@@ -359,25 +381,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ZqLBxE8iU07WXT",
-    "name": "ČRo Radio Prague International",
-    "sources": {
-      "streams": [
-        "https://rozhlas.stream/radio_prague_int_high.aac"
-      ]
-    },
-    "languages": [
-      "ces",
-      "deu",
-      "eng",
-      "fra",
-      "rus",
-      "spa"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "yyH3ClkLu9QsFw",
     "name": "ČRo Rádio Praha",
     "sources": {
@@ -410,9 +413,9 @@
     "name": "ČRo Radio Wave",
     "sources": {
       "streams": [
-        "https://amp1.cesnet.cz:8443/cro-radio-wave.flac",
         "https://rozhlas.stream/wave_mp3_128.mp3",
-        "https://rozhlas.stream/wave_mp3_256.mp3"
+        "https://rozhlas.stream/wave_mp3_256.mp3",
+        "https://amp1.cesnet.cz:8443/cro-radio-wave.flac"
       ]
     },
     "languages": [
@@ -508,20 +511,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "LuwDUBlFTiERDw",
-    "name": "ČRo Vysočina",
-    "sources": {
-      "streams": [
-        "https://rozhlas.stream/vysocina_high.aac"
-      ]
-    },
-    "languages": [
-      "ces"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "NKtsJ3j4KhNRPN",
     "name": "ČRo Vysočina",
     "sources": {
@@ -559,19 +548,24 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OMAr1EUlFsDa4j",
     "name": "Dance Radio",
-    "stream_urls": [
-      "https://ice.actve.net/dance-radio320.mp3",
-      "https://ice.actve.net/dance-radio128.mp3"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://ice.actve.net/dance-radio320.mp3",
+        "https://ice.actve.net/dance-radio128.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NXa0sguRUPAuZQ",
@@ -583,7 +577,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qBTfodcB4FCyBR",
@@ -595,20 +591,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QAzrBDrgFwNHOv",
     "name": "Evropa 2",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3",
-      "https://ice.actve.net/fm-evropa2-128"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac",
+        "https://ice.actve.net/fm-evropa2-128"
+      ]
+    },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WMqT9lIQG5Wglt",
@@ -621,7 +622,9 @@
     "languages": [
       "ces",
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WIQrHNAhdAFGDd",
@@ -633,7 +636,23 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l8lOISgcIilYXN",
+    "name": "Fajn Rádio",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/fajn128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KCJox63uyjqkxY",
@@ -645,18 +664,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "l8lOISgcIilYXN",
-    "name": "Fajn Rádio",
-    "stream_urls": [
-      "https://ice.abradio.cz/fajn128.mp3"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g43jjTyhVVtvm2",
@@ -668,7 +678,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QtaiKwoLB5jWd8",
@@ -680,7 +692,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IJAGOUeFV1RXaB",
@@ -693,7 +707,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EvqpXu8y9Hh2Lp",
@@ -705,7 +721,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0wGQ10lG0QgXde",
@@ -717,7 +735,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eWpC6uktlBXwUm",
@@ -729,7 +749,24 @@
     },
     "languages": [
       "por"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HSl6AWBuBNtS5Z",
+    "name": "Hitrádio Černá Hora",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/cernahora128.mp3",
+        "https://ice.abradio.cz/cernahora64.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0WTeTxbWvXpdAP",
@@ -741,7 +778,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rGKYhS8UtgBGZl",
@@ -753,18 +792,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "hOPsxlCyH8Zdrl",
-    "name": "Hitrádio City Brno",
-    "stream_urls": [
-      "https://ice.abradio.cz/magicbrno128.mp3"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hOPsxlCyH8Zdrl",
@@ -790,20 +820,24 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eXnUcUp43nl03J",
     "name": "Hitrádio Devadesátka",
-    "stream_urls": [
-      "https://ice.abradio.cz/hit90128.mp3",
-      "https://ice2.radia.cz/hit90128.aac",
-      "https://radia.cz/spa/assets/c8516a638fbaff4ae963.mp3"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://ice2.radia.cz/hit90128.aac",
+        "https://ice.abradio.cz/hit90128.mp3"
+      ]
+    },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HlI12Qe2NIrveH",
@@ -815,7 +849,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z9OIVxNtgzgc6a",
@@ -827,7 +863,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OgnkaUGcpKbYen",
@@ -839,7 +877,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XVeP1VVpDvAPsG",
@@ -851,7 +891,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EMrxlHBJ9DrR1t",
@@ -863,7 +905,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TmewxmEhvi54Zz",
@@ -876,7 +920,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xRYBDQrcgzdyVg",
@@ -888,7 +934,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ABmMRC4kiSC9jB",
@@ -900,7 +948,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6LtxmDvpy3nh43",
@@ -912,7 +962,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9wsd6nqO9W7WVF",
@@ -924,19 +976,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "HSl6AWBuBNtS5Z",
-    "name": "Hitrádio Černá Hora",
-    "stream_urls": [
-      "https://ice.abradio.cz/cernahora64.mp3",
-      "https://ice.abradio.cz/cernahora128.mp3"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3HPieNrqPs2f5I",
@@ -948,7 +990,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Mmms6yonheqUkv",
@@ -960,7 +1004,9 @@
     },
     "languages": [
       "pus"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IP2XSgf9p6ihOQ",
@@ -971,9 +1017,11 @@
       ]
     },
     "languages": [
-      "eng",
-      "ces"
-    ]
+      "ces",
+      "eng"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z6veV02v79F5ne",
@@ -985,7 +1033,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nKBgAOYuXNODeQ",
@@ -1011,7 +1061,51 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KubRiZtKK0SDN9",
+    "name": "Óčko Expres",
+    "sources": {
+      "streams": [
+        "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zMJZ3yV1TgHksm",
+    "name": "Óčko Star",
+    "sources": {
+      "streams": [
+        "https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NZufwd0v0FAmTu",
+    "name": "Óčko TV",
+    "sources": {
+      "streams": [
+        "https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Qn1WzeCi547lhG",
@@ -1023,19 +1117,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "8rYk0HuXB4zJZ0",
-    "name": "Phonk Nation Radio",
-    "sources": {
-      "streams": [
-        "https://radio.mxnticek.eu/listen/phonk/128.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8rYk0HuXB4zJZ0",
@@ -1061,7 +1145,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cujeiM2nl8O9Y4",
@@ -1073,7 +1159,23 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0KCWDIjS5i7Ics",
+    "name": "Pigy.cz - Písničky z pohádek",
+    "sources": {
+      "streams": [
+        "https://ice.actve.net/web-pg-pisnicky"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cyUqsxuhJsJE5d",
@@ -1085,7 +1187,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cmE5gEsYuRQ1j6",
@@ -1111,7 +1215,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uzoboxxMhOExt0",
@@ -1123,18 +1229,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "Y6Uae4W0EjUdp4",
-    "name": "Radia.cz - Relax Fire",
-    "stream_urls": [
-      "https://ice2.radia.cz/relax-fire64.aac"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y6Uae4W0EjUdp4",
@@ -1160,7 +1257,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1WjIwhLrtxl5oK",
@@ -1172,31 +1271,25 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "amHwRpuXUSw8TU",
     "name": "Radio 1",
-    "stream_urls": [
-      "https://icecast6.play.cz/radio1-128.mp3",
-      "https://icecast2.play.cz/radio1.mp3",
-      "https://icecast2.play.cz/radio1-64.mp3"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://icecast6.play.cz/radio1-128.mp3",
+        "https://icecast2.play.cz/radio1-64.mp3",
+        "https://icecast2.play.cz/radio1.mp3"
+      ]
+    },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "udR326HKCxnMyN",
-    "name": "Radio 4U",
-    "stream_urls": [
-      "https://mpc1.mediacp.eu:8342/stream"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dgsBpGqMdr5qWg",
@@ -1208,7 +1301,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7XWkvjJxZAzCuL",
@@ -1295,7 +1390,38 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e2jPrTlSQPlhwg",
+    "name": "Radio Čas",
+    "sources": {
+      "streams": [
+        "https://icecast6.play.cz/casradio128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mY7XCmRIm0Tgdh",
+    "name": "Radio Čas Rock",
+    "sources": {
+      "streams": [
+        "https://icecast9.play.cz/casrock192.mp3",
+        "https://icecast6.play.cz/casrock128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gl3A3EGlCdBBN6",
@@ -1308,18 +1434,23 @@
     "languages": [
       "ces",
       "eng"
-    ]
-  },
-  {
-    "nanoid": "IZNsjmVXvxsFh9",
-    "name": "Radio Dechovka",
-    "stream_urls": [
-      "https://icecast5.play.cz/dechovka128.mp3"
     ],
     "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sblrGtZv4m3y2u",
+    "name": "Rádio Diana – Retro Club",
+    "sources": {
+      "streams": [
+        "https://westradio.cz/radio/8000/radio.mp3"
+      ]
+    },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F7y7dgKaWAHvYQ",
@@ -1331,7 +1462,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3U0OAfDmw2X2WX",
@@ -1343,7 +1476,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nM0JQYqB1uVOww",
@@ -1355,21 +1490,53 @@
     },
     "languages": [
       "sqi"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NpKnYf6l8RCovL",
     "name": "Radio Farda",
     "sources": {
       "streams": [
-        "https://n01.radiojar.com/cp13r2cpn3quv",
         "https://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21",
+        "https://n01.radiojar.com/cp13r2cpn3quv",
         "https://stream.radiojar.com/cp13r2cpn3quv"
       ]
     },
     "languages": [
       "fas"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SDbYNqCtlRvjLB",
+    "name": "Rádio Folk",
+    "sources": {
+      "streams": [
+        "https://ice2.abradio.cz/folk64a.aac"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CfKZZTnXpTJ3Q9",
+    "name": "Rádio Fonlord",
+    "sources": {
+      "streams": [
+        "https://a5.asurahosting.com:6530/radio.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DDlCEO0SwcRteg",
@@ -1381,7 +1548,9 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7n2ZMGemw0jVoy",
@@ -1393,7 +1562,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tyvxTvW2DtqAW1",
@@ -1405,7 +1576,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mwsRIFhGbabjvD",
@@ -1417,32 +1590,82 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "A8s1jjUuxYqBJN",
-    "name": "Radio Impuls",
+    "nanoid": "P8CVoeb0ZmzkSt",
+    "name": "Rádio Humor",
     "sources": {
       "streams": [
-        "https://icecast5.play.cz/impuls128.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac"
       ]
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d0fbBj3x6u3ZUk",
+    "name": "Rádio Jih",
+    "sources": {
+      "streams": [
+        "https://icecast6.play.cz/jih32.mp3",
+        "https://icecast6.play.cz/jih128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hwJ40k7YVAy0fU",
+    "name": "Rádio Jih Cimbálka",
+    "sources": {
+      "streams": [
+        "https://icecast6.play.cz/jihcimbalka128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dVUihU0rmuzRHX",
     "name": "Radio Kiss",
-    "stream_urls": [
-      "https://icecast1.play.cz/kissdelta128.mp3",
-      "https://icecast4.play.cz/kiss128.mp3",
-      "https://icecast8.play.cz/kisshady128.mp3"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://icecast1.play.cz/kissdelta128.mp3",
+        "https://icecast8.play.cz/kisshady128.mp3",
+        "https://icecast4.play.cz/kiss128.mp3"
+      ]
+    },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nmdMv9osFq9bCw",
+    "name": "Rádio Koleda",
+    "sources": {
+      "streams": [
+        "https://ice3.radia.cz/koleda_64.aac"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pIl01PiYx2jMvx",
@@ -1455,7 +1678,37 @@
     "languages": [
       "rus",
       "ukr"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D55h4uLNU2PxmP",
+    "name": "Rádio MB",
+    "sources": {
+      "streams": [
+        "https://icecast3.play.cz/radiomb.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5qA6odHTFJRfXn",
+    "name": "Rádio Nostalgie",
+    "sources": {
+      "streams": [
+        "https://icecast3.play.cz/radio-nostalgie128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SscDbERNAYri5Y",
@@ -1467,7 +1720,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cVoyLkdicPaWX4",
@@ -1479,33 +1734,73 @@
     },
     "languages": [
       "uzb"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5qJxfnwQ7BlJ1j",
+    "name": "Rádio Pohádka",
+    "sources": {
+      "streams": [
+        "https://ice3.abradio.cz/pohadka128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LGl7yg4Nvwk3u6",
+    "name": "Rádio Povídka",
+    "sources": {
+      "streams": [
+        "https://ice3.abradio.cz/povidka128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ulHbdzmz1raY72",
     "name": "Radio Prague International",
-    "stream_urls": [
-      "https://rozhlas.stream/cro7_mp3_128.mp3",
-      "https://rozhlas.stream/radio_prague_int_high.aac",
-      "https://icecast2.play.cz/cro7-128.mp3"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://rozhlas.stream/radio_prague_int_high.aac",
+        "https://rozhlas.stream/cro7_mp3_128.mp3",
+        "https://icecast2.play.cz/cro7-128.mp3"
+      ]
+    },
     "languages": [
+      "ces",
+      "deu",
       "eng",
       "fra",
-      "ces"
-    ]
+      "rus",
+      "spa"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9Fm4EDZRBTqgYL",
     "name": "Radio Proglas",
-    "stream_urls": [
-      "https://icecast2.play.cz/proglas128"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://icecast1.play.cz/proglas96aac",
+        "https://icecast2.play.cz/proglas128"
+      ]
+    },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mn4Blq4f4V2WMv",
@@ -1517,323 +1812,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "5neTslmpXU3FFI",
-    "name": "Radio Punctum",
-    "stream_urls": [
-      "https://radiopunctum.cz:8001/radio"
     ],
     "country": "cz",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "enfEW1VBlW4C2t",
-    "name": "Radio Slobodna Evropa",
-    "stream_urls": [
-      "https://n08.radiojar.com/bugesa4nn3quv"
-    ],
-    "country": "cz",
-    "languages": [
-      "bos"
-    ]
-  },
-  {
-    "nanoid": "e2jPrTlSQPlhwg",
-    "name": "Radio Čas",
-    "stream_urls": [
-      "https://icecast6.play.cz/casradio128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "mY7XCmRIm0Tgdh",
-    "name": "Radio Čas Rock",
-    "stream_urls": [
-      "https://icecast6.play.cz/casrock128.mp3",
-      "https://icecast9.play.cz/casrock192.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "ZAphbP5tq8OzXw",
-    "name": "Rock Max",
-    "stream_urls": [
-      "https://ice.abradio.cz/rockmax256.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "XYdu4p2GONtuVc",
-    "name": "Rock Radio",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_128.mp3",
-      "https://ice.abradio.cz/rockradio128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "qUZppytmxeJnZX",
-    "name": "Rock Rádio Šumava",
-    "stream_urls": [
-      "https://ice.abradio.cz/sumava128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "QCUVRv6fjIy36g",
-    "name": "Rock Rádio – CZ Rock",
-    "stream_urls": [
-      "https://ice2.radia.cz/rockzabava128.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "YRkxEheEc8Yyb1",
-    "name": "Rock Rádio – Rocková zábava",
-    "stream_urls": [
-      "https://ice.abradio.cz/rockzabava128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "bpIqJdYK2hfdLP",
-    "name": "RockZone 105.9",
-    "stream_urls": [
-      "https://icecast5.play.cz/rockzone128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "5fvvYKgcfNQz7K",
-    "name": "Rádio Beat",
-    "stream_urls": [
-      "https://icecast1.play.cz/beat64.mp3",
-      "https://icecast2.play.cz/radiobeat128.mp3",
-      "https://icecast2.play.cz/beat128aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "GheUoLEPQNZilv",
-    "name": "Rádio Blaník",
-    "stream_urls": [
-      "https://ice.abradio.cz/blanikcz128.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK_128.mp3",
-      "https://ice.abradio.cz/blanikfm128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "5V6YhBRviynFQ4",
-    "name": "Rádio Blaník Morava",
-    "stream_urls": [
-      "https://ice.abradio.cz/blanikmorava128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "EHPZR4Gbj0b8sS",
-    "name": "Rádio Blaník Oldies",
-    "stream_urls": [
-      "https://ice.radia.cz/oldiesradio128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "sblrGtZv4m3y2u",
-    "name": "Rádio Diana – Retro Club",
-    "stream_urls": [
-      "https://westradio.cz/radio/8000/radio.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "SDbYNqCtlRvjLB",
-    "name": "Rádio Folk",
-    "stream_urls": [
-      "https://ice2.abradio.cz/folk64a.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "CfKZZTnXpTJ3Q9",
-    "name": "Rádio Fonlord",
-    "stream_urls": [
-      "https://a5.asurahosting.com:6530/radio.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "P8CVoeb0ZmzkSt",
-    "name": "Rádio Humor",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "WM2Sx91ckH1T70",
-    "name": "Rádio Impuls",
-    "stream_urls": [
-      "https://icecast1.play.cz/impuls128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "d0fbBj3x6u3ZUk",
-    "name": "Rádio Jih",
-    "stream_urls": [
-      "https://icecast6.play.cz/jih32.mp3",
-      "https://icecast6.play.cz/jih128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "hwJ40k7YVAy0fU",
-    "name": "Rádio Jih Cimbálka",
-    "stream_urls": [
-      "https://icecast6.play.cz/jihcimbalka128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "nmdMv9osFq9bCw",
-    "name": "Rádio Koleda",
-    "stream_urls": [
-      "https://ice3.radia.cz/koleda_64.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "D55h4uLNU2PxmP",
-    "name": "Rádio MB",
-    "stream_urls": [
-      "https://icecast3.play.cz/radiomb.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "o56ByLQW3kGMpk",
-    "name": "Rádio Music CZ",
-    "stream_urls": [
-      "https://mpc1.mediacp.eu:8410/stream"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "5qA6odHTFJRfXn",
-    "name": "Rádio Nostalgie",
-    "stream_urls": [
-      "https://icecast3.play.cz/radio-nostalgie128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "8lEvkQcf3oS0rB",
-    "name": "Rádio O 106",
-    "stream_urls": [
-      "https://www.radioking.com/play/o106"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "5qJxfnwQ7BlJ1j",
-    "name": "Rádio Pohádka",
-    "stream_urls": [
-      "https://ice3.abradio.cz/pohadka128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "LGl7yg4Nvwk3u6",
-    "name": "Rádio Povídka",
-    "stream_urls": [
-      "https://ice3.abradio.cz/povidka128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wrwKOjt8khbz9I",
@@ -1859,7 +1840,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y092PJAm8VTgON",
@@ -1872,7 +1855,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fe7MCdTugFKVLG",
@@ -1884,7 +1869,137 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "enfEW1VBlW4C2t",
+    "name": "Radio Slobodna Evropa",
+    "sources": {
+      "streams": [
+        "https://n08.radiojar.com/bugesa4nn3quv"
+      ]
+    },
+    "languages": [
+      "bos"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bEcOwXIFX5SKeB",
+    "name": "Rádio Xaver",
+    "sources": {
+      "streams": [
+        "https://icecast6.play.cz/radio-xaver.aac"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UbScgshvD0nmRS",
+    "name": "Retro Music Television",
+    "sources": {
+      "streams": [
+        "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ces",
+      "eng"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ll6Ty9VWDvdUr8",
+    "name": "Retro Music TV",
+    "sources": {
+      "streams": [
+        "https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZAphbP5tq8OzXw",
+    "name": "Rock Max",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/rockmax256.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XYdu4p2GONtuVc",
+    "name": "Rock Radio",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/rockradio128.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QCUVRv6fjIy36g",
+    "name": "Rock Rádio – CZ Rock",
+    "sources": {
+      "streams": [
+        "https://ice2.radia.cz/rockzabava128.aac"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YRkxEheEc8Yyb1",
+    "name": "Rock Rádio – Rocková zábava",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/rockzabava128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qUZppytmxeJnZX",
+    "name": "Rock Rádio Šumava",
+    "sources": {
+      "streams": [
+        "https://ice.abradio.cz/sumava128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LRRqdEIASzpJOO",
@@ -1896,7 +2011,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6eTUWQaSGAH3kd",
@@ -1908,7 +2025,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mymvAOYGx0mPtR",
@@ -1920,7 +2039,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XioBAupqEyFgB0",
@@ -1932,43 +2053,67 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "YPNr9Cnpj3Amgm",
-    "name": "Stanice Hvězda",
-    "stream_urls": [
-      "https://fire.doscast.com:8038/stream"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "AcvMfMOFeEqh7B",
-    "name": "United Czech Chillers",
+    "nanoid": "fRQKSwX4LU6FE2",
+    "name": "Svobodné Rádio",
     "sources": {
       "streams": [
-        "https://chill.mfnet.cz/radio/8000/radio192.mp3"
+        "https://svobodneradio.radioca.st/stream"
       ]
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W1pCboQfDyCW5p",
+    "name": "Televize JČ1",
+    "sources": {
+      "streams": [
+        "https://stream.jc1.cz/hls/jc1.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A9NZaVoOCZUAbT",
+    "name": "Underground Radio",
+    "sources": {
+      "streams": [
+        "https://icecast2.play.cz/Underground128.mp3"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q4wKobqp6DIGAs",
     "name": "We House Radio",
-    "stream_urls": [
-      "https://stream.wehouseradio.com/stream/2/",
-      "https://stream.wehouseradio.com/stream/1/",
-      "https://stream.wehouseradio.com/stream/3/"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://stream.wehouseradio.com/stream/1",
+        "https://stream.wehouseradio.com/stream/2",
+        "https://stream.wehouseradio.com/stream/3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "71ZTqkqKLZTlql",
@@ -1980,7 +2125,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4vnVEGVWMUywJz",
@@ -1992,7 +2139,26 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fp6WVsgg8aNyMa",
+    "name": "Youradio Československé hity",
+    "sources": {
+      "streams": [
+        "https://ice.actve.net/web-80",
+        "https://ice.actve.net/web-e2-csweb",
+        "https://ice.actve.net/web-f1-legendy"
+      ]
+    },
+    "languages": [
+      "ces",
+      "slk"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "111qYr1nnltaED",
@@ -2004,21 +2170,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "Fp6WVsgg8aNyMa",
-    "name": "Youradio Československé hity",
-    "stream_urls": [
-      "https://ice.actve.net/web-e2-csweb",
-      "https://ice.actve.net/web-f1-legendy",
-      "https://ice.actve.net/web-80"
     ],
     "country": "cz",
-    "languages": [
-      "ces",
-      "slk"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zi6BghFnF5XgFj",
@@ -2030,7 +2184,9 @@
     },
     "languages": [
       "ces"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mSg6b59oZic1kg",
@@ -2043,304 +2199,9 @@
     },
     "languages": [
       "ces"
-    ]
-  },
-  {
-    "nanoid": "dXKecoFlDDJ9mH",
-    "name": "Čas Rock Natvrdo",
-    "stream_urls": [
-      "https://stream.sepia.sk:8000/rnt128.mp3"
     ],
     "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "QYGeSM0sUi1jaC",
-    "name": "Český Impuls",
-    "stream_urls": [
-      "https://icecast6.play.cz/cesky-impuls.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "LQ49CS3yG61Ihj",
-    "name": "ČRo Brno",
-    "stream_urls": [
-      "https://rozhlas.stream/brno_high.aac",
-      "https://rozhlas.stream/brno.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "9D9gZTolvSfV3H",
-    "name": "ČRo D-dur",
-    "stream_urls": [
-      "https://amp1.cesnet.cz:8443/cro-d-dur.flac",
-      "https://rozhlas.stream/ddur_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "9hSPMJ0VJU5uNM",
-    "name": "ČRo Dvojka",
-    "stream_urls": [
-      "https://rozhlas.stream/dvojka_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "pDcjz3ifhQGckf",
-    "name": "ČRo Hradec Králové",
-    "stream_urls": [
-      "https://rozhlas.stream/hradec_kralove_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "Lz2IPMhn5w2c4K",
-    "name": "ČRo Jazz",
-    "stream_urls": [
-      "https://rozhlas.stream/jazz_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "1kXxw4mbET5UEE",
-    "name": "ČRo Karlovy Vary",
-    "stream_urls": [
-      "https://rozhlas.stream/karlovy_vary_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "a2RUKEqOb5hayV",
-    "name": "ČRo Liberec",
-    "stream_urls": [
-      "https://rozhlas.stream/liberec_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "Z9rX60A0ug0n1w",
-    "name": "ČRo Ostrava",
-    "stream_urls": [
-      "https://rozhlas.stream/ostrava_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "7lzBZt745ev5at",
-    "name": "ČRo Pardubice",
-    "stream_urls": [
-      "https://rozhlas.stream/pardubice_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "TGCDQZOWi5a0m2",
-    "name": "ČRo Plus",
-    "stream_urls": [
-      "https://rozhlas.stream/plus_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "vCQWkEgC3z4zAU",
-    "name": "ČRo Plzeň",
-    "stream_urls": [
-      "https://rozhlas.stream/plzen_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "ZqLBxE8iU07WXT",
-    "name": "ČRo Radio Prague International",
-    "stream_urls": [
-      "https://rozhlas.stream/radio_prague_int_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "eng",
-      "deu",
-      "fra",
-      "spa",
-      "rus",
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "uGDezu56JkZIUW",
-    "name": "ČRo Radio Ukrajina",
-    "stream_urls": [
-      "https://rozhlasstream.eu/ur1.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ukr"
-    ]
-  },
-  {
-    "nanoid": "e2dg83A6eXxFhq",
-    "name": "ČRo Radio Wave",
-    "stream_urls": [
-      "https://amp1.cesnet.cz:8443/cro-radio-wave.flac",
-      "https://rozhlas.stream/wave_mp3_128.mp3",
-      "https://rozhlas.stream/wave_mp3_256.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "XkIU3MPhGQuzGY",
-    "name": "ČRo Radiožurnál",
-    "stream_urls": [
-      "https://rozhlas.stream/radiozurnal_aac_128.aac",
-      "https://icecast8.play.cz/cro1-128.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "DcliChdnKxTTrN",
-    "name": "ČRo Radiožurnál Sport",
-    "stream_urls": [
-      "https://rozhlas.stream/radiozurnal_sport_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "I8jimN7JtkTDsM",
-    "name": "ČRo Radiožurnál Sport AdHoc 1",
-    "stream_urls": [
-      "https://rozhlas.stream/radiozurnal_sport_adhoc_1_high.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "Duz6orJnQOwXOm",
-    "name": "ČRo Radiožurnál Sport AdHoc 2",
-    "stream_urls": [
-      "https://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "BwgimflrslsvAo",
-    "name": "ČRo Sever",
-    "stream_urls": [
-      "https://rozhlas.stream/sever_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "AtJVb5IBwTMXfY",
-    "name": "ČRo Vltava",
-    "stream_urls": [
-      "https://rozhlas.stream/vltava_high.aac",
-      "https://amp.cesnet.cz:8443/cro3.flac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "LuwDUBlFTiERDw",
-    "name": "ČRo Vysočina",
-    "stream_urls": [
-      "https://rozhlas.stream/vysocina_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "NKtsJ3j4KhNRPN",
-    "name": "ČRo Vysočina",
-    "stream_urls": [
-      "https://rozhlas.stream/vysocina_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "Rv1x3HG9BS2X07",
-    "name": "ČRo Zlín",
-    "stream_urls": [
-      "https://rozhlas.stream/zlin_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
-  },
-  {
-    "nanoid": "j5DCIUndS05Cbn",
-    "name": "ČRo České Budějovice",
-    "stream_urls": [
-      "https://rozhlas.stream/ceske_budejovice_high.aac"
-    ],
-    "country": "cz",
-    "languages": [
-      "ces"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iQm4pXyPuaPZ3b",
@@ -2352,7 +2213,9 @@
     },
     "languages": [
       "kir"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CmI89tldZWWa9h",
@@ -2364,33 +2227,41 @@
     },
     "languages": [
       "kaz"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z0en9nqfJJYyTg",
     "name": "Крым.Реалии",
-    "stream_urls": [
-      "https://stream.radiojar.com/wm9sntcpn3quv"
-    ],
-    "country": "cz",
+    "sources": {
+      "streams": [
+        "https://stream.radiojar.com/wm9sntcpn3quv",
+        "https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8"
+      ]
+    },
     "languages": [
       "rus",
       "ukr"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ebb7UzfZ2UAnQV",
     "name": "Радио Свобода",
     "sources": {
       "streams": [
+        "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
         "https://n01.radiojar.com/hcrb063nn3quv",
-        "https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04",
-        "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8"
+        "https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04"
       ]
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O8l3a5jJLGQ8wI",
@@ -2402,7 +2273,9 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1x6pa7omCikvK4",
@@ -2414,18 +2287,9 @@
     },
     "languages": [
       "tgk"
-    ]
-  },
-  {
-    "nanoid": "0uYniFneizDwYZ",
-    "name": "Радыё Свабода",
-    "stream_urls": [
-      "https://n0b.radiojar.com/zv9u3eapn3quv"
     ],
     "country": "cz",
-    "languages": [
-      "bel"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t5dDB30Yx2011m",
@@ -2437,7 +2301,9 @@
     },
     "languages": [
       "ukr"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0uYniFneizDwYZ",
@@ -2463,6 +2329,8 @@
     },
     "languages": [
       "kat"
-    ]
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
   }
 ]

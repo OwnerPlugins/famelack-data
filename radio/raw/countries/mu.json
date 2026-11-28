@@ -1,5 +1,49 @@
 [
   {
+    "nanoid": "oOLRMY7KA7DrJc",
+    "name": "Kool FM",
+    "sources": {
+      "streams": [
+        "https://radio.mbconline.xyz/hls/koolfm.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xvwolnNBDz00sY",
+    "name": "Radio Maurice",
+    "sources": {
+      "streams": [
+        "https://radio.mbconline.xyz/hls/radiomaurice.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eDunkUmUnZAuns",
+    "name": "Radio Mauritius",
+    "sources": {
+      "streams": [
+        "https://radio.mbconline.xyz/hls/radiomauritus.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "hin"
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ACFTeuALrrjNnx",
     "name": "Radio Plus",
     "sources": {
@@ -10,7 +54,9 @@
     "languages": [
       "eng",
       "fra"
-    ]
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "29hDTUNbR2PbOo",
@@ -23,7 +69,9 @@
     "languages": [
       "eng",
       "fra"
-    ]
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yisZP0oSa3m8iu",
@@ -34,9 +82,26 @@
       ]
     },
     "languages": [
-      "hin",
-      "eng"
-    ]
+      "eng",
+      "hin"
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FpUS77yHCrIlbP",
+    "name": "Taal FM",
+    "sources": {
+      "streams": [
+        "https://radio.mbconline.xyz/hls/tallfm.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "hin"
+    ],
+    "country": "mu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "24FMaZmbS7jUWd",
@@ -48,17 +113,8 @@
     },
     "languages": [
       "tam"
-    ]
-  },
-  {
-    "nanoid": "Bu1pfwEg1wv7w2",
-    "name": "Top FM",
-    "stream_urls": [
-      "https://s1.radioforge.com:4433/topfmlive/stream"
     ],
     "country": "mu",
-    "languages": [
-      "fra"
-    ]
+    "isGeoBlocked": false
   }
 ]

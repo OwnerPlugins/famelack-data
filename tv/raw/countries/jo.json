@@ -30,10 +30,12 @@
   {
     "nanoid": "pmWQ07XSqyy8GG",
     "name": "Amman TV",
-    "stream_urls": [
-      "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
+        "https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -155,35 +157,9 @@
   {
     "nanoid": "6UZczrfKhh4IaQ",
     "name": "Roya News",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/NJkzvC5mCOw"
-    ],
-    "languages": [
-      "ara"
-    ],
-    "country": "jo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EgkvX9kJOJxMoC",
-    "name": "Roya TV",
-    "stream_urls": [
-      "https://royatv-live.daioncdn.net/royatv/royatv.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ara"
-    ],
-    "country": "jo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EgkvX9kJOJxMoC",
-    "name": "Roya TV",
     "sources": {
-      "streams": [
-        "https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8"
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/A1cZxijueg4"
       ]
     },
     "languages": [

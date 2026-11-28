@@ -8,7 +8,7 @@
       ]
     },
     "languages": [
-      "cze"
+      "ces"
     ],
     "country": "cz",
     "isGeoBlocked": false
@@ -42,11 +42,44 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0CtFck8EDsu0ca",
+    "nanoid": "2Gi4riOGPwTn6u",
     "name": "Current Time TV",
-    "stream_urls": [
-      "https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8",
-      "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
+    "sources": {
+      "streams": [
+        "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
+        "https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dbyEgy08JOPZdU",
+    "name": "DVTV Extra",
+    "sources": {
+      "streams": [
+        "https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sGGYcG95nzGgeJ",
+    "name": "Elektrika TV",
+    "sources": {
+      "streams": [
+        "https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
     ],
     "country": "cz",
     "isGeoBlocked": false
@@ -59,19 +92,6 @@
         "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8"
       ]
     },
-    "languages": [
-      "rus"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "sGGYcG95nzGgeJ",
-    "name": "Elektrika TV",
-    "stream_urls": [
-      "https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "ces"
     ],
@@ -115,7 +135,7 @@
       ]
     },
     "languages": [
-      "cze"
+      "ces"
     ],
     "country": "cz",
     "isGeoBlocked": false
@@ -137,9 +157,14 @@
   {
     "nanoid": "RMA5KISMMWs8DS",
     "name": "Ocko",
-    "stream_urls": [
-      "https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8",
-      "https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8",
+        "https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
     ],
     "country": "cz",
     "isGeoBlocked": false
@@ -187,12 +212,13 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "4C6iazzYfwNNzj",
-    "name": "OIK TV",
-    "stream_urls": [
-      "https://streamer05.low-latency.cz/oiktv/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "geKYhI9N7BzbUB",
+    "name": "Ocko Star",
+    "sources": {
+      "streams": [
+        "https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ces"
     ],
@@ -216,11 +242,12 @@
   {
     "nanoid": "TJaXKOg9obT2nw",
     "name": "Polar TV",
-    "stream_urls": [
-      "https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8",
-      "https://stream.polar.cz/polar/polarlive-1/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.polar.cz/polar/polarlive-1/playlist.m3u8",
+        "https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ces"
     ],
@@ -236,34 +263,6 @@
         "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
       ]
     },
-    "languages": [
-      "ces"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Xo18ZDfnL00kD5",
-    "name": "Sporty TV",
-    "sources": {
-      "streams": [
-        "https://dash2.antik.sk/live/sporty_tv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ces"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2MBpmC0kG7TZ8G",
-    "name": "Retro Music TV",
-    "stream_urls": [
-      "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
-      "https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "ces"
     ],

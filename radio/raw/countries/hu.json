@@ -2,32 +2,17 @@
   {
     "nanoid": "HudWTosenYehq5",
     "name": "103.9 Rock FM",
-    "stream_urls": [
-      "https://stream.rockradio.hu/",
-      "https://icast.connectmedia.hu/5301/live.mp3/"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5301/live.mp3",
+        "https://stream.rockradio.hu/"
+      ]
+    },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "mYkOcAAwVBAPGP",
-    "name": "A ROCK 103.9 FM",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5301/live.mp3"
     ],
     "country": "hu",
-    "languages": []
-  },
-  {
-    "nanoid": "cFHTTFfIPBukwZ",
-    "name": "Argentine Tango Radio",
-    "stream_urls": [
-      "https://ais-edge94-nyc04.cdnstream.com/2202_128.mp3"
-    ],
-    "country": "hu",
-    "languages": []
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dCqM3HTFM9uXt7",
@@ -51,7 +36,9 @@
         "https://ais-edge94-nyc04.cdnstream.com/2202_128.mp3"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "hu",
     "isGeoBlocked": false
   },
@@ -65,7 +52,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UmQkVWmMLTviAC",
@@ -77,23 +66,26 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Iyz5WYJguHIheg",
     "name": "BDPST ROCK",
-    "stream_urls": [
-      "https://s2.audiostream.hu/bdpstrock_FLAC",
-      "https://bdpstrock.hu/live_320.mp3",
-      "https://bdpstrock.hu/live_HiFi.mp3",
-      "https://bdpstrock.hu/live.mp3",
-      "https://bdpstrock.hu/live_128.mp3"
+    "sources": {
+      "streams": [
+        "https://bdpstrock.hu/live_320.mp3",
+        "https://s2.audiostream.hu/bdpstrock_FLAC",
+        "https://bdpstrock.hu/live.mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "hun"
     ],
     "country": "hu",
-    "languages": [
-      "hun",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uCra4J2ybJWDB4",
@@ -105,19 +97,24 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IwyyxcU4DGXLSm",
     "name": "Best FM Eger",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5116/live.mp3/;",
-      "https://icast.connectmedia.hu/5116/live.mp3"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5116/live.mp3",
+        "https://icast.connectmedia.hu/5116/live.mp3/;"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lgwl7p1RtWzftP",
@@ -129,7 +126,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gXhbsyofRx3EDe",
@@ -141,7 +140,23 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F32cIlSVBBNWIK",
+    "name": "Best FM Székesfehérvár",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5113/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oWrrQ5y7U4a6vK",
@@ -153,18 +168,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "F32cIlSVBBNWIK",
-    "name": "Best FM Székesfehérvár",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5113/live.mp3"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vTyC7IU9mPsfHS",
@@ -176,7 +182,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lYW5lG0VcmiQk4",
@@ -184,12 +192,15 @@
     "sources": {
       "streams": [
         "https://admin.biasradio.com/listen/bias_radio/live",
-        "https://admin.biasradio.com/radio/8000/flac"
+        "https://admin.biasradio.com/listen/bias_radio/mobile",
+        "https://admin.biasradio.com/listen/bias_radio/flac"
       ]
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VlGnMSsZbjMPru",
@@ -201,7 +212,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IGIv0mGf5c2KJV",
@@ -213,9 +226,11 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z15tuYKqZV2Z3v",
@@ -226,9 +241,11 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FWjdOTrd1Mo05U",
@@ -240,7 +257,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rzDbush7b85i5Z",
@@ -252,19 +271,38 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KqC8s0qnvR7BA5",
     "name": "Cool FM",
-    "stream_urls": [
-      "https://mediagw.e-tiger.net/stream/coolfm",
-      "https://mediagw.e-tiger.net/stream/cfmhq"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://mediagw.e-tiger.net/stream/cfmhq",
+        "https://mediagw.e-tiger.net/stream/coolfm"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Zvx3GGf5l3zaTx",
+    "name": "Cool FM 90's",
+    "sources": {
+      "streams": [
+        "https://mediagw.e-tiger.net/stream/zc05"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "alqesKFVthREM9",
@@ -276,7 +314,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AG21yEsHrSw8sF",
@@ -288,18 +328,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "Zvx3GGf5l3zaTx",
-    "name": "Cool FM 90's",
-    "stream_urls": [
-      "https://mediagw.e-tiger.net/stream/zc05"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FSQejsmAjDEHjx",
@@ -311,7 +342,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n0g9KdfNizyUyU",
@@ -323,7 +356,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NdRShzodHGcixn",
@@ -335,7 +370,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U1gZ7OGT2WvSXX",
@@ -347,7 +384,23 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FpV3j6SFkOdi0d",
+    "name": "Cool FM Dance 90s",
+    "sources": {
+      "streams": [
+        "https://mediagw.e-tiger.net/stream/zc06"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8v9tc7GgYrznyF",
@@ -359,18 +412,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "FpV3j6SFkOdi0d",
-    "name": "Cool FM Dance 90s",
-    "stream_urls": [
-      "https://mediagw.e-tiger.net/stream/zc06"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J7VIIXQtVgXVy4",
@@ -382,7 +426,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zlgQEXUur2q78I",
@@ -394,7 +440,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XYzfEn0kIcR9gG",
@@ -406,7 +454,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YsfimfEtONyjUO",
@@ -418,7 +468,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Oo8J4wnjoz2hms",
@@ -430,7 +482,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oIopnZ6xrRKkyY",
@@ -442,7 +496,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pyn03nfZiivwUP",
@@ -454,7 +510,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GXQarIhBS9CIPz",
@@ -466,7 +524,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yVS6NqGOFlPnGa",
@@ -478,7 +538,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nyIZy4pEjWeJFK",
@@ -490,7 +552,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7R26dD40iQaDR9",
@@ -502,7 +566,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UHISbzYQtDZBDx",
@@ -514,7 +580,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FB3cuc5rD7nXnj",
@@ -526,7 +594,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i8vSGcJbTUbytn",
@@ -538,7 +608,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cPIOxXWOu3JS2g",
@@ -550,7 +622,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C685sG64JFoHJO",
@@ -562,7 +636,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "niJRFUlAwUq1ur",
@@ -574,7 +650,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PzdqyCKolNje44",
@@ -586,7 +664,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FQdPNV0elXjyVd",
@@ -598,7 +678,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mEqlxfJGEirIGl",
@@ -610,7 +692,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Yp7NxGauxqMrwj",
@@ -621,22 +705,28 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i3GV9ZUiFd2DqI",
     "name": "Dance Wave!",
-    "stream_urls": [
-      "https://dancewave.online/dance.flac.ogg",
-      "https://dancewave.online/station/dance-wave-ogg",
-      "https://dancewave.online/dance.flac.ogg"
+    "sources": {
+      "streams": [
+        "https://dancewave.online/station/dance-wave-ogg",
+        "https://dancewave.online/dance.aac",
+        "https://dancewave.online/dance.flac.ogg"
+      ]
+    },
+    "languages": [
+      "eng",
+      "hun"
     ],
     "country": "hu",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jBVhYYsPLXvlZ7",
@@ -663,22 +753,25 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Sli5b6f5rHlvpN",
     "name": "Danubius Rádió",
-    "stream_urls": [
-      "https://stream.danubiusradio.hu/danubius_HiFi",
-      "https://danubiusradio.hu/live.mp3",
-      "https://stream.danubiusradio.hu/danubius_320k",
-      "https://stream.danubiusradio.hu/danubius_128k",
-      "https://stream.danubiusradio.hu/danubius_192k"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://stream.danubiusradio.hu/danubius_320k",
+        "https://stream.danubiusradio.hu/danubius_192k",
+        "https://stream.danubiusradio.hu/danubius_128k"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KFBiNIdhWikQvT",
@@ -690,7 +783,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jQ8uQiyHysetkz",
@@ -703,19 +798,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "HUnOElkmmCEwS4",
-    "name": "Duna World Rádió",
-    "sources": {
-      "streams": [
-        "https://mr-stream.connectmedia.hu/4761/dwr.mp3"
-      ]
-    },
-    "languages": [
-      "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yssvNpelyvDlDi",
@@ -741,7 +826,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aAOB2v3FPxNhhf",
@@ -753,18 +840,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "2HenIWKzAONYoh",
-    "name": "Győr+ Rádió",
-    "stream_urls": [
-      "https://stream.42netmedia.com:8443/sc_gyor1"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JbJN7l7ghVL4KX",
@@ -776,7 +854,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "05tjoYvAYW8QMc",
@@ -789,7 +869,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6mqUu9wsoPoY0W",
@@ -801,7 +883,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yqLxOoaJ61saNZ",
@@ -813,7 +897,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vUMtos6TVSRhII",
@@ -825,7 +911,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WxMZyNT16pxr3s",
@@ -837,7 +925,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t5ZFwpBaQ89euF",
@@ -849,7 +939,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HUjtjfNjfKQRw6",
@@ -861,7 +953,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1l7aYu7nneZoSc",
@@ -873,7 +967,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GBUI0vCbZjxjhd",
@@ -885,7 +981,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aincwnziVR1cxH",
@@ -897,7 +995,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rpfeq0BConOuFA",
@@ -910,7 +1010,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TLIMLByP68iyt8",
@@ -922,9 +1024,11 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ePOAuAmvmnc6Js",
@@ -936,7 +1040,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OdQWCBFfCFOu1Z",
@@ -948,40 +1054,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "uhiBpj1Tlf4Uqs",
-    "name": "Luxfunk Blackmix",
-    "stream_urls": [
-      "https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "uZcyqHND3vmlqu",
-    "name": "Luxfunk Dance",
-    "stream_urls": [
-      "https://luxfunkbroadcast.com/proxy/luxfunkdance/stream"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "IkKYjABANGMZoW",
-    "name": "Luxfunk Radio",
-    "stream_urls": [
-      "https://luxfunkbroadcast.com/proxy/luxfunkradio/stream"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hxggjy96HibDXS",
@@ -1036,20 +1111,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "tWPiUJbBixGWjO",
-    "name": "Magic Disco Radio",
-    "sources": {
-      "streams": [
-        "https://free.rcast.net/66407"
-      ]
-    },
-    "languages": [
-      "hun",
-      "eng"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s5EEvUC01Swj9u",
@@ -1061,7 +1125,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pJl01Ph15VT2Jg",
@@ -1073,7 +1139,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FLNEkoOCG0ku0D",
@@ -1085,7 +1153,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ny7u8HRc19gZMl",
@@ -1097,7 +1167,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Cwi8KdIKKCrEHS",
@@ -1109,7 +1181,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rmItCOHch59xF2",
@@ -1121,20 +1195,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "wfkBsYbZKpVUH2",
-    "name": "Nemzeti Sportrádió",
-    "sources": {
-      "streams": [
-        "https://icast.connectmedia.hu/4656/mr11.aac",
-        "https://icast.connectmedia.hu/4657/mr11.mp3"
-      ]
-    },
-    "languages": [
-      "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R4NYpQjXz4mP8j",
@@ -1145,10 +1208,12 @@
       ]
     },
     "languages": [
-      "hun",
       "deu",
-      "hrv"
-    ]
+      "hrv",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ntrsvVRJJHqb65",
@@ -1160,7 +1225,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9kzB7NiGb5kd6r",
@@ -1172,7 +1239,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FDOEltysz9zmdI",
@@ -1184,7 +1253,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cxAoTK6cyOXoGN",
@@ -1196,7 +1267,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xBPnl6MSP7jNm1",
@@ -1208,7 +1281,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LfFWA6H7CRv1vv",
@@ -1220,7 +1295,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kQTKyIRGdzdsga",
@@ -1232,7 +1309,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CvSuREjl9LEsm8",
@@ -1244,7 +1323,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3Ht2PlrSNPkLed",
@@ -1256,7 +1337,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WJUYgmpggAKw5q",
@@ -1268,7 +1351,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KkKTg1cyicXvPx",
@@ -1280,7 +1365,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0x1CX3VDfGA18o",
@@ -1292,7 +1379,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lFL7WaRHV28xk8",
@@ -1305,7 +1394,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aJmJSBpiZqGw0u",
@@ -1317,7 +1408,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dOKSapNLmc2uj6",
@@ -1329,7 +1422,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9j4dmFBc0tMpbv",
@@ -1341,7 +1436,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RgneOgybkYgrpf",
@@ -1353,18 +1450,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "Z1pvIPtPO6AQHn",
-    "name": "Oxygen Xmas",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8000/xmas_320"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z1pvIPtPO6AQHn",
@@ -1391,7 +1479,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9VOMMsqOqkDJ1B",
@@ -1403,7 +1493,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cSiIXldLuoBpOB",
@@ -1415,7 +1507,23 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oPipztRkorAq8j",
+    "name": "Pécs Aktuál Rádió",
+    "sources": {
+      "streams": [
+        "https://stream.pecsaktual.hu/paradio.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e9Pb3OV7m2K8U9",
@@ -1428,7 +1536,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3qMJzFevqjoRbL",
@@ -1440,31 +1550,164 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "oPipztRkorAq8j",
-    "name": "Pécs Aktuál Rádió",
-    "stream_urls": [
-      "https://stream.pecsaktual.hu/paradio.mp3"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "FbW4RDOIXsWqyJ",
-    "name": "Radio Bias",
-    "stream_urls": [
-      "https://admin.biasradio.com/listen/bias_radio/flac",
-      "https://admin.biasradio.com/listen/bias_radio/live",
-      "https://admin.biasradio.com/listen/bias_radio/mobile"
-    ],
-    "country": "hu",
+    "nanoid": "eaw3MIFvYh8Zn6",
+    "name": "Rábaköz Rádió",
+    "sources": {
+      "streams": [
+        "https://radio.molnarkft.hu/rabakozradio"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Itm5cMl3OJ2F60",
+    "name": "Rádió 1",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5201/live.mp3",
+        "https://icast.connectmedia.hu/5202/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4gQFeIf6LFRlmT",
+    "name": "Rádió 1 Békéscsaba",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5233/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oSW2xz3Oz4Rwmd",
+    "name": "Rádió 1 Eger",
+    "sources": {
+      "streams": [
+        "https://www.radio1eger.hu/radio1eger.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2p9TbipVMea5gt",
+    "name": "Rádió 1 Gyöngyös",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5039/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vk2MZKM0ZAvKdO",
+    "name": "Rádió 1 Miskolc",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5211/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ynrg75uppPVtll",
+    "name": "Rádió 1 Paks",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5222/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nH0rrsgUD2HjPG",
+    "name": "Rádió 1 Sopron",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5015/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hD4cu71oykOPYd",
+    "name": "Rádió 1 Szeged",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/5232/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JX1R1FgHTAWhF5",
+    "name": "Rádió 47",
+    "sources": {
+      "streams": [
+        "https://s01.diazol.hu:9102/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wrs2Oi52OyjJsk",
+    "name": "Rádió Dikh",
+    "sources": {
+      "streams": [
+        "https://icast.connectmedia.hu/6121/live.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z03QzkVwzDIcSQ",
@@ -1476,7 +1719,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "obA7vgwPxKksVQ",
@@ -1487,9 +1732,11 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "efRnth2hy4yvdo",
@@ -1501,18 +1748,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "tTQXjurGXe7sQZ",
-    "name": "Radio Sunrise",
-    "stream_urls": [
-      "https://s03.diazol.hu:7172/stream"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tTQXjurGXe7sQZ",
@@ -1538,7 +1776,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LACkj3xCJlVEFR",
@@ -1551,7 +1791,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0j59UgKdhlrJio",
@@ -1564,7 +1806,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gxf9vTVz9lgyO2",
@@ -1576,7 +1820,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kKnMfOlRUDVOZk",
@@ -1584,57 +1830,15 @@
     "sources": {
       "streams": [
         "https://icast.connectmedia.hu/5001/live.mp3",
-        "https://icast.connectmedia.hu/5001/live.mp3/retroradio_aac_128.m4a",
-        "https://icast.connectmedia.hu/5002/live.mp3"
+        "https://icast.connectmedia.hu/5002/live.mp3",
+        "https://icast.connectmedia.hu/5001/live.mp3/retroradio_aac_128.m4a"
       ]
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "6cn6XcAZM9wVys",
-    "name": "Rise FM Classic",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8443/RISE_CLASSIC_128"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "eHuv8g65QDJYn0",
-    "name": "Rise FM Deep",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8443/RISE_DEEPHOUSE_128"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "5vUHgUki3R0pm2",
-    "name": "Rise FM Hit House",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8443/RISE_HITHOUSE_128"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "vtfE5U9YCKiZIQ",
-    "name": "Rise FM R'n'B",
-    "stream_urls": [
-      "https://oxygenmusic.hu:8443/RISE_RNB_128"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x2WojaWRPQFcHF",
@@ -1646,141 +1850,38 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lDc8WnMyrPpMt7",
     "name": "Roxy Rádió",
-    "stream_urls": [
-      "https://s2.audiostream.hu/roxy_FLAC",
-      "https://s2.audiostream.hu/roxy_192k"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://s2.audiostream.hu/roxy_192k",
+        "https://s2.audiostream.hu/roxy_FLAC"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "eaw3MIFvYh8Zn6",
-    "name": "Rábaköz Rádió",
-    "stream_urls": [
-      "https://radio.molnarkft.hu/rabakozradio"
-    ],
-    "country": "hu",
+    "nanoid": "hKbtNsvZOmtZd9",
+    "name": "Sárvár Rádió",
+    "sources": {
+      "streams": [
+        "https://stream.42netmedia.com:8443/sarvar"
+      ]
+    },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "Itm5cMl3OJ2F60",
-    "name": "Rádió 1",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5201/live.mp3",
-      "https://icast.connectmedia.hu/5202/live.mp3"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "4gQFeIf6LFRlmT",
-    "name": "Rádió 1 Békéscsaba",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5233/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "oSW2xz3Oz4Rwmd",
-    "name": "Rádió 1 Eger",
-    "stream_urls": [
-      "https://www.radio1eger.hu/radio1eger.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "2p9TbipVMea5gt",
-    "name": "Rádió 1 Gyöngyös",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5039/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "vk2MZKM0ZAvKdO",
-    "name": "Rádió 1 Miskolc",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5211/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "Ynrg75uppPVtll",
-    "name": "Rádió 1 Paks",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5222/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "nH0rrsgUD2HjPG",
-    "name": "Rádió 1 Sopron",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5015/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "hD4cu71oykOPYd",
-    "name": "Rádió 1 Szeged",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/5232/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "JX1R1FgHTAWhF5",
-    "name": "Rádió 47",
-    "stream_urls": [
-      "https://s01.diazol.hu:9102/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
-  },
-  {
-    "nanoid": "Wrs2Oi52OyjJsk",
-    "name": "Rádió Dikh",
-    "stream_urls": [
-      "https://icast.connectmedia.hu/6121/live.mp3"
-    ],
-    "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eS4C5Rlood0u3E",
@@ -1792,7 +1893,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HK5SErm2aVqNcs",
@@ -1804,7 +1907,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o7POxQaXORBM9l",
@@ -1816,7 +1921,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5mfMnRP2X5Hrmg",
@@ -1828,7 +1935,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6mAoP0D4Cl7VC2",
@@ -1840,7 +1949,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q6dnjmitth2Nzj",
@@ -1852,7 +1963,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uyAMCevoIXClCK",
@@ -1865,7 +1978,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YYm0c7dHVYhPzn",
@@ -1877,7 +1992,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zGdgsSuJdQOvT2",
@@ -1889,7 +2006,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kQSUkGfEg8kDVy",
@@ -1901,7 +2020,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a3T58M8hsnPKSa",
@@ -1913,7 +2034,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MCEdk7fyvvhNJQ",
@@ -1925,18 +2048,9 @@
     },
     "languages": [
       "hun"
-    ]
-  },
-  {
-    "nanoid": "hKbtNsvZOmtZd9",
-    "name": "Sárvár Rádió",
-    "stream_urls": [
-      "https://stream.42netmedia.com:8443/sarvar"
     ],
     "country": "hu",
-    "languages": [
-      "hun"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MgxQbwKjOTnyq6",
@@ -1950,7 +2064,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gzyI60bFJ2o73a",
@@ -1962,7 +2078,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sy8rv51gPGh6kJ",
@@ -1974,7 +2092,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fyUk6Zczu6GO9h",
@@ -1986,20 +2106,25 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gXhAVeDX541Poi",
     "name": "Youventus Rádió",
-    "stream_urls": [
-      "https://s2.audiostream.hu/juventus_FLAC",
-      "https://s2.audiostream.hu/juventus_192k",
-      "https://youventusradio.hu/stream_96k"
-    ],
-    "country": "hu",
+    "sources": {
+      "streams": [
+        "https://s2.audiostream.hu/juventus_192k",
+        "https://youventusradio.hu/stream_96k",
+        "https://s2.audiostream.hu/juventus_FLAC"
+      ]
+    },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qlWprHXsYULVXL",
@@ -2010,9 +2135,11 @@
       ]
     },
     "languages": [
-      "hun",
-      "eng"
-    ]
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "42gGHTbOgL7olD",
@@ -2024,6 +2151,8 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
   }
 ]

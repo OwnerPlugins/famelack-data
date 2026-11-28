@@ -28,19 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4ekttMMc8433us",
-    "name": "Bajo Techo TV",
-    "stream_urls": [
-      "https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "H2CDIH8qBgxAa8",
     "name": "CJ OnStyle",
     "sources": {
@@ -71,14 +58,29 @@
   {
     "nanoid": "BMO0FRe0mBVXUu",
     "name": "CoinVaultTV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/3kIBgkrsez4"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/PG0kRsU3yqI"
+      ]
+    },
     "languages": [
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SNT2M9ATZsS3tF",
+    "name": "Create & Craft TV Extra",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/4xqGxP9OJ9s"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
     "isGeoBlocked": false
   },
   {
@@ -98,10 +100,11 @@
   {
     "nanoid": "QW25K1cDjYb9vx",
     "name": "Cutlery Corner Network",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/7lZPEKR4ptg"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/sdleRmXoVdI"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -109,26 +112,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1urxVFjg7HoQcm",
-    "name": "Expo Channel",
-    "sources": {
-      "streams": [
-        "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "SZKqh8My275jx3",
     "name": "FairON",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/DNp_ZXIPSWQ"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/6AkX7YZJm7s"
+      ]
+    },
     "languages": [
       "deu"
     ],
@@ -154,7 +144,7 @@
     "name": "Gem Shopping",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dzfnmuoSh3I"
+        "https://www.youtube-nocookie.com/embed/p_xTIVuuTRI"
       ]
     },
     "languages": [
@@ -304,21 +294,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "wy5bdbG6nJxwPp",
-    "name": "HSN East",
-    "sources": {
-      "streams": [
-        "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8",
-        "https://a-cdn.klowdtv.com/live2/hsn_720p/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "hPYkUwXZsiqjFa",
     "name": "HSN West",
     "sources": {
@@ -463,7 +438,7 @@
     "name": "JTV Live Now",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/nL5H_f37WRE"
+        "https://www.youtube-nocookie.com/embed/Xd5B-lcAXw4"
       ]
     },
     "languages": [
@@ -494,7 +469,7 @@
         "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YO54qTdz6QI"
+        "https://www.youtube-nocookie.com/embed/chgB3cTZzR8"
       ]
     },
     "languages": [
@@ -515,20 +490,6 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nfUMYUgBEhhJaP",
-    "name": "Lao SV TV",
-    "sources": {
-      "streams": [
-        "https://livefta.malimarcdn.com/ftaedge00/laosvtv.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -616,6 +577,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5UAjqF3w6vHQFH",
+    "name": "Magnificent Movies Network",
+    "sources": {
+      "streams": [
+        "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zp392zIs8jMyat",
     "name": "momo購物一台 CH48",
     "sources": {
@@ -686,11 +661,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XSj8RLmWub2bay",
+    "name": "OnTV4U",
+    "sources": {
+      "streams": [
+        "https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8",
+        "https://stirr.b-cdn.net/stirr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "HiMqxCwB3tPMLP",
     "name": "Pearl TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HwnR8DmTJqg"
+        "https://www.youtube-nocookie.com/embed/mLu0Y7jp8qA"
       ]
     },
     "languages": [
@@ -730,31 +720,18 @@
   {
     "nanoid": "OriOEDLt7tp0cn",
     "name": "QVC",
-    "stream_urls": [
-      "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/BVJfAOmkjnQ"
-    ],
+    "sources": {
+      "streams": [
+        "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Bh9H_dD4XcI"
+      ]
+    },
     "languages": [
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "svRWnX3AgAscmw",
-    "name": "QVC",
-    "sources": {
-      "streams": [
-        "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8",
-        "https://a-cdn.klowdtv.com/live2/qvclive_720p/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -993,10 +970,11 @@
   {
     "nanoid": "olJQmVUDZgXj1I",
     "name": "SHOP CH Thailand",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/C6cCiuUoesE"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/p1Xin16BMIs"
+      ]
+    },
     "languages": [
       "tha"
     ],
@@ -1006,10 +984,14 @@
   {
     "nanoid": "VFHPY4Y8ToG3zS",
     "name": "Shop Channel",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Vq3jz0c7oMs"
-    ],
+    "sources": {
+      "streams": [
+        "https://stream3.shopch.jp/HLS/master.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Vq3jz0c7oMs"
+      ]
+    },
     "languages": [
       "jpn"
     ],
@@ -1035,10 +1017,11 @@
   {
     "nanoid": "Shv7333JOv8tjv",
     "name": "Shop LC",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/91e_1g7NvQ0"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xJjQOnixRtA"
+      ]
+    },
     "languages": [
       "deu"
     ],
@@ -1085,6 +1068,20 @@
       "vie"
     ],
     "country": "vn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vsipvP55Drqkn2",
+    "name": "Timeless TV",
+    "sources": {
+      "streams": [
+        "https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1146,21 +1143,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "I3kjTb3ubS1fvS",
-    "name": "TVSN",
-    "stream_urls": [
-      "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/GAyN82YuRX4"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gh2TkRWTUyBId2",
     "name": "Uniquely Thai",
     "sources": {
@@ -1207,7 +1189,8 @@
     "name": "Yuvelirochka",
     "sources": {
       "streams": [
-        "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
+        "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
+        "https://s7.merlive.am/uvelirochka/index.m3u8"
       ]
     },
     "languages": [

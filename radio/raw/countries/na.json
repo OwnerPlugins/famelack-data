@@ -8,9 +8,11 @@
       ]
     },
     "languages": [
-      "eng",
-      "afr"
-    ]
+      "afr",
+      "eng"
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Hw1xCNH4jFiHfy",
@@ -18,6 +20,20 @@
     "sources": {
       "streams": [
         "https://s2.stationplaylist.com:7154/listen.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "na",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l3a2glXJOmIXLH",
+    "name": "EFM",
+    "sources": {
+      "streams": [
+        "https://s2.stationplaylist.com:7026/listen.aac"
       ]
     },
     "languages": [
@@ -36,7 +52,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F07eVpbeQRiCLY",
@@ -48,19 +66,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "HguEjuMzzU5x2v",
-    "name": "Kanaal 7",
-    "stream_urls": [
-      "https://zas3.ndx.co.za:8040/stream"
     ],
     "country": "na",
-    "languages": [
-      "afr",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HguEjuMzzU5x2v",
@@ -88,7 +96,9 @@
     "languages": [
       "afr",
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "09L9gB8ECbVvIO",
@@ -100,7 +110,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sSlEziNWCMo7or",
@@ -112,7 +124,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "streNRHmXobRwU",
@@ -124,7 +138,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e1PvnydTld0m8O",
@@ -136,18 +152,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "na",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tbe71iB0dmv7Fq",
     "name": "Radiowave",
-    "stream_urls": [
-      "https://edge.iono.fm/xice/194_medium.aac"
+    "sources": {
+      "streams": [
+        "https://edge.iono.fm/xice/194_medium.aac",
+        "https://edge.iono.fm/xhls/194_high.m3u8"
+      ]
+    },
+    "languages": [
+      "afr",
+      "eng"
     ],
     "country": "na",
-    "languages": [
-      "eng",
-      "afr"
-    ]
+    "isGeoBlocked": false
   }
 ]

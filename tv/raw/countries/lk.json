@@ -1,13 +1,28 @@
 [
   {
-    "nanoid": "cYXM1U8SiVQdBO",
-    "name": "Asia TV",
-    "stream_urls": [
-      "https://stream.asiatvnet.com/1/live/master.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "8GtOpx9EPmjKvR",
+    "name": "Hiru TV",
+    "sources": {
+      "streams": [
+        "https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8"
+      ]
+    },
     "languages": [
       "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WDEjDpDWifIyr0",
+    "name": "Imai TV",
+    "sources": {
+      "streams": [
+        "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
     ],
     "country": "lk",
     "isGeoBlocked": false
@@ -18,6 +33,20 @@
     "sources": {
       "streams": [
         "https://live.jayatv.lk/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Peq2FVjvdeypXQ",
+    "name": "Jaya Tv Live",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Oxe5cyq_pqM"
       ]
     },
     "languages": [
@@ -57,35 +86,11 @@
   {
     "nanoid": "GqCp27T0s0lfCz",
     "name": "Methmaga TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/0xFhB4VNlWM"
-    ],
-    "languages": [
-      "sin"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Lb91CXq3a9VbL6",
-    "name": "NDTV LANKA",
-    "stream_urls": [
-      "https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8"
-    ],
-    "languages": [
-      "sin"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GqCp27T0s0lfCz",
-    "name": "Methmaga TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/mRLmdE_WgdY"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/FhyeXZn2WCk"
+      ]
+    },
     "languages": [
       "sin"
     ],
@@ -95,26 +100,13 @@
   {
     "nanoid": "2kFmLsUZ8zPq3c",
     "name": "Newsfirst Sri Lanka",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Jrl71051YTg"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/d1_hXysyJUc"
+      ]
+    },
     "languages": [
       "sin"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2kFmLsUZ8zPq3c",
-    "name": "Newsfirst Sri Lanka",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/zApWlcVlZQ4"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "tam"
     ],
     "country": "lk",
     "isGeoBlocked": false
@@ -134,12 +126,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1svuli9OcB1Brg",
-    "name": "Shraddha TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/IZeOeqJGUvE"
-    ],
+    "nanoid": "0MA7G0qiGWKeoT",
+    "name": "Rupavahini",
+    "sources": {
+      "streams": [
+        "https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8"
+      ]
+    },
     "languages": [
       "sin"
     ],
@@ -147,12 +140,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "7R0DstCnUpoyxj",
-    "name": "Shraddha TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/mSGL-Dn4XLk"
-    ],
+    "nanoid": "PV4q0CxdmR4YKH",
+    "name": "Sathi TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/RB1RVLeYq4Y"
+      ]
+    },
     "languages": [
       "sin"
     ],
@@ -178,7 +172,7 @@
     "name": "Shraddha TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dN7sA_XjrMk"
+        "https://www.youtube-nocookie.com/embed/W6JE3chBm1Q"
       ]
     },
     "languages": [
@@ -220,7 +214,7 @@
     "name": "The Buddhist TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-JwrJ5wmGo0"
+        "https://www.youtube-nocookie.com/embed/prJTIjx6nUY"
       ]
     },
     "languages": [
@@ -230,14 +224,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BhmoGwl2ZbKr5D",
-    "name": "The Buddhist TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/uU36MCXGlrI"
-    ],
+    "nanoid": "OxKKq3S3gJT9m8",
+    "name": "Verbum TV",
+    "sources": {
+      "streams": [
+        "https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8"
+      ]
+    },
     "languages": [
-      "sin"
+      "tam"
     ],
     "country": "lk",
     "isGeoBlocked": false

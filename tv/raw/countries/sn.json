@@ -30,6 +30,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZPk3uBpYzL7r88",
+    "name": "Al Khadimiyyah TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/JeQVEEdA9Mo"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "sn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "T0IEZPe03CJ8Jv",
     "name": "Diaspora 24",
     "sources": {
@@ -88,10 +102,11 @@
   {
     "nanoid": "RfhIP8Ek1pr7to",
     "name": "SenJeunes TV",
-    "stream_urls": [
-      "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "fra"
     ],

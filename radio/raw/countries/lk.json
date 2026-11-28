@@ -1,16 +1,5 @@
 [
   {
-    "nanoid": "lhiyLXIE988NVH",
-    "name": "Anow Radio Tamil",
-    "stream_urls": [
-      "https://onair.punnagairadio.com/anowradiohd/stream"
-    ],
-    "country": "lk",
-    "languages": [
-      "tam"
-    ]
-  },
-  {
     "nanoid": "JsUUEXLzQuNBzw",
     "name": "Bestcoast FM",
     "sources": {
@@ -20,19 +9,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "nqBvVyI1HDP5Or",
-    "name": "Classic Radio",
-    "sources": {
-      "streams": [
-        "https://cp11.serverse.com/proxy/classic/stream"
-      ]
-    },
-    "languages": [
-      "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nqBvVyI1HDP5Or",
@@ -58,7 +37,9 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zd4GHwLcUdTPb3",
@@ -70,7 +51,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4fCx9ywo2gJBLS",
@@ -82,19 +65,24 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eFPKUWYInRfmwZ",
     "name": "Hiru FM",
-    "stream_urls": [
-      "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden",
-      "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/"
-    ],
-    "country": "lk",
+    "sources": {
+      "streams": [
+        "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden",
+        "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1"
+      ]
+    },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kb6gNtjbQmsZdb",
@@ -106,7 +94,23 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8AGUh2RmSVgRpY",
+    "name": "Laksara",
+    "sources": {
+      "streams": [
+        "https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8"
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9STaYBvaNwUAeX",
@@ -118,7 +122,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YWOEJOQoTJhmyS",
@@ -130,19 +136,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "7I3nZEtkDE2dmq",
-    "name": "Lord Radio",
-    "sources": {
-      "streams": [
-        "https://lordsradio.radioca.st/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7I3nZEtkDE2dmq",
@@ -168,18 +164,9 @@
     },
     "languages": [
       "sin"
-    ]
-  },
-  {
-    "nanoid": "xK2x1XHThV6MIJ",
-    "name": "Punnagai Radio",
-    "stream_urls": [
-      "https://onair.punnagairadio.com/8146/stream"
     ],
     "country": "lk",
-    "languages": [
-      "tam"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1IyHpEmvsKd3eq",
@@ -191,7 +178,9 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oKvSiKx8D67zE5",
@@ -203,7 +192,9 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q4QMRw3Uo9lOC4",
@@ -215,7 +206,9 @@
     },
     "languages": [
       "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j6kW1RSi2qX9Mm",
@@ -227,19 +220,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ikktOdYS7Y2w0s",
-    "name": "Sitha FM",
-    "sources": {
-      "streams": [
-        "https://shaincast.caster.fm:48148/listen.mp3"
-      ]
-    },
-    "languages": [
-      "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ikktOdYS7Y2w0s",
@@ -265,31 +248,9 @@
     },
     "languages": [
       "sin"
-    ]
-  },
-  {
-    "nanoid": "BhTxvlnqEaz79g",
-    "name": "Sky Radio",
-    "sources": {
-      "streams": [
-        "https://cp11.serverse.com/proxy/skyradio/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "LRs2glVUso7M2f",
-    "name": "Star FM",
-    "sources": {
-      "streams": [
-        "https://stream.starfm.lk:12025/stream"
-      ]
-    },
-    "languages": [
-      "tam"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LRs2glVUso7M2f",
@@ -315,7 +276,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SX7xtKpDgeRjN2",
@@ -327,7 +290,9 @@
     },
     "languages": [
       "tam"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SqG3ikUfaIFsLg",
@@ -339,7 +304,9 @@
     },
     "languages": [
       "tam"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zqw4aPUqjED9oT",
@@ -351,19 +318,9 @@
     },
     "languages": [
       "sin"
-    ]
-  },
-  {
-    "nanoid": "mXffSdykF5h5oh",
-    "name": "WoW Radio",
-    "sources": {
-      "streams": [
-        "https://cp11.serverse.com/proxy/wowradio/stream"
-      ]
-    },
-    "languages": [
-      "sin"
-    ]
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hxbp3gRBsoXZwL",
@@ -375,8 +332,10 @@
       ]
     },
     "languages": [
-      "sin",
-      "eng"
-    ]
+      "eng",
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "EgFcCTKug19pTg",
-    "name": "Capp FM",
-    "sources": {
-      "streams": [
-        "https://cappfm.ice.infomaniak.ch/cappfm-96.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "bj",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "WscGW7hK9YRwdH",
     "name": "FM Tonignon",
     "sources": {
@@ -23,19 +9,9 @@
     },
     "languages": [
       "fra"
-    ]
-  },
-  {
-    "nanoid": "uw4bbyi0w6IgvQ",
-    "name": "Fraternité FM",
-    "sources": {
-      "streams": [
-        "https://radio8.pro-fhi.net:19099/stream"
-      ]
-    },
-    "languages": [
-      "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uw4bbyi0w6IgvQ",
@@ -61,7 +37,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aQCUvLdWeQqhvj",
@@ -73,7 +51,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "v5esrUznHpLlHn",
@@ -85,7 +65,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ljjyfqFweZwjTj",
@@ -97,7 +79,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0vkcw3G7rymTCp",
@@ -109,7 +93,9 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YA4br01wQam3iB",
@@ -119,39 +105,6 @@
         "https://stream.zeno.fm/o9bspgm4y78vv"
       ]
     },
-    "languages": [
-      "fra"
-    ]
-  },
-  {
-    "nanoid": "etttGdaCxv9mPA",
-    "name": "Radio Couffo",
-    "stream_urls": [
-      "https://stream-178.zeno.fm/audvdwfcsn6uv"
-    ],
-    "country": "bj",
-    "languages": [
-      "fra"
-    ]
-  },
-  {
-    "nanoid": "MiOOYhXozXQIDR",
-    "name": "Radio Lalo",
-    "stream_urls": [
-      "https://onlineradio.africawebmedia.com/8032/stream"
-    ],
-    "country": "bj",
-    "languages": [
-      "fra"
-    ]
-  },
-  {
-    "nanoid": "MiOOYhXozXQIDR",
-    "name": "Radio Lalo",
-    "stream_urls": [
-      "https://onlineradio.africawebmedia.com/8032/stream"
-    ],
-    "country": "bj",
     "languages": [
       "fra"
     ],
@@ -173,6 +126,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "MiOOYhXozXQIDR",
+    "name": "Radio Lalo",
+    "sources": {
+      "streams": [
+        "https://onlineradio.africawebmedia.com/8032/stream"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "fbrdKCgUZBAV5K",
     "name": "Radio Maranatha",
     "sources": {
@@ -182,13 +149,20 @@
     },
     "languages": [
       "fra"
-    ]
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E8O0XoAXxXEoEo",
     "name": "Radio Su Tii Dera",
-    "stream_urls": [
-      "https://ks.mycp.stream/proxy/lvugkmix/stream"
+    "sources": {
+      "streams": [
+        "https://ks.mycp.stream/proxy/lvugkmix/stream"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "bj",
     "isGeoBlocked": false

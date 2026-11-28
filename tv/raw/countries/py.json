@@ -1,5 +1,33 @@
 [
   {
+    "nanoid": "f4J3TEsOIcCxKd",
+    "name": "4Dmas Noticias TV",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QBRXrLX8BpJY3f",
+    "name": "A24 Paraguay",
+    "sources": {
+      "streams": [
+        "https://a24-live.argosworkspace.com/a24/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zhUhSGilKc6sOP",
     "name": "AGR FM TV",
     "sources": {
@@ -28,11 +56,53 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MC0Hkz9sP3iFPv",
-    "name": "Almaya TV",
+    "nanoid": "meMWuFLy6CiQXJ",
+    "name": "America Paraguay",
     "sources": {
       "streams": [
-        "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8"
+        "https://america-live.argosworkspace.com/america/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JAreuKNijuO7ug",
+    "name": "Bruno Masi TV",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iyKm6r3aZi9gVV",
+    "name": "CAD TV",
+    "sources": {
+      "streams": [
+        "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p69caBRji1PKLv",
+    "name": "Canal 8 C&C Producciones",
+    "sources": {
+      "streams": [
+        "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8"
       ]
     },
     "languages": [
@@ -56,11 +126,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6EkiXPfK5IL7VS",
-    "name": "Canal 8 Vision TV",
+    "nanoid": "YZaEcuR5rA1yZv",
+    "name": "Canal Guapa",
     "sources": {
       "streams": [
-        "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8"
+        "https://guapa-live.argosworkspace.com/guapa/index.m3u8"
       ]
     },
     "languages": [
@@ -154,11 +224,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4YZWcLqKaJihok",
-    "name": "Estacion Radio TV",
+    "nanoid": "FuiSRD0mYmX331",
+    "name": "Farra Play",
     "sources": {
       "streams": [
-        "https://stmv7.voxtvhd.com.br/radiovida/radiovida/playlist.m3u8"
+        "https://stream.farra.com.py/live/farra_low.m3u8"
       ]
     },
     "languages": [
@@ -168,22 +238,8 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1SiTErM3CiKcqk",
-    "name": "Gen",
-    "stream_urls": [
-      "https://copacogen.desdeparaguay.net/gentv/gentv_py_alta/playlist.m3u8?admin=nacion",
-      "https://gentvpeer.desdeparaguay.net/gentvpeer/gentv_py_alta/master.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1SiTErM3CiKcqk",
-    "name": "Gen",
+    "nanoid": "KorxP0jgE3cFyZ",
+    "name": "GO TV",
     "sources": {
       "streams": [
         "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8"
@@ -252,46 +308,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lLlNJWyY2XdMQg",
-    "name": "Los Angeles TV Radio",
-    "sources": {
-      "streams": [
-        "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KorxP0jgE3cFyZ",
-    "name": "GO TV",
-    "stream_urls": [
-      "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8vX1XPEH9jNBSM",
-    "name": "HEi Now",
-    "stream_urls": [
-      "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vCORrvB9khbwBn",
     "name": "Mega TV",
     "sources": {
@@ -306,39 +322,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ksZqh8hqVd6zjZ",
-    "name": "MiTV",
-    "sources": {
-      "streams": [
-        "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QPORKefjqCpm3X",
     "name": "Monumental TV",
     "sources": {
       "streams": [
         "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KiwbZFxfIOXSsb",
-    "name": "Nande Portetepe TV",
-    "sources": {
-      "streams": [
-        "https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8"
       ]
     },
     "languages": [
@@ -364,24 +352,12 @@
   {
     "nanoid": "KKXSDc79SjuRMG",
     "name": "Nanduti",
-    "stream_urls": [
-      "https://copacogen.desdeparaguay.net/nandutitv/nandutitv_baja/index.m3u8",
-      "https://zn1tf.desdeparaguay.net/nandutitv/nandutitv_alta/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7RybIRrll1cJpa",
-    "name": "NPY",
-    "stream_urls": [
-      "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://nanduti.b-cdn.net/720p.m3u8",
+        "https://nanduti.b-cdn.net/Source.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -403,11 +379,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VI1f12kgFZ6WBR",
-    "name": "Oasis TV",
+    "nanoid": "zFyIVU3GskBml9",
+    "name": "Occidental TV",
     "sources": {
       "streams": [
-        "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8"
+        "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8"
       ]
     },
     "languages": [
@@ -417,12 +393,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zFyIVU3GskBml9",
-    "name": "Occidental TV",
-    "stream_urls": [
-      "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "HxsHxTV92v3WvN",
+    "name": "Oviedo TV",
+    "sources": {
+      "streams": [
+        "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -529,6 +506,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "CghjvXX91l15l6",
+    "name": "RB TV",
+    "sources": {
+      "streams": [
+        "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dLi3714dJiy1F0",
+    "name": "RCC TV",
+    "sources": {
+      "streams": [
+        "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ERBtwPcBChyLTj",
     "name": "Red Digital",
     "sources": {
@@ -576,6 +581,20 @@
     "sources": {
       "streams": [
         "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MA17nwlHV1keim",
+    "name": "Senado TV",
+    "sources": {
+      "streams": [
+        "https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1"
       ]
     },
     "languages": [

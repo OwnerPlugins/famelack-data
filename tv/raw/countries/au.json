@@ -1,24 +1,12 @@
 [
   {
     "nanoid": "lxtnwZjaAVKkTo",
-    "name": "10 Bold",
-    "stream_urls": [
-      "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "l3j5k47cRFPEax",
-    "name": "ABC News",
-    "stream_urls": [
-      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "name": "10 Bold Adelaide",
+    "sources": {
+      "streams": [
+        "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -68,6 +56,147 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "l3j5k47cRFPEax",
+    "name": "ABC News Sydney",
+    "sources": {
+      "streams": [
+        "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+        "https://c.mjh.nz/abc-news.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WBm7Wbgb7nVEXC",
+    "name": "ABC TV ACT",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-act.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "K7t5KAgzTmvSXO",
+    "name": "ABC TV NSW",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-nsw.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mhMN2IJeEcMKv2",
+    "name": "ABC TV NT",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-nt.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6MLr69PO7oA2rq",
+    "name": "ABC TV Plus Sydney",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-tv-plus.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YDu2SpXF3v66cR",
+    "name": "ABC TV QLD",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-qld.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mygZvOgaVHqyyH",
+    "name": "ABC TV SA",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-sa.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HzCmJpSl3c0Hhr",
+    "name": "ABC TV TAS",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-tas.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SqxB6f0wfQnRdL",
+    "name": "ABC TV VIC",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-vic.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3iCakUjSw7kdSc",
+    "name": "ABC TV WA",
+    "sources": {
+      "streams": [
+        "https://c.mjh.nz/abc-wa.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "1kGzlc1JUirLRX",
     "name": "Action Hollywood Movies",
     "sources": {
@@ -75,7 +204,9 @@
         "https://amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -94,20 +225,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OTtgOdMuzH3Ad4",
-    "name": "Ausbiz TV",
-    "sources": {
-      "streams": [
-        "https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "aODKbBqnVbvVaT",
     "name": "Breaking News by LeadStory",
     "sources": {
@@ -115,7 +232,9 @@
         "https://amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv/playlist/amg02703-leadstory-leadstory-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -155,17 +274,6 @@
         "https://amg00654-itv-amg00654c2-samsung-au-925.playouts.now.amagi.tv/itv-cdwmug/playlist.m3u8"
       ]
     },
-    "languages": [],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IfnxbQq9uKgPVF",
-    "name": "CTB Perth",
-    "stream_urls": [
-      "https://live.ctbperth.net.au/hls/0/stream.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "eng"
     ],
@@ -173,12 +281,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5OROd5MAKjXezh",
-    "name": "CTB Perth Movies",
-    "stream_urls": [
-      "https://movies.ctbperth.net.au/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "w3NemZbA0KFeXD",
+    "name": "DG:Radio",
+    "sources": {
+      "streams": [
+        "https://mdn.dg.church/683c0cb036885-1/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -186,13 +295,16 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fKperBii2EQlSc",
-    "name": "CTB Perth News",
-    "stream_urls": [
-      "https://news.ctbperth.net.au/hls/stream.m3u8"
+    "nanoid": "hWxoES9DIdBqq5",
+    "name": "DG:TV",
+    "sources": {
+      "streams": [
+        "https://mdn.dg.church/673ac57a073a4-1/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -204,30 +316,6 @@
         "https://amg00145-amg00145c11-samsung-au-6579.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1urxVFjg7HoQcm",
-    "name": "Expo Channel",
-    "stream_urls": [
-      "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "pPdE8C8cpyAqht",
-    "name": "Force Thirteen Earthquakes",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/19Y7R-lUndA"
-    ],
     "languages": [
       "eng"
     ],
@@ -239,7 +327,7 @@
     "name": "Force Thirteen Earthquakes",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qTAzouknXD0"
+        "https://www.youtube-nocookie.com/embed/PL7y3_xxN8A"
       ]
     },
     "languages": [
@@ -265,44 +353,39 @@
   {
     "nanoid": "XB4BFMqnkxzcGs",
     "name": "Hardcore Pawn",
-    "stream_urls": [
-      "https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "au",
     "isGeoBlocked": false
   },
   {
     "nanoid": "seVHct3Uumavw6",
     "name": "Highway Thru Hell",
-    "stream_urls": [
-      "https://amg00627-amg00627c15-samsung-au-2899.playouts.now.amagi.tv/playlist/amg00627-banijayfast-highwaythruhell-samsungau/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg00627-amg00627c15-samsung-au-2899.playouts.now.amagi.tv/playlist/amg00627-banijayfast-highwaythruhell-samsungau/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
-    "languages": [],
     "country": "au",
     "isGeoBlocked": false
   },
   {
     "nanoid": "KwAEmvETZkGGal",
     "name": "History and Warfare Now",
-    "stream_urls": [
-      "https://d28gzbv9fhdm3h.cloudfront.net/playlist/amg00376-magellantv-historyandwarfarenowaunzin-samsungau/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TKlUtkeJbMnBT7",
-    "name": "Horse & Country TV",
-    "stream_urls": [
-      "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8",
-      "https://hncfree-samsung-uk.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://d28gzbv9fhdm3h.cloudfront.net/playlist/amg00376-magellantv-historyandwarfarenowaunzin-samsungau/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -312,11 +395,28 @@
   {
     "nanoid": "pmtAxTGBGTpwKV",
     "name": "Leaderboard Sports News",
-    "stream_urls": [
-      "https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
-    "languages": [],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UQ8fe85DKBxrDA",
+    "name": "Mediaset Italia Australia",
+    "sources": {
+      "streams": [
+        "https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -358,18 +458,150 @@
         "https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tmL08cxsScFKuK",
+    "name": "NatureTime AU",
+    "sources": {
+      "streams": [
+        "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
+        "https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JHI3rKfCgi71TJ",
+    "name": "News24",
+    "sources": {
+      "streams": [
+        "https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KOv9UnCj3DwL9J",
+    "name": "News24 Weather",
+    "sources": {
+      "streams": [
+        "https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bBB6H09NGRVkHi",
+    "name": "News24 World",
+    "sources": {
+      "streams": [
+        "https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SyFiJ11h4Olpco",
+    "name": "Nick Jr Club AU",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nick-jr.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "Py1aaP2aWkSDdU",
+    "name": "NickToons 90s AU",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "704pRLMY62Vl2d",
+    "name": "NickToons AU",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "siYSLI1pawS79B",
     "name": "PBS History",
-    "stream_urls": [
-      "https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungau/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungau/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
-    "youtube_urls": [],
-    "languages": [],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aEA9HCmAFla92u",
+    "name": "PBS Science",
+    "sources": {
+      "streams": [
+        "https://amg02333-pbs-amg02333c13-samsung-au-6858.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x7UrDCBQovwcLc",
+    "name": "Project Runway",
+    "sources": {
+      "streams": [
+        "https://amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -381,7 +613,9 @@
         "https://amg01076-lightningintern-pulse-samsungau-4a45e.amagi.tv/playlist/amg01076-lightningintern-pulse-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -407,7 +641,9 @@
         "https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv/playlist/samsungau-rialtosamsungaustralia/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -475,7 +711,9 @@
         "https://amg13231-actve-amg13231c4-samsung-au-2990.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -487,7 +725,9 @@
         "https://amg00654-itv-amg00654c4-samsung-au-998.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-hotelinspector-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -499,7 +739,9 @@
         "https://amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtuna-samsungau/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "au",
     "isGeoBlocked": false
   },
@@ -511,21 +753,6 @@
         "https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8"
       ]
     },
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "I3kjTb3ubS1fvS",
-    "name": "TVSN",
-    "stream_urls": [
-      "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8"
-    ],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/SUQblAwSa8c"
-    ],
     "languages": [
       "eng"
     ],

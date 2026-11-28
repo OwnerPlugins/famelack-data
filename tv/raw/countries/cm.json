@@ -1,5 +1,19 @@
 [
   {
+    "nanoid": "mERwdxTysvLwsP",
+    "name": "ACN TV",
+    "sources": {
+      "streams": [
+        "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "cm",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ndVRRmZjXvgvtL",
     "name": "Allo Cine",
     "sources": {
@@ -9,7 +23,7 @@
     },
     "languages": [
       "eng",
-      "fre"
+      "fra"
     ],
     "country": "cm",
     "isGeoBlocked": false
@@ -43,26 +57,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GF2Bfo69Qjjy4t",
-    "name": "CRTV",
+    "nanoid": "3FlRRGzn9FXnl8",
+    "name": "CRTV News",
     "sources": {
       "streams": [
-        "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8"
+        "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng",
       "fra"
     ],
     "country": "cm",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3FlRRGzn9FXnl8",
-    "name": "CRTV News",
+    "nanoid": "j7JCn0NTCmpkYu",
+    "name": "CRTV Sports and Entertainment",
     "sources": {
       "streams": [
-        "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8"
+        "https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8"
       ]
     },
     "languages": [
@@ -94,46 +107,6 @@
         "https://streaming.lauradavemedia.com/ldm/index.m3u8"
       ]
     },
-    "languages": [
-      "fra"
-    ],
-    "country": "cm",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "I6Aibqu4gfNeTW",
-    "name": "TR24 Television",
-    "sources": {
-      "streams": [
-        "https://stream.it-innov.com/tr24/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "cm",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "I6Aibqu4gfNeTW",
-    "name": "TR24 Television",
-    "stream_urls": [
-      "https://stream.it-innov.com/tr24/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fra"
-    ],
-    "country": "cm",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "I6Aibqu4gfNeTW",
-    "name": "TR24 Television",
-    "stream_urls": [
-      "https://stream.it-innov.com/tr24/index.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "fra"
     ],

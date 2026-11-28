@@ -1,15 +1,32 @@
 [
   {
-    "nanoid": "hqQCWtb20XQEM3",
-    "name": "8Radio",
-    "stream_urls": [
-      "https://edge4.audioxi.com/8RADIO",
-      "https://stream.rcast.net/66127"
-    ],
-    "country": "ie",
+    "nanoid": "0Zq03FEvto8tQM",
+    "name": "[ vinyl stacks ]",
+    "sources": {
+      "streams": [
+        "https://vinylstacks.uncool.club/vinyl-stacks.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hqQCWtb20XQEM3",
+    "name": "8Radio",
+    "sources": {
+      "streams": [
+        "https://stream.rcast.net/66127",
+        "https://edge4.audioxi.com/8RADIO"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5R5gmdp4tHAKBA",
@@ -21,18 +38,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "0Zq03FEvto8tQM",
-    "name": "[ vinyl stacks ]",
-    "stream_urls": [
-      "https://vinylstacks.uncool.club/vinyl-stacks.mp3"
     ],
     "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EZ9YJwYA6a7VaJ",
@@ -45,7 +53,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tx3jHy31jDUjnT",
@@ -57,7 +67,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "feq5uGAEB4sSyp",
@@ -97,31 +109,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "N8NpfamJga6X6D",
-    "name": "C103 North",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/C103"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "KJdvILkIR8TsPP",
-    "name": "C103 West",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/C103West"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IFNjI9xsxM2MCX",
@@ -133,7 +123,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BcpSzWbWE8Q4Y9",
@@ -160,7 +152,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LVJGLeNIGixxtj",
@@ -172,7 +166,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n45oPLWVAvz7IV",
@@ -184,19 +180,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "npa3yC7oU9nNiI",
-    "name": "Cork's 96FM",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/96fm"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "npa3yC7oU9nNiI",
@@ -222,7 +208,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5G3TQ3Ltiwxr8M",
@@ -234,18 +222,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "eoUrH3mkbZCEMb",
-    "name": "Deep House Radio",
-    "stream_urls": [
-      "https://streaming.shoutcast.com/dhr"
     ],
     "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xgULJTh8q1MoMK",
@@ -257,7 +236,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4DybW8uyeCPpww",
@@ -269,7 +250,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NKCPcvtNWDZcWy",
@@ -281,18 +264,23 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Pa2GTrOnXf5c9j",
-    "name": "Dublin's 98FM Dance",
-    "stream_urls": [
-      "https://edge.audioxi.com/98DANCE"
     ],
     "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "M4WjCTND6Sfdst",
+    "name": "Dublin's 98FM",
+    "sources": {
+      "streams": [
+        "https://stream.audioxi.com/98"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pa2GTrOnXf5c9j",
@@ -319,7 +307,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OjZ5IPOvlB54mS",
@@ -346,31 +336,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "SLsvMkxePtUay1",
-    "name": "Dublin's Q102 80s",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/Q10280s"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "YaOXMvRieeAmy7",
-    "name": "East Coast FM",
-    "sources": {
-      "streams": [
-        "https://live-bauerie.sharp-stream.com/EASTCOAST"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ouYwwOFZI5sdbb",
@@ -383,7 +351,9 @@
     "languages": [
       "eng",
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8BWI69LawY12e3",
@@ -395,19 +365,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "DifYt4vWMtDqfm",
-    "name": "Galway Bay FM",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/galwaybay.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ehoscFCaksi6N6",
@@ -420,7 +380,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ip6WCQzUwEEvTj",
@@ -432,7 +394,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rebMTc9EgLpskJ",
@@ -444,18 +408,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rtXCpesXdB52eB",
     "name": "Highland Radio",
-    "stream_urls": [
-      "https://edge.audioxi.com/HIGHLAND"
-    ],
-    "country": "ie",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DW9URQKmCzLvs4",
@@ -467,7 +436,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ovdJxPZaBvHFUv",
@@ -479,7 +450,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LbCCxSyc2HgGC9",
@@ -492,7 +465,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RI2NnVH9WioqoK",
@@ -504,7 +479,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "axOM4yS33ONwMM",
@@ -516,7 +493,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WOXHcrLbcoLrQh",
@@ -528,43 +507,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "GIKOTIWnWl4zSl",
-    "name": "Limerick's Live 95FM",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/Live95fm"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "5dzIAXfcgqsz5v",
-    "name": "LMFM",
-    "sources": {
-      "streams": [
-        "https://wg.cdn.tibus.net/LMFM"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Zbh5N9QzxUVbYV",
-    "name": "LMFM Country Express",
-    "sources": {
-      "streams": [
-        "https://gbradio.cdn.tibus.net/LMFMCountry"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GIKOTIWnWl4zSl",
@@ -618,7 +563,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VD1zxsXrNwOAQO",
@@ -626,13 +573,15 @@
     "sources": {
       "streams": [
         "https://direct.sharp-stream.com/midwestfmie.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIO.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIO.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8FPsEoAjfNAfbn",
@@ -640,42 +589,6 @@
     "sources": {
       "streams": [
         "https://strw3.openstream.co/939"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "ASfTtTtO52eA97",
-    "name": "MPB Radio 1",
-    "sources": {
-      "streams": [
-        "https://sc.mpbnl.nl/radio1.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "I87BHCj2Gjy2yc",
-    "name": "MPB Radio 1 MixMingle",
-    "sources": {
-      "streams": [
-        "https://radiozender.mpbnetwerken.nl/radio1mixmingle.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "ASfTtTtO52eA97",
-    "name": "MPB Radio 1",
-    "sources": {
-      "streams": [
-        "https://sc.mpbnl.nl/radio1.mp3"
       ]
     },
     "languages": [
@@ -694,41 +607,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "hMY5FdH2Fck6FH",
-    "name": "MPB Radio 2 90s & 00s",
-    "sources": {
-      "streams": [
-        "https://sc.mpbnl.nl/radio2-90s00s.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "1pJoOJKbArEWg2",
-    "name": "MPB Radio 2 Christmas",
-    "stream_urls": [
-      "https://radiozender.mpbnetwerken.nl/radio2xmas.mp3"
     ],
     "country": "ie",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "BjlPcSl3jYYqNy",
-    "name": "MPB Radio 2 Easy",
-    "stream_urls": [
-      "https://sc.mpbnl.nl/radio2easy.mp3"
-    ],
-    "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hMY5FdH2Fck6FH",
@@ -745,40 +626,35 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lyvDPWoa3XrMBP",
-    "name": "MPB Radio 2 Ulster",
+    "nanoid": "lL27G6Gv0XTZwb",
+    "name": "Near FM",
     "sources": {
       "streams": [
-        "https://radiozender.mpbnetwerken.nl/radioulster.mp3"
+        "https://nearfm-radiohosting.radioca.st/stream.mp3",
+        "https://vdo.ssl-stream.com:3550/live/nearfmlive.m3u8"
       ]
     },
     "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "lL27G6Gv0XTZwb",
-    "name": "Near FM",
-    "stream_urls": [
-      "https://nearfm-radiohosting.radioca.st/stream.mp3"
-    ],
-    "country": "ie",
-    "languages": [
       "eng",
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pyaKMvXOAgT2ti",
     "name": "Newstalk",
-    "stream_urls": [
-      "https://edge.audioxi.com/NT",
-      "https://live-bauerie.sharp-stream.com/NTAAC"
-    ],
-    "country": "ie",
+    "sources": {
+      "streams": [
+        "https://edge.audioxi.com/NT",
+        "https://live-bauerie.sharp-stream.com/NTAAC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "glOMYEbPpKBH6s",
@@ -790,7 +666,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "v2itrElss1Ae01",
@@ -802,7 +680,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cZt1JelZSCis8Q",
@@ -814,7 +694,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mxjRtdEP3pWIRF",
@@ -826,7 +708,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lSPinMoDHJKOMh",
@@ -838,7 +722,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kaufBQw0LrAxot",
@@ -850,7 +736,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hb8Ejul6fjeDxN",
@@ -862,7 +750,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ISsekweqpwXLBJ",
@@ -874,7 +764,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CljqWNvKGFTX62",
@@ -886,7 +778,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fMVgTtvUHCXWYG",
@@ -898,7 +792,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fbI7y88Xo8Qc03",
@@ -910,43 +806,24 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "689gidKqVdid7f",
-    "name": "Pacific FM",
-    "sources": {
-      "streams": [
-        "https://radiozender.mpbnetwerken.nl/pacificfm"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "wodcSJC2tR98zB",
-    "name": "Pacific FM Relax",
-    "sources": {
-      "streams": [
-        "https://radiozender.mpbnetwerken.nl/pacificfm-relax"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PIJGLyayq5qtWj",
     "name": "Planet Radio Ireland",
-    "stream_urls": [
-      "https://media.planetradio.ie/radio/8000/ACC",
-      "https://media.planetradio.ie/radio/8000/OnAir"
-    ],
-    "country": "ie",
+    "sources": {
+      "streams": [
+        "https://media.planetradio.ie/radio/8000/OnAir",
+        "https://media.planetradio.ie/radio/8000/ACC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mHd0JBheXoJfV4",
@@ -958,7 +835,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qO64FGES1RQgU4",
+    "name": "RabbitHole Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/c88dha3fmzzuv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nSn6e4mV5HDnnd",
@@ -970,31 +863,9 @@
     },
     "languages": [
       "pol"
-    ]
-  },
-  {
-    "nanoid": "73QDZTariKCLOz",
-    "name": "Radio Kerry",
-    "sources": {
-      "streams": [
-        "https://edge.audioxi.com/KERRY"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "mfS4owe17ioU6d",
-    "name": "Radio Nova",
-    "sources": {
-      "streams": [
-        "https://stream.audioxi.com/NOVA"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dqgpm0cnwpx3gJ",
@@ -1007,7 +878,9 @@
     "languages": [
       "eng",
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jVgK2VRKpI9sRR",
@@ -1020,7 +893,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9J67KkobCQXYss",
@@ -1033,7 +908,24 @@
     },
     "languages": [
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LfRed8QCIl1biC",
+    "name": "Red FM",
+    "sources": {
+      "streams": [
+        "https://edge.audioxi.com/RED",
+        "https://live-bauerie.sharp-stream.com/REDAAC"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KeEMS6vwSWvwRh",
@@ -1045,7 +937,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xhOtWeYFaf0z2k",
@@ -1057,20 +951,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R6v0EpXwLAKWYE",
     "name": "RTÉ 2fm",
     "sources": {
       "streams": [
-        "https://icecast2.rte.ie/ie2fm",
-        "https://icecast.rte.ie/2fm"
+        "https://icecast.rte.ie/2fm",
+        "https://icecast2.rte.ie/ie2fm"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5PgEW5jgUv8O4T",
@@ -1082,7 +980,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YHWY2jjPOnW9du",
@@ -1094,21 +994,26 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3QrHj4eie1hoFp",
     "name": "RTÉ Radio 1",
-    "stream_urls": [
-      "https://icecast1.rte.ie/radio1",
-      "https://icecast.rte.ie/radio1",
-      "https://icecast.rte.ie/ieradio1"
-    ],
-    "country": "ie",
+    "sources": {
+      "streams": [
+        "https://icecast.rte.ie/ieradio1",
+        "https://icecast.rte.ie/radio1",
+        "https://icecast1.rte.ie/radio1"
+      ]
+    },
     "languages": [
       "eng",
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hB2x092SdhmhPs",
@@ -1120,7 +1025,9 @@
     },
     "languages": [
       "gle"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "twtWwB9zK8PXfb",
@@ -1132,19 +1039,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "S2JRLH3f1LUS75",
-    "name": "Shannonside FM",
-    "sources": {
-      "streams": [
-        "https://edge.audioxi.com/SHANNONSIDE"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cm4HYwkAc0o747",
@@ -1157,19 +1054,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "YDRJxn5W6V0NKZ",
-    "name": "South East Radio",
-    "sources": {
-      "streams": [
-        "https://edge4.audioxi.com/SOUTHEAST"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L6DQBwoo4JeeDQ",
@@ -1181,21 +1068,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yIE7HPksTvGqA4",
     "name": "SPIN South West",
     "sources": {
       "streams": [
-        "https://live-bauerie.sharp-stream.com/SW",
         "https://stream.audioxi.com/SW",
-        "https://edge.audioxi.com/SW"
+        "https://edge.audioxi.com/SW",
+        "https://live-bauerie.sharp-stream.com/SW"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1rQgxlEDIGgrMj",
@@ -1207,19 +1098,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "xMM8PvjztRQWmc",
-    "name": "The Sound of Ireland",
+    "nanoid": "b0njhbSnrjBN4w",
+    "name": "The Zone Dublin",
     "sources": {
       "streams": [
-        "https://christmasfm.cdnstream1.com/2548_128.mp3"
+        "https://uk1.internet-radio.com/proxy/thezone/stream"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KDv4bTnQraRJh0",
@@ -1231,19 +1126,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "GMd5oUKQrpfQWc",
-    "name": "Tipp FM",
-    "sources": {
-      "streams": [
-        "https://edge.audioxi.com/TIPPFM"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HLkLJ5gYeRuMQF",
@@ -1255,34 +1140,41 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R0hzPW9rfDKvmm",
     "name": "Today FM",
     "sources": {
       "streams": [
-        "https://stream.audioxi.com/TD",
         "https://pri.gocaster.net/td",
-        "https://live-bauerie.sharp-stream.com/TDAAC"
+        "https://live-bauerie.sharp-stream.com/TDAAC",
+        "https://stream.audioxi.com/TD"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DdeohAYR3iLj8X",
     "name": "Today FM 80s",
-    "stream_urls": [
-      "https://edge3.audioxi.com/T80",
-      "https://live-bauerie.sharp-stream.com/T80",
-      "https://stream.audioxi.com/T80"
-    ],
-    "country": "ie",
+    "sources": {
+      "streams": [
+        "https://live-bauerie.sharp-stream.com/T80",
+        "https://stream.audioxi.com/T80",
+        "https://edge3.audioxi.com/T80"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LJoj1zFr8ylnX8",
@@ -1294,7 +1186,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ELEss9FYd3a5gA",
@@ -1306,18 +1200,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "enAdKIQj7LOK1p",
-    "name": "TrancePulse Dublin",
-    "stream_urls": [
-      "https://stream.trance.ie:8443/stream"
     ],
     "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "enAdKIQj7LOK1p",
@@ -1343,30 +1228,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ZeCjKTiek5WnQC",
-    "name": "West Limerick 102 FM",
-    "sources": {
-      "streams": [
-        "https://s29.myradiostream.com/17796/listen.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "rRNc82JSVx3uuH",
-    "name": "West Side Radio",
-    "stream_urls": [
-      "https://radiozender.mpbnetwerken.nl/westsideradio.mp3"
     ],
     "country": "ie",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cq7uJ5BdospOsX",
@@ -1378,17 +1242,22 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "U7ek95nOL9isnB",
-    "name": "WLR FM",
-    "stream_urls": [
-      "https://live-bauerie.sharp-stream.com/WLRAAC"
     ],
     "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hr4t6ThfRPnekp",
+    "name": "WNSR",
+    "sources": {
+      "streams": [
+        "https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
   }
 ]

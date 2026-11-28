@@ -98,12 +98,29 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "77E2xhr3RrP82t",
-    "name": "Cartoon Network Nederland",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/xKqbuWWOFTs"
+    "nanoid": "3BGLu8dLLxyug1",
+    "name": "BTL TV",
+    "sources": {
+      "streams": [
+        "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "pan",
+      "urd"
     ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iuwB8cRf8NcBWz",
+    "name": "BVN",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8"
+      ]
+    },
     "languages": [
       "nld"
     ],
@@ -140,56 +157,72 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "uC0jraL1VNPnXr",
+    "name": "DocuBox",
+    "sources": {
+      "streams": [
+        "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cihRbiX7gws0cD",
+    "name": "FashionBox",
+    "sources": {
+      "streams": [
+        "https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QC400UPdsbVwAc",
+    "name": "Fast&FunBox",
+    "sources": {
+      "streams": [
+        "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WFwHBC1wCRvRfv",
+    "name": "FightBox",
+    "sources": {
+      "streams": [
+        "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
+        "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qCNy2ojifNspg9",
     "name": "FomixTV",
-    "stream_urls": [
-      "https://stream.fomixmedia.nl/FomixTV/video.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://stream.fomixmedia.nl/FomixTV/video.m3u8"
+      ]
+    },
     "languages": [
       "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "FsqGCMRqEpSuHU",
-    "name": "FilmBox+ Emotion Adria",
-    "sources": {
-      "streams": [
-        "https://webtvstream.bhtelecom.ba/hls7/filmbox_extra.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mTMVPOuf7uKRkN",
-    "name": "FilmBox+ Hits Adria",
-    "sources": {
-      "streams": [
-        "https://webtvstream.bhtelecom.ba/hls7/filmbox_premium.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KcN1k5dKr2fSSJ",
-    "name": "FilmBox+ Love & Crime Adria",
-    "sources": {
-      "streams": [
-        "https://webtvstream.bhtelecom.ba/hls7/filmbox_stars.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "nl",
     "isGeoBlocked": false
@@ -322,49 +355,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vZH696VcUAzk3F",
-    "name": "Ideaal TV",
+    "nanoid": "CRZbysFo83yVVC",
+    "name": "INFAST",
     "sources": {
       "streams": [
-        "https://ms2.mx-cd.net/dtv-09/236-2051366/Ideaal_TV.smil/playlist.m3u8"
+        "https://amg00861-amg00861c5-firetv-us-4727.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-terncloud-amg00861c5-cineverse-us-963.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestyleushd-cineverseus/playlist.m3u8",
+        "https://insighttv-samsung-canada.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "pIJy4qNygbTeDA",
-    "name": "INFAST",
-    "stream_urls": [
-      "https://amg00861-amg00861c5-firetv-us-4727.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c11-rlaxx-uk-3950.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c5-cineverse-us-963.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestyleushd-cineverseus/playlist.m3u8",
-      "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8",
-      "https://amg00861-terninternation-lifestyle-samsungnz-e3zqy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungnz/playlist.m3u8",
-      "https://insighttv-samsung-canada.amagi.tv/playlist.m3u8",
-      "https://insighttv-samsung-us.amagi.tv/playlist.m3u8",
-      "https://lifestyle-rakuten.amagi.tv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "xhShEAoVCAmfV9",
-    "name": "INTRAVEL",
-    "stream_urls": [
-      "https://amg00861-amg00861c10-firetv-us-4726.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c22-stirr-us-8773.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "eng"
     ],
@@ -374,28 +373,13 @@
   {
     "nanoid": "YJ0VLCpIyYcZ5V",
     "name": "InTrouble",
-    "stream_urls": [
-      "https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-introublehd-cineverseus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "vLYBd6T3WIHsHx",
-    "name": "INWILD",
-    "stream_urls": [
-      "https://amg00861-amg00861c7-firetv-us-4725.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8",
-      "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-introublehd-cineverseus/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -421,14 +405,13 @@
   {
     "nanoid": "ioi3DtFwnFosJO",
     "name": "InWonder",
-    "stream_urls": [
-      "https://amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00861-terncloud-amg00861c4-cineverse-us-962.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderushd-cineverseus/playlist.m3u8",
-      "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8",
-      "https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg00861-terncloud-amg00861c4-cineverse-us-962.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderushd-cineverseus/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -705,10 +688,11 @@
   {
     "nanoid": "Mgcwl4ZNsvp5P5",
     "name": "Omroep Peelrand",
-    "stream_urls": [
-      "https://highvolume02.streampartner.nl/omroeplingewaard_1/omroeplingewaard_1/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "nld"
     ],
@@ -991,7 +975,9 @@
         "https://ms10.mx-cd.net/tv/141-573565/Podium_Rotterdam.smil/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "nld"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1150,34 +1136,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CZnHYlnJ5o4fmb",
-    "name": "RTV Rijnmond Extra",
-    "sources": {
-      "streams": [
-        "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Y3tRl2FeGVTyQz",
-    "name": "RTV SLOS",
-    "sources": {
-      "streams": [
-        "https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "SgwTXtRwTwkQgJ",
     "name": "RTV Utrecht",
     "sources": {
@@ -1197,20 +1155,6 @@
     "sources": {
       "streams": [
         "https://dt4pogjgi3q8s.cloudfront.net/nlpo/clr-nlpo/rtvveluwezoom/index.m3u8"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UyWYSAuGPQ1FRF",
-    "name": "RTV Westerwolde",
-    "sources": {
-      "streams": [
-        "https://media.rtvwesterwolde.nl/hls/live/index.m3u8"
       ]
     },
     "languages": [
@@ -1262,18 +1206,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uijzEdZpPY4boJ",
-    "name": "Samen1 TV",
+    "nanoid": "gWYRYemYkNyMGQ",
+    "name": "SBS6 Classics",
     "sources": {
       "streams": [
-        "https://server-67.stream-server.nl:1936/Samen1TV/Samen1TV/playlist.m3u8"
+        "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8"
       ]
     },
     "languages": [
       "nld"
     ],
     "country": "nl",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "4qAiXmvkgXlKqP",
@@ -1297,45 +1241,6 @@
         "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
       ]
     },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "y9se3kSGZxxBBD",
-    "name": "Slotstad TV",
-    "stream_urls": [
-      "https://d3eq9mufmyqgh4.cloudfront.net/nlpo/clr-nlpo/slotstadtv/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "O0kpowmkTJLDCA",
-    "name": "SRC TV",
-    "stream_urls": [
-      "https://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dAXeuFzPs6OaT0",
-    "name": "StreekTV",
-    "stream_urls": [
-      "https://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8"
-    ],
-    "youtube_urls": [],
     "languages": [
       "nld"
     ],
@@ -1399,17 +1304,32 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zwLGJanTObFHRP",
-    "name": "TV Rain",
-    "stream_urls": [
-      "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "8C51NnX0GtN4iN",
+    "name": "TMF HD FAST",
+    "sources": {
+      "streams": [
+        "https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8"
+      ]
+    },
     "languages": [
-      "rus"
+      "nld"
     ],
     "country": "nl",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "80Bzo5gghASeEz",
+    "name": "TV Ellef",
+    "sources": {
+      "streams": [
+        "https://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kFgkTaYcE0JGsc",
@@ -1448,7 +1368,9 @@
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungnl/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1474,7 +1396,9 @@
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-wickedtunanl-samsungnl/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1486,90 +1410,6 @@
         "https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
         "https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8",
         "https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Uy8f511cabw3PO",
-    "name": "XITE Classic Country",
-    "stream_urls": [
-      "https://pb-wgi5ljoabjgdm.akamaized.net/XITE_Countrys_Finest.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "lg0ULVC05kTeyK",
-    "name": "XITE Hits",
-    "stream_urls": [
-      "https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8",
-      "https://d726x48n2pd5h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/XITE_Hits.m3u8",
-      "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "deu",
-      "eng",
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "abPBKm0GzY1nFR",
-    "name": "XITE Just Chill",
-    "stream_urls": [
-      "https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SEl1ifpNBzGggm",
-    "name": "XITE Reggae Vibes",
-    "stream_urls": [
-      "https://dw2m7yrngfg8c.cloudfront.net/XITE_Reggae_Vibes.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Zc9qOiJNX7q0Hk",
-    "name": "XITE Rock x Metal",
-    "stream_urls": [
-      "https://amg01243-xite-amg01243c21-tcl-us-6483.playouts.now.amagi.tv/playlist.m3u8",
-      "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "T6K1OzxVu2js0L",
-    "name": "ZFM Zoetermeer TV",
-    "sources": {
-      "streams": [
-        "https://zfmzoetermeer.nl/live/master.m3u8"
       ]
     },
     "languages": [

@@ -9,7 +9,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qakjL8bFPG45Dj",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2XDwlLNAlxaVVQ",
@@ -33,7 +37,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2EiWjNfygJ4xXs",
@@ -45,7 +51,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QmlhBgNB9pQZ5i",
@@ -57,7 +65,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gwbK0rk7m5jZAb",
@@ -69,7 +79,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fi4MZu5pyvWe55",
@@ -81,7 +93,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "31bcD0CaBPrs4x",
@@ -93,7 +107,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7wd3RXpg9wuRQf",
@@ -105,7 +121,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cDfPyh3JF2FyW7",
@@ -117,19 +135,24 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UdybrAcH5pnzNf",
     "name": "CMC Radio",
-    "stream_urls": [
-      "https://radio-stream.cmc.com.hr:9011/autodj",
-      "https://radio-stream.cmc.com.hr:9011/live"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://radio-stream.cmc.com.hr:9011/autodj",
+        "https://radio-stream.cmc.com.hr:9011/live"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YQUjX7awu0dQaL",
@@ -141,7 +164,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tjNrtIZpluuayp",
@@ -167,7 +192,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ER4G1yjjMc8dhG",
@@ -179,7 +206,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "acAcU6G1WSINJ0",
@@ -191,159 +220,185 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wqjr0eTavPmdvg",
     "name": "HRT Glas Hrvatske",
     "sources": {
       "streams": [
-        "https://27863.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
-        "https://28563.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
+        "https://27823.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
+        "https://29103.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEOFCROATIAAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HB21Dq9eZ4TanC",
     "name": "HRT Radio 1",
     "sources": {
       "streams": [
-        "https://28563.live.streamtheworld.com/PROGRAM1AAC_SC",
-        "https://22183.live.streamtheworld.com/PROGRAM1AAC_SC",
+        "https://22733.live.streamtheworld.com/PROGRAM1AAC_SC",
+        "https://27873.live.streamtheworld.com/PROGRAM1AAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1AAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fzD20dFIGkimcT",
     "name": "HRT Radio 2",
     "sources": {
       "streams": [
-        "https://25643.live.streamtheworld.com/PROGRAM2AAC_SC",
-        "https://25453.live.streamtheworld.com/PROGRAM2AAC_SC",
+        "https://22733.live.streamtheworld.com/PROGRAM2AAC_SC",
+        "https://28563.live.streamtheworld.com/PROGRAM2AAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2AAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pm9rhwXxJha1D1",
     "name": "HRT Radio 3",
     "sources": {
       "streams": [
-        "https://21633.live.streamtheworld.com/PROGRAM3AAC_SC",
-        "https://27743.live.streamtheworld.com/PROGRAM3AAC_SC",
+        "https://27863.live.streamtheworld.com/PROGRAM3AAC_SC",
+        "https://27913.live.streamtheworld.com/PROGRAM3AAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3AAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DqWikoS0AgvnON",
     "name": "HRT Radio Dubrovnik",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIKAAC_SC",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIK.mp3"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://29053.live.streamtheworld.com/DUBROVNIKAAC_SC",
+        "https://22183.live.streamtheworld.com/DUBROVNIKAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIKAAC_SC"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0s5FNRmk07oVzh",
     "name": "HRT Radio Knin",
     "sources": {
       "streams": [
-        "https://25683.live.streamtheworld.com/KNINAAC_SC",
-        "https://28513.live.streamtheworld.com/KNINAAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KNINAAC_SC"
+        "https://27823.live.streamtheworld.com/KNINAAC_SC",
+        "https://21633.live.streamtheworld.com/KNINAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KNIN.mp3"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kUPRkHCPn8MZCW",
     "name": "HRT Radio Osijek",
     "sources": {
       "streams": [
-        "https://27753.live.streamtheworld.com/OSIJEKAAC_SC",
-        "https://25643.live.streamtheworld.com/OSIJEKAAC_SC",
+        "https://27743.live.streamtheworld.com/OSIJEKAAC_SC",
+        "https://25603.live.streamtheworld.com/OSIJEKAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/OSIJEKAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bP83t079dPGLty",
     "name": "HRT Radio Pula",
     "sources": {
       "streams": [
-        "https://22733.live.streamtheworld.com/PULAAAC_SC",
-        "https://25553.live.streamtheworld.com/PULAAAC_SC",
+        "https://28513.live.streamtheworld.com/PULAAAC_SC",
+        "https://29103.live.streamtheworld.com/PULAAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/PULAAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XpaK5DCH51yLYM",
     "name": "HRT Radio Rijeka",
     "sources": {
       "streams": [
-        "https://28513.live.streamtheworld.com/RIJEKAAAC_SC",
-        "https://25553.live.streamtheworld.com/RIJEKAAAC_SC",
+        "https://28503.live.streamtheworld.com/RIJEKAAAC_SC",
+        "https://25643.live.streamtheworld.com/RIJEKAAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/RIJEKAAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jeWxaxy8EDd2mq",
     "name": "HRT Radio Sljeme",
     "sources": {
       "streams": [
-        "https://23543.live.streamtheworld.com/SLJEMEAAC_SC",
+        "https://28573.live.streamtheworld.com/SLJEMEAAC_SC",
         "https://25533.live.streamtheworld.com/SLJEMEAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEMEAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gx0AAszJmMRYG2",
     "name": "HRT Radio Split",
     "sources": {
       "streams": [
-        "https://22193.live.streamtheworld.com/SPLITAAC_SC",
-        "https://23543.live.streamtheworld.com/SPLITAAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SPLITAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SPLITAAC_SC",
+        "https://25553.live.streamtheworld.com/SPLITAAC_SC",
+        "https://25703.live.streamtheworld.com/SPLITAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XZu6TbNgd8mT5R",
@@ -351,13 +406,15 @@
     "sources": {
       "streams": [
         "https://28563.live.streamtheworld.com/ZADARAAC_SC",
-        "https://25603.live.streamtheworld.com/ZADARAAC_SC",
+        "https://25453.live.streamtheworld.com/ZADARAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ZADARAAC_SC"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vquEV5RSgSZ884",
@@ -370,7 +427,23 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8t4jHNL3INqtZL",
+    "name": "Hrvatski Radio Vukovar",
+    "sources": {
+      "streams": [
+        "https://live.hrv.hr:8000/hrv"
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VLlkKsapHvYLs8",
@@ -397,20 +470,9 @@
     },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "ZQu9KTGPIK7jSh",
-    "name": "Laganini Narodni i Folk Radio",
-    "sources": {
-      "streams": [
-        "https://sonic1-rbx.cloud-center.ro:8026/stream",
-        "https://sonic1-rbx.cloud-center.ro/8026/stream"
-      ]
-    },
-    "languages": [
-      "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QUwrYkWv7ONruP",
@@ -422,7 +484,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dnYJwBeQwlHGDe",
@@ -434,20 +498,24 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q2OgRZAbqVkwPr",
     "name": "Otvoreni Fitness",
     "sources": {
       "streams": [
-        "https://stream.otvoreni.hr/fitness",
-        "https://stream2.otvoreni.hr/fitness"
+        "https://stream2.otvoreni.hr/fitness",
+        "https://stream.otvoreni.hr/fitness"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hIyqZxTCL1mYHG",
@@ -459,19 +527,24 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gDdrQVDZs6Jj9E",
     "name": "Otvoreni Love",
-    "stream_urls": [
-      "https://stream2.otvoreni.hr/love",
-      "https://stream.otvoreni.hr/love"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://stream2.otvoreni.hr/love",
+        "https://stream.otvoreni.hr/love"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WhVIabZKklnTY0",
@@ -479,13 +552,15 @@
     "sources": {
       "streams": [
         "https://stream.otvoreni.hr/otvoreni",
-        "https://stream.otvoreni.hr/stream48",
-        "https://stream2.otvoreni.hr/otvoreni"
+        "https://stream2.otvoreni.hr/otvoreni",
+        "https://stream.otvoreni.hr/stream48"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9sZZWOUA8MLiZ9",
@@ -497,7 +572,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kMyV8u6RAW6uXo",
@@ -509,7 +586,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1yibmQaKFU3fUi",
@@ -521,7 +600,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6U0lnU1QIVjZBu",
@@ -533,18 +614,9 @@
     },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "PeaJOvT60EFmZM",
-    "name": "Radio 92 FM",
-    "stream_urls": [
-      "https://onlineradiobox.com/json/hr/92fm/play"
     ],
     "country": "hr",
-    "languages": [
-      "hrv"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2P3efw9yaznrmf",
@@ -556,63 +628,23 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "020tniZRgxq36S",
     "name": "Radio BNM",
-    "stream_urls": [
-      "https://onlineradiobox.com/json/hr/bnm/play",
-      "https://c2.hostingcentar.com/streams/bnmradio/"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://onlineradiobox.com/json/hr/bnm/play"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "oaNszz4wNqhXZD",
-    "name": "Radio BNM Chill",
-    "stream_urls": [
-      "https://c2.hostingcentar.com/streams/bnm-chill/"
     ],
     "country": "hr",
-    "languages": [
-      "hrv"
-    ]
-  },
-  {
-    "nanoid": "tv5mTOVCx0VmUB",
-    "name": "Radio BNM Off Air",
-    "stream_urls": [
-      "https://c2.hostingcentar.com/streams/bnm-off-air/"
-    ],
-    "country": "hr",
-    "languages": [
-      "hrv"
-    ]
-  },
-  {
-    "nanoid": "3SwJKkgLki5U8W",
-    "name": "Radio BNM Pop",
-    "stream_urls": [
-      "https://c2.hostingcentar.com/streams/bnm-pop/"
-    ],
-    "country": "hr",
-    "languages": [
-      "hrv"
-    ]
-  },
-  {
-    "nanoid": "dvyIwqGprDaiJE",
-    "name": "Radio BNM Rock",
-    "stream_urls": [
-      "https://c2.hostingcentar.com/streams/bnm-rock/"
-    ],
-    "country": "hr",
-    "languages": [
-      "hrv"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "35HxzZm2l824PF",
@@ -624,7 +656,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ekLYpQ0Uhm7U0R",
@@ -637,7 +671,23 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S1My599HPic6G6",
+    "name": "Radio Đakovo",
+    "sources": {
+      "streams": [
+        "https://ec2s.crolive.com.hr:8305/stream"
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "balW8LZ0rfC1MF",
@@ -649,7 +699,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FUY9OkdMfDMoYz",
@@ -661,7 +713,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RxAH0ff06qSuBc",
@@ -673,7 +727,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NbrIN14nv18eDD",
@@ -685,7 +741,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6XHz6K81EYgViB",
@@ -697,7 +755,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m6LIG7DWBydmIw",
@@ -709,30 +769,23 @@
     },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "g4NDz2KxS5rPyt",
-    "name": "Radio Korzo",
-    "stream_urls": [
-      "https://c2.hostingcentar.com/streams/radiokorzo/stream/premium.pls",
-      "https://c2.hostingcentar.com/streams/radiokorzo/stream"
     ],
     "country": "hr",
-    "languages": [
-      "hrv"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F6iaAQDMSpGwje",
     "name": "Radio Križevci 96.6 FM",
-    "stream_urls": [
-      "https://s8.iqstreaming.com:8048/stream"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://s8.iqstreaming.com:8048/stream"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gy63BgOsn2Kcvc",
@@ -744,7 +797,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bfJuK6DOpoNfL4",
@@ -755,20 +810,27 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KplklZgtg6Iuvd",
     "name": "Radio Max",
-    "stream_urls": [
-      "https://azuracast.novi-net.net/radio/8010/radiomax.aac"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://azuracast.novi-net.net/listen/radiomax/radiomax.aac",
+        "https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3",
+        "https://azuracast.novi-net.net/radio/8010/radiomax.aac"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0qMCniaeMxno4Y",
@@ -780,7 +842,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PHyw35HL8fAJTJ",
@@ -792,7 +856,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VbE3cjXw4oEuYK",
@@ -804,7 +870,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GgBDdTEfmfuiv5",
@@ -816,7 +884,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zvNAZ8mEBaolxH",
@@ -828,7 +898,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rTsug8N6ieP4w5",
@@ -839,9 +911,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ffswj05Rlghaa7",
@@ -853,19 +927,23 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "vulKGlgMoxu8fL",
-    "name": "Radio Roža",
+    "nanoid": "bBZSGA6ZO2vdqI",
+    "name": "Radio Rojc",
     "sources": {
       "streams": [
-        "https://stream.radio-roza.org/live.mp3"
+        "https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8"
       ]
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lUQveWWvwZWqCR",
@@ -876,9 +954,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hHpcoeIkV8r5PH",
@@ -890,7 +970,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9huibB6VQFdQjl",
@@ -902,7 +984,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9uKFd6KpO6Bjxn",
@@ -914,19 +998,9 @@
     },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "YufILQ1cHtprae",
-    "name": "Radio Tvornica",
-    "sources": {
-      "streams": [
-        "https://c8.hostingcentar.com/streams/radiotvornica"
-      ]
-    },
-    "languages": [
-      "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iVaHFtbXZOtOkd",
@@ -938,7 +1012,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GTKwkQ9bANoWNR",
@@ -950,18 +1026,9 @@
     },
     "languages": [
       "hrv"
-    ]
-  },
-  {
-    "nanoid": "S1My599HPic6G6",
-    "name": "Radio Đakovo",
-    "stream_urls": [
-      "https://ec2s.crolive.com.hr:8305/stream"
     ],
     "country": "hr",
-    "languages": [
-      "hrv"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qUu0n3pviA1tMH",
@@ -973,7 +1040,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5uPnx6Xe0bkBG4",
@@ -985,7 +1054,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YqmdNGhK0YeZlk",
@@ -997,7 +1068,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "toPhAmzyw159oT",
@@ -1009,18 +1082,23 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "01QlQpbVZMsqQa",
     "name": "Top Radio",
-    "stream_urls": [
-      "https://c5.hostingcentar.com/streams/topradio/"
-    ],
-    "country": "hr",
+    "sources": {
+      "streams": [
+        "https://c5.hostingcentar.com/streams/topradio"
+      ]
+    },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "l4pTK7eyhS1hrF",
@@ -1031,9 +1109,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pTRNVCyw7cM9K2",
@@ -1044,9 +1124,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Um5ZzS56B5LuBh",
@@ -1057,9 +1139,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P5RlaF6vrdnMFn",
@@ -1070,9 +1154,11 @@
       ]
     },
     "languages": [
-      "hrv",
-      "eng"
-    ]
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5GcxaL24s9OVSf",
@@ -1084,7 +1170,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EX4QFk00o7gekH",
@@ -1096,7 +1184,9 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8vVaJR0DTCuOXD",
@@ -1108,6 +1198,8 @@
     },
     "languages": [
       "hrv"
-    ]
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
   }
 ]

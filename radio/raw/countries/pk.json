@@ -40,7 +40,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZkFfes0ptk7DiT",
@@ -52,90 +54,9 @@
     },
     "languages": [
       "urd"
-    ]
-  },
-  {
-    "nanoid": "FkKc5ACspwpNJ8",
-    "name": "FM 101 Islamabad",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:7008/stream"
     ],
     "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "FKfRnIHFQYLzoW",
-    "name": "FM 101 Karachi",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8048/stream"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "3tETNHeuHx6UOr",
-    "name": "FM 101 Khairpur",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8054/stream"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "F6nshPLuEFTyzV",
-    "name": "FM 101 Larkana",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8050/stream"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "MZaKpbetJfsmA3",
-    "name": "FM 101 Mithi",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8052/stream"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "HXRGic6bfAkJWn",
-    "name": "FM 101 Peshawar",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8070/relay"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd"
-    ]
-  },
-  {
-    "nanoid": "qrab62pAQvckCQ",
-    "name": "FM 101 Sargodha",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8040/relay"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pWXKK6DQnD0QqG",
@@ -147,7 +68,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9azNflYZVPvQZZ",
@@ -159,29 +82,9 @@
     },
     "languages": [
       "urd"
-    ]
-  },
-  {
-    "nanoid": "MNrCqySYBZmzBy",
-    "name": "FM 93 Karachi",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:7022/stream"
     ],
     "country": "pk",
-    "languages": [
-      "urd"
-    ]
-  },
-  {
-    "nanoid": "M3hOuw7wszI1GQ",
-    "name": "FM 93 Lahore",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:8088/stream"
-    ],
-    "country": "pk",
-    "languages": [
-      "urd"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pdErMkeZE1t7gU",
@@ -193,7 +96,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XMYbbpm3mF6jyk",
@@ -205,7 +110,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "p0qxohECoW5yTU",
@@ -217,7 +124,69 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3tETNHeuHx6UOr",
+    "name": "FM 101 Khairpur",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8054/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F6nshPLuEFTyzV",
+    "name": "FM 101 Larkana",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8050/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MZaKpbetJfsmA3",
+    "name": "FM 101 Mithi",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8052/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qrab62pAQvckCQ",
+    "name": "FM 101 Sargodha",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8040/relay"
+      ]
+    },
+    "languages": [
+      "eng",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cRyXwZiAdOKa74",
@@ -230,7 +199,9 @@
     "languages": [
       "eng",
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vS1SHtB0aFoDQV",
@@ -241,21 +212,26 @@
       ]
     },
     "languages": [
-      "urd",
-      "ara"
-    ]
+      "ara",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ImeGoJzEK3saea",
     "name": "Mera FM 107.4",
-    "stream_urls": [
-      "https://samaalhr107-itelservices.radioca.st/stream",
-      "https://samaakhi107-itelservices.radioca.st/stream"
-    ],
-    "country": "pk",
+    "sources": {
+      "streams": [
+        "https://samaakhi107-itelservices.radioca.st/stream",
+        "https://samaalhr107-itelservices.radioca.st/stream"
+      ]
+    },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4l1d0pGJgDSBxu",
@@ -287,6 +263,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5hRrFR1VIQgaR0",
+    "name": "Radio Pakistan FM 93 Gilgit",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8090/stream"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "MNrCqySYBZmzBy",
     "name": "Radio Pakistan FM 93 Karachi",
     "sources": {
@@ -296,7 +286,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "M3hOuw7wszI1GQ",
@@ -328,15 +320,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uw6GGOKmhZC7aO",
-    "name": "Radio Pakistan FM 101 Abbottabad",
+    "nanoid": "7YgpH4rCCZfaL7",
+    "name": "Radio Pakistan FM 93 Skardu",
     "sources": {
       "streams": [
-        "https://whmsonic.radio.gov.pk:8064/stream"
+        "https://whmsonic.radio.gov.pk:8104/stream"
       ]
     },
     "languages": [
-      "pus",
       "urd"
     ],
     "country": "pk",
@@ -418,6 +409,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "SYPieEuzzn4vnc",
+    "name": "Radio Pakistan FM 101 Kohat",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8068/stream"
+      ]
+    },
+    "languages": [
+      "pus",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3VhlmOjC8nkhum",
     "name": "Radio Pakistan FM 101 Mirpur",
     "sources": {
@@ -476,6 +482,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "eWtXSiizx6sRIl",
+    "name": "Radio Pakistan Gilgit MW 1512",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8082/stream"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Ebfs6UDzxdg8Tk",
     "name": "Radio Pakistan Hyderabad",
     "sources": {
@@ -484,9 +504,11 @@
       ]
     },
     "languages": [
-      "urd",
-      "snd"
-    ]
+      "snd",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F8O0GFDlgRrcSO",
@@ -497,21 +519,41 @@
       ]
     },
     "languages": [
-      "urd",
-      "eng"
-    ]
+      "eng",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TkcOfg6dyeQvPa",
-    "name": "Radio Pakistan Karachi",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:7000/MW639khi"
+    "name": "Radio Pakistan Karachi MW 639",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:7000/MW639khi"
+      ]
+    },
+    "languages": [
+      "snd",
+      "urd"
     ],
     "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MYw14fqsVCRg51",
+    "name": "Radio Pakistan Khuzdar MW 567",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8062/stream"
+      ]
+    },
     "languages": [
-      "urd",
-      "snd"
-    ]
+      "bal",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "00mY7YvJDF8aan",
@@ -538,7 +580,9 @@
     },
     "languages": [
       "urd"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ssd7R4vQVLt1jE",
@@ -578,9 +622,11 @@
       ]
     },
     "languages": [
-      "urd",
-      "pus"
-    ]
+      "pus",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EbvbtLexYlIiSO",
@@ -606,9 +652,11 @@
       ]
     },
     "languages": [
-      "urd",
-      "bal"
-    ]
+      "bal",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sdMY4flbuIK1i6",
@@ -620,20 +668,6 @@
     },
     "languages": [
       "ara",
-      "urd"
-    ],
-    "country": "pk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0ztT9R509AU93j",
-    "name": "Radio Pakistan Skardu MW 1557",
-    "sources": {
-      "streams": [
-        "https://whmsonic.radio.gov.pk:8080/stream"
-      ]
-    },
-    "languages": [
       "urd"
     ],
     "country": "pk",
@@ -678,19 +712,9 @@
     },
     "languages": [
       "urd"
-    ]
-  },
-  {
-    "nanoid": "sdMY4flbuIK1i6",
-    "name": "Saut Ul Quran",
-    "stream_urls": [
-      "https://whmsonic.radio.gov.pk:7002/stream"
     ],
     "country": "pk",
-    "languages": [
-      "urd",
-      "ara"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LCbhu27my87tub",
@@ -702,6 +726,8 @@
     },
     "languages": [
       "jpn"
-    ]
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
   }
 ]

@@ -1,129 +1,18 @@
 [
   {
-    "nanoid": "VFyXuvBTcujpLK",
-    "name": "101.5 FM Moreton Bay's Own",
-    "stream_urls": [
-      "https://stream.lava.net.au/au_qld_4our_caboolture1015"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "xlEgHzuM3oU0SU",
-    "name": "101.9 The Fox",
-    "stream_urls": [
-      "https://legacy.scahw.com.au/3fox_128"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "aUKcYIRGtUL3Q3",
-    "name": "101FM Logan",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBL.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBLAAC.aac"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "ugB2h1VjbZjNW8",
-    "name": "102.9 Hot Tomato",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/GOL_HOTTOMATO.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "6yRFJrG7W0vZsL",
-    "name": "1035FM Orange",
-    "stream_urls": [
-      "https://stream2.cnmns.net/orange1035"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "W3dxFWvsvKqCsV",
-    "name": "104.1 Territory FM",
-    "stream_urls": [
-      "https://streaming.territoryfm.com:8443/TerritoryFM"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "8PyavgB8go4hp5",
-    "name": "105.1 Rhema Wide Bay",
-    "stream_urls": [
-      "https://sx.desertcrystal.com/live32plus"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "3y3WqjcYS8btip",
-    "name": "1053 2CA",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2CA.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2CAAAC.aac"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Ejl4ad1VlBiBou",
-    "name": "107.9 Life FM",
-    "stream_urls": [
-      "https://stream04.sigile.net/1079life-64-aac",
-      "https://stream01.sigile.net/1079life-64-aac"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "tXwwpjrPvXx4PL",
-    "name": "1206 2CC",
-    "stream_urls": [
-      "https://18233.live.streamtheworld.com/2CCAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCAAC.aac"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
     "nanoid": "5fw0F7AyZ9SxdE",
     "name": "1WAY FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/1WAYAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/1WAY.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/1WAY.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/1WAYAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XoQj4ISoWX9t4b",
@@ -135,7 +24,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Jp3m9SLnYrZUPr",
@@ -149,20 +40,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NVMDxXfGvR9f31",
     "name": "2AIR FM",
     "sources": {
       "streams": [
-        "https://s10.myradiostream.com:10122/;&type=mp3",
-        "https://s10.myradiostream.com:10122/;"
+        "https://s10.myradiostream.com:10122/;",
+        "https://s10.myradiostream.com:10122/;&type=mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kuZhOLUTO2jbk2",
@@ -174,19 +69,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "8LuStTcfnfhtn3",
-    "name": "2BAY 99.9 FM",
-    "sources": {
-      "streams": [
-        "https://28803.live.streamtheworld.com/2BAY_FM999.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tx45YnKrmcT6KH",
@@ -198,7 +83,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "axklcJkBCMDSSo",
@@ -211,7 +98,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8fc06G2T5dcPxa",
@@ -223,7 +112,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YRDMqINk3LTpwE",
@@ -235,7 +126,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2KTtWBZp85fCWi",
@@ -248,19 +141,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ArSoSgY7Lf4h6i",
-    "name": "2CR Australian Chinese Radio",
-    "sources": {
-      "streams": [
-        "https://stream1.rcast.net/68855"
-      ]
-    },
-    "languages": [
-      "zho"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ArSoSgY7Lf4h6i",
@@ -286,7 +169,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2j9jsCseqo6Sur",
@@ -300,30 +185,39 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wpt7zC2bo50AEG",
     "name": "2EC",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BEG_2ECAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BEG_2EC.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BEG_2EC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BEG_2ECAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yHAkuEYMcLKTwo",
     "name": "2GB 873 AM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2GB.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2GB.mp3",
+        "https://28093.live.streamtheworld.com/2GBAAC_O/HLS/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8fiGy7gU8j21Gn",
@@ -345,27 +239,31 @@
     "name": "2HAY FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2HAYAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2HAY.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2HAY.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2HAYAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tAwsSKBS6LfUx6",
     "name": "2Max FM",
     "sources": {
       "streams": [
-        "https://streaming.brol.tech/rtfmlounge",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/2MAXAAC.aac",
+        "https://streaming.brol.tech/rtfmlounge",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/2MAX.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CUMruYFxf7Fwht",
@@ -377,7 +275,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MCu1rbFbJIND2C",
@@ -389,7 +289,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YKUqL99KukdRUj",
@@ -401,43 +303,53 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WdlL6DzXDRdMIa",
     "name": "2MIA FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2MIAAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2MIA.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2MIA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2MIAAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hvFhhZzwKBXBzE",
     "name": "2NBC 90.1 FM",
-    "stream_urls": [
-      "https://studio.901nbcfm.com.au:8902/newstream"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://studio.901nbcfm.com.au:8902/newstream"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JxwW80fEy0ASPp",
     "name": "2NM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MUS_2NMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MUS_2NM.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MUS_2NM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MUS_2NMAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qqDR1zdKYKOBRM",
@@ -451,7 +363,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wims2QmkjRWu4E",
@@ -463,7 +377,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1XoROOF8Dakx3K",
@@ -475,20 +391,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mUtqi2fS1WE4PG",
     "name": "2RRR Ryde",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2rrrAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2rrr.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2rrr.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2rrrAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HnuPxy5U79ViQU",
@@ -501,7 +421,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4pwD9jdq7m74Yg",
@@ -514,21 +436,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9iv8yGZlSRhcMX",
     "name": "2ST",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_2STAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_2ST.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BOW_2STAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BOW_2ST.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BOW_2ST.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BOW_2STAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_2ST.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WBnt2xlnTizY6t",
@@ -540,7 +466,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TUk93Rltm3UqtT",
@@ -552,7 +480,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kNqYMglyUQsMIZ",
@@ -564,19 +494,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "ncD2t34Acl1p0I",
-    "name": "2XX 98.3 FM",
-    "sources": {
-      "streams": [
-        "https://28893.live.streamtheworld.com/2XX.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZY2gMkQJMURAnK",
@@ -589,7 +509,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b8QDqVpo1qTSNK",
@@ -601,7 +523,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4Rh9tRPPLXymli",
@@ -627,19 +551,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LLYeTyJNNLjnSn",
     "name": "3BA FM 102.3",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_3BAAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_3BA.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_3BA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_3BAAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XHE7M12ShwjDqh",
@@ -651,7 +580,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O6JqMH2MP9NLaa",
@@ -665,19 +596,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wXeBSDytTY6KCr",
     "name": "3GG",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGAAC.aac",
-      "https://17843.live.streamtheworld.com/3GGAAC.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gfi0PXcLPurqvl",
@@ -689,19 +624,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d0PNW6ALPNlk7E",
     "name": "3MBS Fine Music Melbourne",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3MBS.mp3",
-      "https://23093.live.streamtheworld.com/3MBS.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://23093.live.streamtheworld.com/3MBS.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3MBS.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zrlb8d62Si24Ch",
@@ -713,31 +653,39 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3kcbfzz30sfqOH",
     "name": "3MGB Wilderness Radio",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3MGBAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3MGB.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3MGBAAC.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3MGB.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3MGBAAC.aac",
+        "https://28803.live.streamtheworld.com/3MGBAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "r5XdXGiGRLtAWh",
     "name": "3WBC 94.1 FM",
-    "stream_urls": [
-      "https://stream.tcom.net.au/3wbc"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://stream.tcom.net.au/3wbc"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pKLYOVi6HYgins",
@@ -745,24 +693,15 @@
     "sources": {
       "streams": [
         "https://23193.live.streamtheworld.com/3ZZZAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZ.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZ.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "jH5PUW4YIicHMS",
-    "name": "420media",
-    "stream_urls": [
-      "https://stream.zeno.fm/cb0s0wqp6yzuv"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tYYvY6lvrmouaJ",
@@ -774,7 +713,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YvtX5s5En8Ehit",
@@ -786,7 +727,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SfveuDFQyiqjQf",
@@ -800,7 +743,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AHAjmg2eFmRgFW",
@@ -814,20 +759,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1OeiBZM2SygSnE",
     "name": "4CC",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CCAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CC.mp3",
-      "https://22963.live.streamtheworld.com/GLA_4CCAAC_SC"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CCAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ScGi8ruG0xE66w",
@@ -839,21 +788,39 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bUNyU1OTQPeDHL",
     "name": "4EB Ethnic Radio",
     "sources": {
       "streams": [
-        "https://23153.live.streamtheworld.com/4EB.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4EB.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/4EBAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4EB.mp3"
+        "https://23153.live.streamtheworld.com/4EB.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eyDSKlwWaiDAzv",
+    "name": "4MBS Classic FM",
+    "sources": {
+      "streams": [
+        "https://stream.4mbs.com.au/4mbsclassicfm"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LbTeIYXq5AHrKH",
@@ -866,7 +833,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "az2BfFT412oCb3",
@@ -878,7 +847,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j7ym8t45iRy039",
@@ -891,21 +862,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O2NlLjfQn9bujd",
     "name": "4YOU 98.5 FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4YOUAAC.aac",
         "https://28793.live.streamtheworld.com/4YOUAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4YOU.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4YOU.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4YOUAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lv9rUbOzbgZdiM",
@@ -917,7 +892,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9XXwh6QIXoJEpi",
@@ -929,7 +906,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zySzl0fpbHsufJ",
@@ -941,31 +920,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PbZ5aLoL8cFurl",
     "name": "5MBS 99.9 FM",
-    "stream_urls": [
-      "https://stream.sigile.net/5mbs-128-mp3",
-      "https://stream01.sigile.net/5mbs-128-mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "aoyB27DumW57yE",
-    "name": "5PBS 91.1 FM",
     "sources": {
       "streams": [
-        "https://stream04.sigile.net/5pbs-128-mp3"
+        "https://stream01.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-64-aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aoyB27DumW57yE",
@@ -991,7 +964,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DLskLtc7IhPn5f",
@@ -1003,30 +978,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "bmOHTakybpJZjZ",
-    "name": "6PR 882 AM",
-    "sources": {
-      "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "0iaOWVaGJ4uOwh",
-    "name": "70s Classics",
-    "stream_urls": [
-      "https://stream.zeno.fm/glsntnn7et8vv"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bmOHTakybpJZjZ",
@@ -1053,31 +1007,83 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E1QhGvIrEUXIgu",
     "name": "7HOFM Classic Hits",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HOCLASSICHITSAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HOCLASSICHITS.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HOCLASSICHITS.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HOCLASSICHITSAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UGssWsDPzFhsc9",
     "name": "7HOFM River",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HORIVERAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HORIVER.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HORIVER.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/HOB_7HORIVERAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dUxpBFv6IMmLcZ",
+    "name": "8CCC 102.1 FM",
+    "sources": {
+      "streams": [
+        "https://23163.live.streamtheworld.com/8CCC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/8CCC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/8CCCAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c45UN730GqnfDj",
+    "name": "8KTR 101.3 FM",
+    "sources": {
+      "streams": [
+        "https://28863.live.streamtheworld.com/8KTRAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0iaOWVaGJ4uOwh",
+    "name": "70s Classics",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/glsntnn7et8vv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1tlVbrxMBJRK3L",
@@ -1089,7 +1095,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tWZBDtNLv6dmaq",
+    "name": "80s New Wave",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/780snewwave_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yagaMUNUWiP3Hf",
@@ -1101,7 +1123,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jcCm5oKBZbtYvA",
@@ -1113,7 +1137,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wswgt8N8G4vI13",
@@ -1140,55 +1166,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "voerdbMMxvvqtl",
     "name": "89.3 2GLF",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2GLFAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2GLF.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2GLF.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2GLFAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "UWoPyJM0UKd4nD",
-    "name": "89.9 TheLight",
-    "stream_urls": [
-      "https://stream.thelight.com.au:8130/;/;stream/1",
-      "https://stream.thelight.com.au:8130/stream/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "dUxpBFv6IMmLcZ",
-    "name": "8CCC 102.1 FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/8CCCAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/8CCC.mp3"
-    ],
-    "country": "au",
+    "nanoid": "Nb5F9K6wrodcVD",
+    "name": "90s Soft Pop",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/790ssoftpop_128.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "c45UN730GqnfDj",
-    "name": "8KTR 101.3 FM",
-    "stream_urls": [
-      "https://28863.live.streamtheworld.com/8KTRAAC.aac"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A8B7eu48VXkyFr",
@@ -1200,7 +1209,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WsbeXWD0XKFbiZ",
@@ -1227,7 +1238,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h1BqlmSisRkkng",
@@ -1239,32 +1252,53 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "88CbxDoHcWpGZL",
     "name": "94.1 FM Gold Coast",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/941FMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/941FM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/941FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/941FMAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "51YWawkEEmH76l",
     "name": "94.9 Power FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_POWER_FMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_POWER_FM.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_POWER_FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOW_POWER_FMAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jW2duTVU526GMI",
+    "name": "96.1 FM",
+    "sources": {
+      "streams": [
+        "https://28793.live.streamtheworld.com/ARN_CADAAAC/HLS/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZdCytCc6g8AFvo",
@@ -1276,20 +1310,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wgHdB6eRNNockT",
     "name": "96three FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGRAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGR.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGR.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GGRAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E9OBXCmdMucHdt",
@@ -1301,7 +1339,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C2uXoICpcZoydS",
@@ -1314,20 +1354,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "y6y2sPkhbNNCAg",
     "name": "98.9 Triple A",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/989FMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/989FM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/989FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/989FMAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JuC0s2sICPU4ZU",
@@ -1335,20 +1379,6 @@
     "sources": {
       "streams": [
         "https://radio12.shoutcast.net.au:2020/stream/8012"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "LxJyi7fO4gxLbv",
-    "name": "99.7 Bridge FM",
-    "sources": {
-      "streams": [
-        "https://28853.live.streamtheworld.com/997BRIDGEFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/997BRIDGEFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/997BRIDGEFM.mp3"
       ]
     },
     "languages": [
@@ -1390,8 +1420,8 @@
     "name": "101FM Logan",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBLAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBL.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBL.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4CBLAAC.aac"
       ]
     },
     "languages": [
@@ -1405,8 +1435,8 @@
     "name": "102.9 Hot Tomato",
     "sources": {
       "streams": [
-        "https://23203.live.streamtheworld.com/GOL_HOTTOMATO_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/GOL_HOTTOMATO.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GOL_HOTTOMATO.mp3",
+        "https://23203.live.streamtheworld.com/GOL_HOTTOMATO_SC"
       ]
     },
     "languages": [
@@ -1491,8 +1521,8 @@
     "name": "1053 2CA",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CA.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CAAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CAAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CA.mp3"
       ]
     },
     "languages": [
@@ -1572,90 +1602,132 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "n783OtqWthu9G4",
-    "name": "ABC A-League Live",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/IT2W/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/IT2W/mp3/;"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
     "nanoid": "9GkQju1NicUnrb",
     "name": "ABC Adelaide",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/5LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/5LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038298/localadelaide/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "FYlhiovhjmvM0x",
-    "name": "ABC Alice Springs",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/8ALIW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/8ALIW/mp3/;"
-    ],
-    "country": "au",
+    "nanoid": "lI4IH7Tjv0VZIW",
+    "name": "ABC Ballarat",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038263/localballarat/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RjEoyOIa7D4wGg",
     "name": "ABC Brisbane",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/4LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/4LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038304/localbrisbane/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GMfMQYbV23p8mf",
     "name": "ABC Canberra",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/1LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/1LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038303/localcanberra/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ivjwC6rouKHQ73",
+    "name": "ABC Capricornia",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038251/localcapricornia/masterhq.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vwAVmQj2y7E4dF",
+    "name": "ABC Central Coast",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038258/localcentralcoast/masterhq.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QnRl2G6Zr6o9r1",
     "name": "ABC Classic",
     "sources": {
       "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/index.m3u8",
         "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/masterhq.m3u8",
-        "https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8",
-        "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/index.m3u8"
+        "https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/masterhq.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m0itTRf8p9zz8J",
     "name": "ABC Classic 2",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/FM2W/aac/",
-      "https://live-radio01.mediahubaustralia.com/FM2W/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EahnzPTQSjpcXP",
+    "name": "ABC Coffs Coast",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038246/localcoffscoast/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vFtDxL2Cdyy0JM",
@@ -1668,125 +1740,65 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "isJHDpLH5fwDEh",
     "name": "ABC Darwin",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/8LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/8LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038307/localdarwin/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "PwCO52nUQygrLU",
-    "name": "ABC Double J",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/DJDW/mp3/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "uelF5qJ6DsFsZD",
-    "name": "ABC Extra",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/XTDW/aac/",
-      "https://live-radio01.mediahubaustralia.com/XTDW/mp3/"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5kFQjRML201RSL",
     "name": "ABC Far North",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/4CRNW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/4CRNW/mp3/;"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038337/localcairns/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "uzYQPm7LChxVLE",
-    "name": "ABC Gippsland",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/3SALE/mp3/;",
-      "https://live-radio02.mediahubaustralia.com/3SALE/mp3/;/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cYSh5h6l8Dkpq4",
     "name": "ABC Gold Coast",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/4GLDW/aac/",
-      "https://live-radio01.mediahubaustralia.com/4GLDW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localgoldcoast/icecast.audio"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "g2FuOoibZp1t4S",
-    "name": "ABC Goldfields",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/6KLGW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/6KLGW/mp3/;"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "4Ej2ZthEmEBH0Y",
-    "name": "ABC Goulburn Murray",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/3WOD/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/3WOD/mp3/;"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5ziwUcBkZkpMpY",
     "name": "ABC Hobart",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/7LRW/mp3/",
-      "https://live-radio01.mediahubaustralia.com/7LRW/aac/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localhobart/icecast.audio"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "PZ3t3Cnfr1eoZJ",
-    "name": "ABC Illawarra",
-    "stream_urls": [
-      "https://live-radio03.mediahubaustralia.com/2WOLW/mp3/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8fsbRHVfkchE5d",
@@ -1799,130 +1811,182 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "lCvjkixDnwPG5T",
-    "name": "ABC Kimberley",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/6BRMW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/6BRMW/mp3/;"
     ],
     "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UFXFLVr2WC7DOO",
+    "name": "ABC Kids listen",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038321/abcextra/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rrZUavCFvMWa1A",
     "name": "ABC Melbourne",
-    "stream_urls": [
-      "https://live-radio03.mediahubaustralia.com/3LRW/aac/",
-      "https://live-radio03.mediahubaustralia.com/3LRW/mp3/",
-      "https://live-radio01.mediahubaustralia.com/3LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/3LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "fHbcR9DSZPKtFn",
-    "name": "ABC New England North West",
-    "stream_urls": [
-      "https://live-radio03.mediahubaustralia.com/2TAMW/aac/"
-    ],
-    "country": "au",
+    "nanoid": "vGUtCB2XXkqhCg",
+    "name": "ABC Midwest & Wheatbelt",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038256/localwheatbelt/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "uJwicsjKa8NJcH",
-    "name": "ABC Newcastle",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/2NEWW/aac/",
-      "https://live-radio01.mediahubaustralia.com/2NEWW/mp3/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AHtctP3nykcVFI",
     "name": "ABC NewsRadio",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/PBW/aac/",
-      "https://live-radio01.mediahubaustralia.com/PBW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/newsradio/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038311/newsradio/index.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2109425/newsradio/v0-221.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rsjjDMVVxwPFzb",
     "name": "ABC North and West SA",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/5PIRW/mp3/;",
-      "https://live-radio02.mediahubaustralia.com/5PIRW/mp3/;/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2109420/localportpirie-u1/v0-221.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RLfmJs2seke2gt",
+    "name": "ABC North Coast",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038170/localnorthcoast/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TQrCKT6fkfbLjc",
+    "name": "ABC North Queensland",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038157-b/localnorthqld/masterhq.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KtAJ8WsLg082gd",
+    "name": "ABC North West Queensland",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038355/localmtisa/masterhq.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2109417/localmtisa-u1/v0-221.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m2pUfLRaD4umar",
     "name": "ABC Northern Tasmania",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/7LAUW/mp3/;/",
-      "https://live-radio01.mediahubaustralia.com/7LAUW/aac/",
-      "https://live-radio02.mediahubaustralia.com/7LAUW/mp3/;"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localnorthtas/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2109413/locallaunceston-u1/v0-221.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tigak1wOQB7HMf",
     "name": "ABC Perth",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/6LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/6LRW/mp3/",
-      "https://live-radio01.mediahubaustralia.com/6RNW/aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localperth/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038301/localperth/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hUPP1aKqoN44H3",
     "name": "ABC Pilbara",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/6KARW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/6KARW/mp3/;"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2109412/localkarratha-u1/v0-221.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TMfIxxRPZVGiZx",
     "name": "ABC Radio Australia",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/RAEW/aac/",
-      "https://live-radio01.mediahubaustralia.com/RAEW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SnTJbCj4bSzerU",
@@ -1930,137 +1994,159 @@
     "sources": {
       "streams": [
         "https://abc.streamguys1.com/live/rnnsw/icecast.audio",
-        "https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/masterhq.m3u8",
-        "https://mediaserviceslive.akamaized.net/hls/live/2038333/rnsa/index.m3u8"
+        "https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/index.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/masterhq.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WorfUdHYOKEHXf",
     "name": "ABC Riverina",
-    "stream_urls": [
-      "https://live-radio04.mediahubaustralia.com/2WAGW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localriverina/icecast.audio"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JHdASuQ0rDQf8h",
+    "name": "ABC Riverland",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038160/localriverland/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IKhNN5ib2Txcyk",
+    "name": "ABC South East NSW",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localsoutheastnsw/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038247/localsoutheastnsw/masterhq.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zSlZmS410nzCiK",
     "name": "ABC South West WA",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/6BUNW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/6BUNW/mp3/;"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/localsouthwestwa/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038338/localbunbury/index.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2109405/localbunbury-u1/v0-221.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9vch37GNTrwiQ2",
     "name": "ABC Southern Queensland",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/4TOOW/mp3/;",
-      "https://live-radio02.mediahubaustralia.com/4TOOW/mp3/;/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038328/localtoowoomba/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "G0RRbAXn3PqlYD",
-    "name": "ABC Sport",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/GSDW/aac/;/",
-      "https://live-radio02.mediahubaustralia.com/GSDW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/GSDW/aac/;",
-      "https://live-radio02.mediahubaustralia.com/GSDW/mp3/;",
-      "https://live-radio01.mediahubaustralia.com/GSDW/aac/",
-      "https://live-radio01.mediahubaustralia.com/GSDW/mp3/;"
-    ],
-    "country": "au",
+    "nanoid": "CYwewYp5cZyb1A",
+    "name": "ABC Sport AFL",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038314/itinerantone/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "NbZghk13nqihce",
-    "name": "ABC Sunshine Coast",
-    "stream_urls": [
-      "https://live-radio03.mediahubaustralia.com/4SUNW/aac/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o1ahP4VsAJGRm6",
     "name": "ABC Sydney",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/2LRW/aac/",
-      "https://live-radio01.mediahubaustralia.com/2LRW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038302/localsydney/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "r5DMx1pofYk3MV",
     "name": "ABC Triple J",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/2TJW/mp3/;stream.nsv",
-      "https://live-radio01.mediahubaustralia.com/5TJW/aac/",
-      "https://live-radio01.mediahubaustralia.com/2TJW/aac/",
-      "https://live-radio01.mediahubaustralia.com/6TJW/aac/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038347/triplejqld/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "MKjGt2ZB2hPpld",
-    "name": "ABC Triple J Unearthed",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/UNEW/mp3/",
-      "https://live-radio01.mediahubaustralia.com/UNEW/aac/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "cz9q5ZqVaNdej6",
-    "name": "ABC Western Plains",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/2DUBW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/2DUBW/mp3/;"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n0cS2D1AQqmXvK",
     "name": "ABC Western Queensland",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/4LONW/mp3/;/",
-      "https://live-radio02.mediahubaustralia.com/4LONW/mp3/;"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2109415/locallongreach-u1/v0-221.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038331/locallongreach/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G2jK2jVesjSRFn",
+    "name": "ABC Wide Bay",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2038240/localwidebay/masterhq.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ONetIhPEhBUjjp",
@@ -2072,7 +2158,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UbHXBAlp364ODG",
@@ -2084,7 +2172,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kIWcsuH1qmTzwH",
@@ -2096,7 +2186,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5gwpzavf12zM06",
@@ -2108,7 +2200,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uBiqgLfFCXWUCL",
@@ -2120,20 +2214,39 @@
     },
     "languages": [
       "ara"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x0lG47SQ6dkw2I",
     "name": "Alive 90.5 FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCR.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCRAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCRAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCR.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uBKgMtqoMOsPTT",
+    "name": "Alkarma TV Australia",
+    "sources": {
+      "streams": [
+        "https://5b622f07944df.streamlock.net/alkarmatv.com/alkarmaau.smil/chunklist_w377932823_b1628000_slar.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2CMYbAEYFWL4U4",
@@ -2159,7 +2272,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VSJ0Udh8mOjAKM",
@@ -2171,7 +2286,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hj27HcBtlyexNG",
@@ -2183,7 +2300,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DQkTmqpXF9ERcl",
@@ -2195,7 +2314,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0bf5BmkDDhoJL1",
+    "name": "Almost Acoustic",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7almostacoustic_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JF35gsaSV1Ov9z",
+    "name": "Almost Acoustic: Pop",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/aa-pop.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pzLQpXed06HaZJ",
@@ -2207,7 +2356,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CcGA2KrFyf4zJL",
@@ -2233,7 +2384,9 @@
     },
     "languages": [
       "hin"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iODng2lp8Dx40F",
@@ -2246,7 +2399,9 @@
     "languages": [
       "eng",
       "hin"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oKum4uYRsOjtTX",
@@ -2258,7 +2413,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CiETKPTzW2PxaJ",
+    "name": "AO Radio",
+    "sources": {
+      "streams": [
+        "https://streams.radiomast.io/32fda7c0-5457-4c24-8afb-d7ab1b9f9fc0"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PnjmICATFFzIri",
+    "name": "Apple 98.5 FM",
+    "sources": {
+      "streams": [
+        "https://s23.myradiostream.com:13240/;"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eU7MzgJZMJ7xsa",
@@ -2270,7 +2455,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TdCNLMvSom5n2j",
@@ -2282,18 +2469,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "UCD9VMorAXy68O",
-    "name": "Aspire Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/tt8d4se3f2zuv"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UCD9VMorAXy68O",
@@ -2319,7 +2497,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XAzZzxFv6WMwyE",
+    "name": "Aussie Dance",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/aussiedance.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AS0aS5KiUtdOcy",
+    "name": "Aussie Hip Hop",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/aus-hiphop.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xUlAzMxy9UNv3o",
+    "name": "Aussie Pub Rock",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7mushroom50_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WW6SW8j2O2JGMX",
@@ -2331,7 +2553,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yFydJiSEmABmG3",
@@ -2343,7 +2567,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "It4cZnGnxbawGj",
@@ -2355,7 +2581,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bjzQPjUrJNQE4X",
@@ -2367,7 +2595,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ua0D38qFLHTCiu",
@@ -2381,34 +2611,40 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VQs18oHK2S5rA5",
     "name": "Bay FM 100.3",
     "sources": {
       "streams": [
-        "https://28853.live.streamtheworld.com/4BAYAAC.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/4BAY.mp3",
+        "https://28853.live.streamtheworld.com/4BAYAAC.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/4BAYAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SVsQ3aQYg3cCVE",
     "name": "BayFM 99.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OLn23LCUW8f1Fz",
@@ -2420,7 +2656,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O3l17lyhSF1sck",
@@ -2433,7 +2671,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wdnvmEK4eGPYy1",
@@ -2445,41 +2685,66 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "QYW1u57rHwb30a",
-    "name": "Big Country Radio",
-    "stream_urls": [
-      "https://rfcm.streamguys1.com/countryroadssk-mp3"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BRFkVvoWThpj5l",
     "name": "Big Hits Radio",
-    "stream_urls": [
-      "https://onlineradiobox.com/json/au/bighits/play"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://onlineradiobox.com/json/au/bighits/play"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IFtuAbm4S36gg4",
+    "name": "big sad",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/big-sad.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WGtU8RjvFQ7zOC",
+    "name": "Billion Streams Club",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/billion-streams.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WerU5J19fqgYTn",
     "name": "Binjang 91.5",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2BJGAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2BJG.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BJG.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2BJGAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S0hM3YfBmIY4Ys",
@@ -2491,7 +2756,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J0V7vekJNBB2BX",
@@ -2503,7 +2770,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nK6WVkzi9g6vDZ",
@@ -2515,27 +2784,18 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "1f5PirN29R7quw",
-    "name": "Braidwood FM 88.9",
-    "sources": {
-      "streams": [
-        "https://audio-edge-fp8o9.yyz.d.radiomast.io/ba864be6-11d1-4e13-aa74-f8e8781f64f6"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "jvngBD2b5XqasL",
-    "name": "Buddha Hits",
-    "stream_urls": [
-      "https://legacy.scahw.com.au/2buddha_32"
     ],
     "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yVjEKIokC5Ldkh",
+    "name": "Brit Rock Essentials",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/intro-britpop.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -2609,19 +2869,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O5I2RinnaLAnwt",
     "name": "CADA",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CADAAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CADA.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CADA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CADAAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NCWMO96Qrh41Fh",
@@ -2633,19 +2898,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "cFbchtcWsr7mLE",
-    "name": "Casey Radio 97.7 FM",
-    "sources": {
-      "streams": [
-        "https://s3.radio.co/s8f8288fe9/low"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "clS1jE38sFoFA5",
@@ -2657,19 +2912,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uLgTl1116gnzfL",
     "name": "Chemist Warehouse Remix",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT6AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT6.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT6.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT6AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IDJn2uh2ypmb3M",
@@ -2681,7 +2941,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "060NwRe9z2NoBH",
+    "name": "Chill Electronic",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/chill-electronic.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iJ2msTWGsW6e31",
+    "name": "Chill House",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/chill-house.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AXbV0bA46DZQ5l",
+    "name": "Chill Pop Hits",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7chillpophits_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hF7uP4pEHcAaKb",
@@ -2709,31 +3013,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "oHCqpgnGKuDhm1",
-    "name": "Chillsynth FM",
-    "sources": {
-      "streams": [
-        "https://stream.nightride.fm/chillsynth.m4a"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "OVT0Y0rU50QICL",
-    "name": "Christmas Hope",
-    "sources": {
-      "streams": [
-        "https://stream.hopemedia.com.au/christmashope-mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DGpprGvT1N6N3n",
@@ -2745,7 +3027,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eFMoVQtKvUsaU2",
@@ -2758,19 +3042,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "md1BrSrNDcWpFy",
+    "name": "Club Classics",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/club-classics.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d0BAkWWMyKEA8i",
     "name": "Club Lime Radio",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT15AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT15.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT15.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT15AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QvywveSAaNdUaf",
@@ -2782,7 +3085,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HccbNiM1bPQvXj",
@@ -2794,7 +3099,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oH36bsTWvNclsc",
@@ -2806,18 +3113,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "F9W7miZi9rnu7n",
-    "name": "Coast FM 106.1",
-    "stream_urls": [
-      "https://streaming.coastfmtas.au:8000/coastfm.aac"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QvEWWKnJAiJDGC",
@@ -2867,9 +3165,9 @@
     "name": "Coles Radio",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_TAS.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_VIC.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_NSW_ACT.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_WA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_SA_NT.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/COLES_CONSUMER_TAS.mp3"
       ]
     },
     "languages": [
@@ -2931,7 +3229,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d2bpY8I8PYmEvW",
+    "name": "Cowgirl Country",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/cowgirl-country.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k30cFTRzR3aeJA",
@@ -2943,31 +3257,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R6HshjkcTE5zVf",
     "name": "Cruise 1323",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_008_icy",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323.mp3",
+        "https://ais-arn.streamguys1.com/au_008_icy",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "qzrdeqGck0YUFN",
-    "name": "Darwin FM 91.5",
-    "stream_urls": [
-      "https://stream.radiolarrakia.org/darwinfm"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qzrdeqGck0YUFN",
@@ -2993,7 +3301,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2ps7GnxyOnrlwG",
+    "name": "Deep Calm",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/deep-calm.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qHm47bl5U47vu3",
+    "name": "Deep House",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/deep-house.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "35xLTG35MumWgY",
@@ -3005,19 +3343,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "KhUlzbU4cZXxTY",
-    "name": "DooshFM",
-    "sources": {
-      "streams": [
-        "https://a9.asurahosting.com:7050/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KhUlzbU4cZXxTY",
@@ -3036,26 +3364,46 @@
   {
     "nanoid": "ln2BzF9Rksvwtx",
     "name": "Double J",
-    "stream_urls": [
-      "https://live-radio01.mediahubaustralia.com/DJDW/aac/",
-      "https://live-radio01.mediahubaustralia.com/DJDW/aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2108567/doublejnsw/v0-221.m3u8",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038342/doublejqld/index.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "m4ZsVWFVMJ4jza",
     "name": "Down Under FM",
-    "stream_urls": [
-      "https://stream.zeno.fm/xt6gvuxim8svv",
-      "https://stream.zeno.fm/e2whs5o5f3muv"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/e2whs5o5f3muv",
+        "https://stream.zeno.fm/xt6gvuxim8svv"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "982flTUuPE2ZCk",
+    "name": "Drum & Bass",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/drumnbass.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kXPJTq5qh96dPk",
@@ -3067,7 +3415,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PyoEpcufQnuNxX",
@@ -3079,7 +3429,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R8cUZOhmEkGRRN",
@@ -3091,7 +3443,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RjJuCislf2Lj9J",
@@ -3103,7 +3457,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s83rPZK3Hm4IHL",
@@ -3115,18 +3471,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "4EyONX4BWgOg97",
-    "name": "Edge Radio 99.3 FM",
-    "stream_urls": [
-      "https://streaming.edgeradio.org.au/radio/8000/stream"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7Tv0YXBEomqab7",
@@ -3138,7 +3485,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i20jo95LXeM7rC",
+    "name": "Essential Emo",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/essential-emo.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1gwyriGeFYMCKX",
+    "name": "Euro Summer",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/euro-summer.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P1eh5qCRSc9I6u",
@@ -3150,7 +3527,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "64aZPrdFSDW8cA",
+    "name": "Fans of FISHER",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/fisher.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C9WGOxOdT7CwYu",
@@ -3162,7 +3555,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bWAhUnAIhzRYOo",
+    "name": "Festival Bangers",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/festivalbangers.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zNML1mUJJYYeLb",
+    "name": "Fit Hits",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7fithits_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aVMLURSX1xxn15",
@@ -3174,21 +3597,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hJ3hg5i2C5tjJd",
     "name": "FIVEAA",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC48.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC128.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zYDRo0eEBexO4O",
@@ -3200,7 +3627,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d8r9TwEgqO2VZD",
@@ -3226,7 +3655,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yIZ2rxHQAJFELL",
@@ -3239,20 +3670,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e3jDFeEqzlBYG5",
     "name": "Fresh 92.7",
     "sources": {
       "streams": [
-        "https://live.fresh927.com.au/freshaac",
-        "https://live.fresh927.com.au/freshmp3"
+        "https://live.fresh927.com.au/freshmp3",
+        "https://live.fresh927.com.au/freshaac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "artYI86ezbgcHu",
@@ -3292,7 +3727,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "up9PyMv0BLhIjX",
@@ -3304,7 +3741,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YSravGsG6w4oMJ",
@@ -3316,18 +3755,23 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "G6XdABoAOg9Mxs",
-    "name": "G-SUB Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/qry1evwk2wzuv"
     ],
     "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OCNlJRqeuf2Pv0",
+    "name": "Fuego Latino",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/fuego-latino.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G6XdABoAOg9Mxs",
@@ -3353,7 +3797,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U5KjRIx1hM5BzO",
@@ -3365,7 +3811,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Hduc5bJoC0BlnU",
@@ -3378,7 +3826,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5nXCLLnuhA3zV1",
@@ -3390,20 +3840,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AQcZykJvm254u4",
     "name": "Gippsland FM 104.7",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GCR.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GCRAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GCRAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3GCR.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1RyarCWvp9FveZ",
+    "name": "Girl Power",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7girlpower_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tmdsImWqUn4tXG",
@@ -3438,75 +3906,63 @@
   {
     "nanoid": "er7smoYoUSkhp1",
     "name": "GOLD 101.7",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_WSFMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_WSFM.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "mUzikeI6gz70zs",
-    "name": "GOLD 101.7 80s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT8AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT8.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "zG18FIwPZKFDnV",
-    "name": "GOLD 104.3",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_004_icy",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "mqbQYMMnhlpTea",
-    "name": "GOLD 96FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_96FMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_96FM.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "FQ8iFXBnL1iRUO",
-    "name": "Gold Central Victoria",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BEN_GOLDAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BEN_GOLD.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Ehh7GOSQNcbXK4",
-    "name": "Gold MX 1611 AM",
     "sources": {
       "streams": [
-        "https://ic2666.c2017.fastserv.com/GoldMX1"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_WSFM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_WSFMAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mUzikeI6gz70zs",
+    "name": "GOLD 101.7 80s",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT8.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT8AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zG18FIwPZKFDnV",
+    "name": "GOLD 104.3",
+    "sources": {
+      "streams": [
+        "https://ais-arn.streamguys1.com/au_004/playlist.m3u8",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FQ8iFXBnL1iRUO",
+    "name": "Gold Central Victoria",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BEN_GOLD.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BEN_GOLDAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GyKZuKYVWYwzbV",
@@ -3518,7 +3974,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gctCxb3IE7xzZ2",
+    "name": "Good Vibes",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7goodvibes_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kH8Yad7znWR9du",
@@ -3530,19 +4002,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "cAztVVmUq0Whvf",
-    "name": "Gospel Plus",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/8m3ue57r1uhvv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9iWo5QJQn2L4YQ",
@@ -3555,7 +4017,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NXzLDZw5lljOhT",
@@ -3568,7 +4032,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IBtInQ0xxnkDrf",
@@ -3581,7 +4047,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D4cPqo3CrnyZyQ",
@@ -3593,15 +4061,31 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5jobfLYyBKKaSZ",
+    "name": "Guilty Pleasures",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7guiltypleasures_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JZ5ULQYIeGmab1",
     "name": "Gulf FM 89.3",
     "sources": {
       "streams": [
-        "https://stream.sigile.net/gulffm-64-aac",
-        "https://stream04.sigile.net/gulffm-64-aac"
+        "https://stream04.sigile.net/gulffm-64-aac",
+        "https://stream.sigile.net/gulffm-64-aac"
       ]
     },
     "languages": [
@@ -3613,11 +4097,12 @@
   {
     "nanoid": "ZIUctWLCow6ou2",
     "name": "Happy FM 90.1",
-    "stream_urls": [
-      "https://stream.sigile.net/happyfm-128-mp3",
-      "https://stream02.sigile.net/happyfm-128-mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://stream02.sigile.net/happyfm-128-mp3",
+        "https://stream.sigile.net/happyfm-128-mp3"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -3663,19 +4148,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9FSDVyT3pqXoCS",
+    "name": "Harvey Community Radio 96.5",
+    "sources": {
+      "streams": [
+        "https://23153.live.streamtheworld.com/6HRVAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "32KNtYBg51cg4g",
     "name": "Hawkesbury Radio",
-    "stream_urls": [
-      "https://streaming.starterfm.com/radio/8070/ghr48",
-      "https://streaming.starterfm.com/radio/8070/ghr192"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://streaming.starterfm.com/radio/8070/ghr192",
+        "https://streaming.starterfm.com/radio/8070/ghr48"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dmoEG6pYEAQGRq",
@@ -3687,7 +4191,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B8rBX3Ml63fPjV",
+    "name": "Heart",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/2heart_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kiMXKjCJXYWEEN",
+    "name": "Heart 60s",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/760shits_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BsZLFS0YINRG6k",
+    "name": "Heart Hits",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/2hearthits_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vk3J1xDlcncJ43",
@@ -3699,7 +4247,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H8OHOo4adFSjO1",
@@ -3711,7 +4261,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g3n7gHw5R6IhCl",
@@ -3723,56 +4275,40 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "lXrsgWMzpQD6NV",
-    "name": "Highland FM 107.1",
-    "sources": {
-      "streams": [
-        "https://streams.radiomast.io/dfc148be-5d2d-4a8b-8fdc-2a7f922b48cb"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "lXrsgWMzpQD6NV",
-    "name": "Highland FM 107.1",
-    "sources": {
-      "streams": [
-        "https://streams.radiomast.io/dfc148be-5d2d-4a8b-8fdc-2a7f922b48cb"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ycmRKqsztOsqYo",
     "name": "Highway 61 Internet Radio",
     "sources": {
       "streams": [
-        "https://usa19.fastcast4u.com:4610/;",
-        "https://stream.zeno.fm/qvikbhhla39uv"
+        "https://stream.zeno.fm/qvikbhhla39uv",
+        "https://usa19.fastcast4u.com:4610/;"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ymvmcUBNO7QWaZ",
     "name": "hit 104.7 Canberra",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HIT.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HITAAC.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HIT.mp3",
+        "https://ais-arn.streamguys1.com/au_005/playlist.m3u8",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HITAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EUABmAIpAKOP5v",
@@ -3784,7 +4320,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8gy1zmmWNZougE",
@@ -3796,7 +4334,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vd5gQtkLj10KFi",
@@ -3808,7 +4348,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T23D1PZwI9GBgE",
+    "name": "Homegrown",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7homegrown_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yiOCphg1Rp1rpu",
@@ -3820,7 +4376,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WKIpjugK8MQRoq",
+    "name": "Hot 91.1",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "teNQFcnKqWiLwZ",
@@ -3833,19 +4407,23 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "WKIpjugK8MQRoq",
-    "name": "Hot 91.1",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91.mp3"
     ],
     "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xjrGZO2Dz4vSym",
+    "name": "Hot Country",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/hot-country.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Il5wX6QDHiJSt7",
@@ -3857,18 +4435,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Xt2xyFrv8B1nfu",
+    "name": "Hot Now",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/hot-now.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9Nwkt9N3N5T23O",
     "name": "Hottest Hits",
-    "stream_urls": [
-      "https://stream.zeno.fm/4g7rhtv2zf9uv"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/4g7rhtv2zf9uv"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BU2cbnPiZxGe6O",
+    "name": "Hype Yourself",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/hype-yourself.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Sj7qRCZXm5fE2Z",
@@ -3881,19 +4492,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ob06tstnHfwSHp",
     "name": "iHeartAustralia",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT3AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT3.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT3.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT3AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GnTPOeb9hop2Tl",
@@ -3907,19 +4523,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cwDuBVUhiouhrv",
     "name": "iHeartDance Australia",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT7AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT7.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT7.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT7AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QPHn00xT9cC9L8",
@@ -3932,18 +4553,51 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wLfyO1FVr6CIa8",
     "name": "IMC Country Radio",
-    "stream_urls": [
-      "https://servidor36.brlogic.com:7050/live"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://servidor36.brlogic.com:7050/live"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bzAz6D7USiu1zl",
+    "name": "Indie & Alt",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZC5DsYiuCXPgqe",
+    "name": "Indigenous Australians",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7firstnations_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CWBWLEGDiCq56X",
@@ -3955,20 +4609,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1GN7fDty1xZf6z",
     "name": "Inner FM 96.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3NR.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3NRAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3NRAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3NR.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fohzQmIpnH2VSi",
@@ -3980,7 +4638,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A7pbkFwKtOZ2WA",
@@ -3992,7 +4652,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a8LZtlObImIm0b",
@@ -4011,14 +4673,33 @@
   {
     "nanoid": "6naYM1c7WoyGo8",
     "name": "K Rock 95.5",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCKAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCK.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCK.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCKAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCKAAC.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iuJL3utRZSJ53z",
+    "name": "K-Pop",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/k-pop.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "kor"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BFCAdxx6sEU1Rf",
@@ -4092,58 +4773,57 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F1B93Rnb5UsB7F",
     "name": "KIIS 102.3",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_003_icy",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023AAC.aac",
+        "https://ais-arn.streamguys1.com/au_003_icy"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "p3axlfB0yiwleZ",
     "name": "KIIS 106.5",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_007_icy",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1065AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1065.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1065.mp3",
+        "https://ais-arn.streamguys1.com/au_007_icy",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_KIIS1065AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "hbdXm8B9V9zIdB",
-    "name": "KIIS 90s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT10AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT10.mp3"
-    ],
-    "country": "au",
+    "nanoid": "67GYCHdSVUjAkX",
+    "name": "KIX Country",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRY.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRYAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRYAAC.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "v35AtCqCMcKMrn",
-    "name": "KIIS 97.3",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_011_icy",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_973FMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_973FM.mp3"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T2yNhQqG2Jx6hD",
@@ -4155,7 +4835,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "I6EeLDIXnS3Swn",
@@ -4182,7 +4864,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3EcSYrPGKlCTZj",
@@ -4195,7 +4879,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YshuHho5mdbW3S",
@@ -4208,19 +4894,24 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "60mJqL05C0Eywu",
     "name": "LAFM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LAU_LAFMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LAU_LAFM.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LAU_LAFM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LAU_LAFMAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bYbt2bKVZKgDtq",
@@ -4232,7 +4923,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C6YWViLbYVok4a",
@@ -4244,7 +4937,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aLkuayYvwwa8ru",
@@ -4256,7 +4951,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Brx28cQyvG7oYS",
+    "name": "Light Rain",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/lightrain_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2FkKt95ri1oZae",
@@ -4282,20 +4993,53 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "94P7CdUI0laUNr",
+    "name": "Lofi Study Beats",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/lo-fi.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ENHfoaX3bz6B4l",
     "name": "Loving Life 103.1 FM",
-    "stream_urls": [
-      "https://28853.live.streamtheworld.com/2CVCAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVCAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVC.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://28853.live.streamtheworld.com/2CVCAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVCAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVC.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vG3q2Yep4IsWMg",
+    "name": "Magic 87.6",
+    "sources": {
+      "streams": [
+        "https://az1.syd2.hostyourservices.au:8010/magic876"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RzmjeF40ekQ2zl",
@@ -4307,54 +5051,24 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "vG3q2Yep4IsWMg",
-    "name": "Magic 87.6",
-    "stream_urls": [
-      "https://az1.syd2.hostyourservices.au:8010/magic876"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "AdAKOx5nw9Zibc",
-    "name": "Massive Anthems",
-    "sources": {
-      "streams": [
-        "https://puma.streemlion.com:3785/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ltNFdwKLB6nl1r",
     "name": "Massive Chill",
     "sources": {
       "streams": [
-        "https://puma.streemlion.com:3955/stream",
-        "https://puma.streemlion.com:3950/stream"
+        "https://puma.streemlion.com:3950/stream",
+        "https://puma.streemlion.com:3955/stream"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "VRhaFrzXsJGopy",
-    "name": "Massive Dance",
-    "stream_urls": [
-      "https://cast2.torontocast.com:1045/stream"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OIJxTJjNAja1J7",
@@ -4366,7 +5080,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ijupAmKZBP1bs0",
@@ -4378,19 +5094,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DShwml6pZulJLG",
     "name": "Mix 104.9",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/DAR_MIX1049AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/DAR_MIX1049.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/DAR_MIX1049.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/DAR_MIX1049AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nd3HABRRQx2ys3",
@@ -4404,7 +5125,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "h2PjQm7xDFBK0b",
+    "name": "Modern Classics",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/modern-classics.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Tkjy7iPHrIU98L",
+    "name": "Morning Yoga",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/morning-yoga.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mOJBy0IjIs9oTA",
@@ -4416,7 +5167,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jdHPOpwLcoyro3",
@@ -4424,18 +5177,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/598j3fbm0jftv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "ubf7hSHGCWCp71",
-    "name": "MyFM",
-    "sources": {
-      "streams": [
-        "https://halo.streamerr.co/listen/myfmperth/radio.mp3"
       ]
     },
     "languages": [
@@ -4454,7 +5195,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D2UnMeiwN9MyZr",
@@ -4466,7 +5209,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GyuopEhO8dO98U",
@@ -4478,7 +5223,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X0sHmh2yBzOlYK",
@@ -4490,7 +5237,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sHS9m8xx8Icy4I",
+    "name": "NIGE!",
+    "sources": {
+      "streams": [
+        "https://ais-arn.streamguys1.com/au_030/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mAaWA9HWZyUdyu",
@@ -4502,7 +5265,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4pnvCp44L2hrOT",
@@ -4514,7 +5279,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LaM9swfKO0u2Is",
@@ -4526,52 +5293,77 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u1GVY64DeEj5dh",
     "name": "Noosa FM 101.3",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/4NSA_ICECAST.mp3",
-      "https://28803.live.streamtheworld.com/4NSA_ICECAST.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://28803.live.streamtheworld.com/4NSA_ICECAST.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4NSA_ICECAST.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "8Ng8RdewTzMwv4",
-    "name": "North West FM 98.9",
-    "stream_urls": [
-      "https://ssl1.viastreaming.net:8935/;"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lu8p14I54HOOCh",
     "name": "Northside Radio 99.3",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NSB.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NSBAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NSBAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NSB.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A94yWB31j6yNRV",
+    "name": "Noughties",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/7noughties_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "30F6hBL0PpImBI",
+    "name": "Noughties Hip-Hop & RnB",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/noughties-hiphop.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UuHjkIEh7oSG4n",
     "name": "Nova (Taylor's Version)",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -4585,7 +5377,7 @@
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919.mp3"
+        "https://23203.live.streamtheworld.com/NOVA_919_AAC48.aac"
       ]
     },
     "languages": [
@@ -4600,8 +5392,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC48.aac"
       ]
     },
     "languages": [
@@ -4617,7 +5409,7 @@
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac"
       ]
     },
     "languages": [
@@ -4629,126 +5421,97 @@
   {
     "nanoid": "0nVKe92lsAk91k",
     "name": "Nova 100",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LuKLxkPy1kUXn0",
     "name": "Nova 106.9",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC48.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC128.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "eiujlGhDGZlQWu",
-    "name": "Nova 91.9",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919.mp3"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "GyyY6hrBWfjy5c",
-    "name": "Nova 93.7",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "NdSXUIal2prG57",
-    "name": "Nova 96.9",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JkpWW0GNCGhquY",
     "name": "Nova All Stars",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_ALL_STARS.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "97VasYIG6JhQoy",
     "name": "Nova Fresh Country",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC320.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_POPUP1_AAC320.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MGVXpKQCwQeeGn",
     "name": "Nova Jamz",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_JAMZ_AAC128.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XJOTU00IXyAWOj",
     "name": "Nova Nation",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_NATION_SYDNEY_AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pZNGeZTTB1uHt7",
@@ -4756,13 +5519,15 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC128.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xmmu2XqjVjXCrL",
@@ -4774,7 +5539,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jSjlFXM8YHroPQ",
@@ -4786,7 +5553,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t789Qiur41mgWX",
@@ -4798,19 +5567,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "zHgRJA7yObm7h7",
-    "name": "Oz Arab Radio",
-    "sources": {
-      "streams": [
-        "https://s2.radio.co/s3ec20c9a3/listen"
-      ]
-    },
-    "languages": [
-      "ara"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zHgRJA7yObm7h7",
@@ -4836,7 +5595,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WFZt9KCYxXCJUo",
@@ -4848,29 +5609,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BfWSey7qLrPzqg",
     "name": "Paradise FM 101.9",
-    "stream_urls": [
-      "https://stream2.cnmns.net/paradisefm-mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://stream2.cnmns.net/paradisefm",
+        "https://stream2.cnmns.net/paradisefm-mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "gmB5l6xq6vNLGD",
-    "name": "PAW Radio",
-    "stream_urls": [
-      "https://firstnationsmedia.stream/8016/stream"
-    ],
-    "country": "au",
+    "nanoid": "uylQDK89lz4Um5",
+    "name": "Party",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/party.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bmRp8UczyS7dWV",
@@ -4882,7 +5652,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j2LneniZyGQo3h",
@@ -4894,7 +5666,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SBZzYnYmQXzEzq",
@@ -4907,15 +5681,17 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w1m3om1dAiUJ27",
     "name": "Plenty Valley FM 88.6",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac",
         "https://28803.live.streamtheworld.com/3PVRAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3"
       ]
     },
@@ -4924,19 +5700,38 @@
       "mkd",
       "smo",
       "tam"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XnHx1awODs0ejY",
     "name": "Plus Fitness Radio",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT17AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT17.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT17.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT17AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wHklpyV8gcpcmu",
+    "name": "Pop UK",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/pop-uk.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DhwDEb9gVhyTfZ",
@@ -4948,18 +5743,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "HAlMfNJPJGsxuN",
-    "name": "Portuguese Radio Australia",
-    "stream_urls": [
-      "https://s2.radio.co/sdff54b89f/listen"
     ],
     "country": "au",
-    "languages": [
-      "por"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HAlMfNJPJGsxuN",
@@ -4978,14 +5764,17 @@
   {
     "nanoid": "60tCeaKZeuknyu",
     "name": "Power FM 103.1",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_POWER_FMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_POWER_FM.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_POWER_FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BAL_POWER_FMAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AGjM3LYFdvxpyg",
@@ -4997,7 +5786,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eNnNg1Q9nqPnju",
@@ -5005,13 +5796,29 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZCRAUSfNmLLBq3",
+    "name": "Pride",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/pride.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pfgLKFegxHSUvi",
@@ -5023,7 +5830,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BnhYuGzPyxS9ED",
+    "name": "Punjabi Icons",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/punjabi-icons.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "pan"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6G4ISmtplEkD0Y",
@@ -5035,7 +5859,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9WriZTLReCJDuP",
@@ -5047,19 +5873,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "HxWoS1quoOJL9p",
-    "name": "Radio 1RPH",
-    "sources": {
-      "streams": [
-        "https://securestreams.autopo.st:2540/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sgvPS7cJkL9bHn",
@@ -5072,7 +5888,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9d2MZZ5rwz2s9V",
@@ -5084,7 +5902,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ohsbbNCZopLnEp",
@@ -5097,33 +5917,23 @@
     },
     "languages": [
       "ara",
+      "eng",
       "hye",
-      "sqi",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "FwEfpuz89wyMPU",
-    "name": "Radio 4CRB",
-    "sources": {
-      "streams": [
-        "https://28903.live.streamtheworld.com/4CRBAAC.aac"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+      "sqi"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hOCYf8iyJ8eNnN",
     "name": "Radio 4RR",
-    "stream_urls": [
-      "https://azure.bullantcomm.com:8030/HD",
-      "https://azure.bullantcomm.com:8030/Mobile",
-      "https://azure.bullantcomm.com:8030/SD",
-      "https://azure.bullantcomm.com:8030/Transmission"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://azure.bullantcomm.com:8030/Transmission",
+        "https://azure.bullantcomm.com:8030/HD",
+        "https://azure.bullantcomm.com:8030/SD"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -5135,13 +5945,15 @@
     "name": "Radio Adelaide",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ADEAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ADE.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ADE.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ADEAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WFf0Z70wvUDX4o",
@@ -5154,7 +5966,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1IdXZ9MOaU1bsQ",
@@ -5166,20 +5980,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C7PNtuJCrCKXbQ",
     "name": "Radio Eastern FM 98.1",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ECBAAC.aac",
-        "https://28803.live.streamtheworld.com/3ECBAAC.aac"
+        "https://28803.live.streamtheworld.com/3ECBAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3ECBAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yX01PxW8NWMOC2",
@@ -5191,7 +6009,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cvcPInlCBus4Hr",
@@ -5203,7 +6023,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e3aCenGDkksmSy",
@@ -5215,7 +6037,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eKibgUBgmpMtVU",
@@ -5227,7 +6051,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "reVFqiFFAmd7F0",
@@ -5240,7 +6066,9 @@
     "languages": [
       "hin",
       "pan"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SN30AWQ6hHZopf",
@@ -5251,21 +6079,11 @@
       ]
     },
     "languages": [
-      "ita",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "eo5DNDOf5wUZQp",
-    "name": "Radio MAMA",
-    "sources": {
-      "streams": [
-        "https://firstnationsmedia.stream/8002/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+      "eng",
+      "ita"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eo5DNDOf5wUZQp",
@@ -5291,7 +6109,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PvFuDdftvvdH4K",
@@ -5303,19 +6123,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Lr5H5gMkVoaOne",
-    "name": "Radio PVS",
-    "sources": {
-      "streams": [
-        "https://s28.myradiostream.com/28802/listen.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cGdhtbRI1Yok5G",
@@ -5327,7 +6137,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z0LC3B2WhCCthU",
@@ -5339,7 +6151,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gcyZ86eQSZthMW",
@@ -5352,7 +6166,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3c3vgZ71AUdVoO",
+    "name": "Rainforest",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/rainforest_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aF5DNCL1iT7oAv",
@@ -5365,25 +6195,16 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "P65Z9Mee2Ae5gM",
-    "name": "Ravenz Radio",
-    "stream_urls": [
-      "https://radio.torchwoodhosting.com:8028/;"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "P65Z9Mee2Ae5gM",
-    "name": "Ravenz Radio",
+    "nanoid": "iyhjXRq5BqUlqm",
+    "name": "Rap Revolution",
     "sources": {
       "streams": [
-        "https://radio.torchwoodhosting.com:8028/;"
+        "https://sa47.scastream.com.au/live/rap-revolution.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -5430,18 +6251,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Ka6zueXngsciVy",
-    "name": "REALRADIO Australia",
-    "stream_urls": [
-      "https://stream.zeno.fm/9bfsckh4dkhvv"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X3Sy7BCA7WLZh6",
@@ -5455,7 +6267,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vcFJXjesTitNu6",
@@ -5467,7 +6281,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "61olge1gXd2MPr",
@@ -5479,7 +6295,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6exJ8DK9Ty9sfc",
@@ -5491,7 +6309,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FzgxiwDbeY2HvL",
@@ -5503,7 +6323,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CWiWcnIrzW7kc4",
@@ -5515,18 +6337,6 @@
     },
     "languages": [
       "ita"
-    ]
-  },
-  {
-    "nanoid": "wq8pxgkkSb7oZk",
-    "name": "Retro FM",
-    "sources": {
-      "streams": [
-        "https://cast6.asurahosting.com/proxy/retrofmp/stream"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "au",
     "isGeoBlocked": false
@@ -5542,7 +6352,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Pj7fHaiWoByhW7",
@@ -5554,7 +6366,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HOR8L6LI4p9Plu",
@@ -5588,35 +6402,27 @@
   {
     "nanoid": "gaDnsxLqmeVPow",
     "name": "River 1467",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "32Je6Fs1PQvYM5",
-    "name": "River 949",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/IPS_RIVER949AAC.aac",
-      "https://22963.live.streamtheworld.com/IPS_RIVER949AAC_SC"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a0TwNlEOS9vZXW",
     "name": "River FM 92.9",
-    "stream_urls": [
-      "https://audio-edge-d34v9.syd.o.radiomast.io/2317de18-b1e4-4472-bc63-366b1d785252",
-      "https://streams.radiomast.io/2317de18-b1e4-4472-bc63-366b1d785252"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://streams.radiomast.io/2317de18-b1e4-4472-bc63-366b1d785252",
+        "https://audio-edge-d34v9.syd.o.radiomast.io/2317de18-b1e4-4472-bc63-366b1d785252"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -5675,7 +6481,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gSaDA07XbJqbsw",
@@ -5687,7 +6495,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vI5PJLNJLbf8dY",
@@ -5704,17 +6514,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zccEXB4tlETtqW",
-    "name": "RomCom",
-    "stream_urls": [
-      "https://stream.zeno.fm/jaq1pxq5c8stv"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
     "nanoid": "Gah5A65UVCvGPb",
     "name": "ROQ FM",
     "sources": {
@@ -5724,7 +6523,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cUscua2Mivgkt0",
@@ -5737,7 +6538,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "blQKxsyQ6GFbDE",
@@ -5749,7 +6552,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "z7qp4BXtjMVEXg",
@@ -5761,7 +6566,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R2Ze7AJG5uuVbq",
@@ -5773,7 +6580,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KKhaLZvZAupvUR",
+    "name": "Run Club",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/run-club.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "InKvdxMPO5bq5p",
@@ -5785,7 +6608,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qJSYQXtBbNg8vr",
@@ -5797,7 +6622,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EPU3o3JgOoF1VS",
@@ -5809,7 +6636,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "38WTJC3shWke1s",
@@ -5821,7 +6650,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "re6RBJ8RLh5VIr",
@@ -5833,19 +6664,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "kL7gnCWc010w9v",
-    "name": "Satin Jazz",
-    "sources": {
-      "streams": [
-        "https://quincy.torontocast.com:2725/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JyUaiPXXujZkfX",
@@ -5857,7 +6678,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mk8QyKkfJc8p4F",
@@ -5883,7 +6706,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ETZPDz1owQot4e",
@@ -5898,7 +6723,9 @@
       "jpn",
       "kor",
       "zho"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JDeEvNzqlENWfk",
@@ -5909,14 +6736,16 @@
       ]
     },
     "languages": [
-      "hin",
-      "eng",
-      "pan",
       "ben",
+      "eng",
       "guj",
+      "hin",
+      "pan",
       "tam",
       "tel"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NVN2B21O9DsdxM",
@@ -5928,7 +6757,54 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AHuM5yrn6sduTc",
+    "name": "SBS Radio 2",
+    "sources": {
+      "streams": [
+        "https://sbs-hls.streamguys1.com/hls/sbs2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vZYLhKg3BYSNkI",
+    "name": "SBS Radio 3",
+    "sources": {
+      "streams": [
+        "https://sbs-hls.streamguys1.com/hls/sbs3/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HSU1ntwWpZs7yI",
+    "name": "SBS South Asian",
+    "sources": {
+      "streams": [
+        "https://sbs-hls.streamguys1.com/hls/popdesi/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ben",
+      "guj",
+      "hin",
+      "pan"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2eg827UbwbAJF6",
@@ -5940,7 +6816,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vou2ln1WGe4uiX",
@@ -5952,7 +6830,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "agTSRQxJi2GvPu",
@@ -5964,7 +6844,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5BLME4dLwAqoet",
@@ -5977,7 +6859,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vSIbCvq6odKeCM",
@@ -5989,21 +6873,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x6FagfZPPeaMjZ",
     "name": "Smooth 80s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sOj0MtidyTXAqG",
@@ -6015,49 +6903,57 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bwOsgr1JR8I1rH",
     "name": "Smooth FM 91.5",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YzG7FBjxyDQANa",
     "name": "Smooth FM 95.3",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC48.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rLNOQXY5ndKWvU",
     "name": "Smooth FM Adelaide",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ljhKxqbFwNCC7o",
@@ -6066,60 +6962,62 @@
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC48.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VtOSmYR43QHyZf",
     "name": "Smooth FM Perth",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "oedybdMDQSidid",
-    "name": "Smooth Relax",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "vmVBEkTEYlk6Vj",
-    "name": "Smooth Sailing Radio",
     "sources": {
       "streams": [
-        "https://s44.myradiostream.com/9144/listen.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oedybdMDQSidid",
+    "name": "Smooth Relax",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oFM6lxiYDMsIVH",
     "name": "Smooth Vintage",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QfTzmeg3Ov1RAE",
@@ -6132,7 +7030,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a15o07yaNDtku5",
@@ -6144,7 +7044,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nXrDtDkVgnRZR2",
@@ -6156,7 +7058,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bLTZ37kWEXocPS",
@@ -6168,7 +7072,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZGNHrMfEhvKEKb",
@@ -6180,7 +7086,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xN1vfshTA7IwV3",
+    "name": "Soul Disco",
+    "sources": {
+      "streams": [
+        "https://sa46.scastream.com.au/live/soul-disco.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zCBYMb3vleGmqE",
@@ -6192,7 +7114,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZvjrXxFwXHnCCj",
@@ -6204,7 +7128,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XtoLifuGWCmuOA",
+    "name": "SSR1",
+    "sources": {
+      "streams": [
+        "https://systrum.net:8443/SSR1"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gPUMtZAkNchBRw",
@@ -6212,75 +7152,92 @@
     "sources": {
       "streams": [
         "https://23163.live.streamtheworld.com/2STA.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2STA.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2STAAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2STAAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2STA.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "2FTJiCXl4Rso0C",
-    "name": "Star 101.9",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019.mp3"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "NJEESyjXuYH9zY",
-    "name": "Star 102.7",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "B3wVQiqygfYvRd",
-    "name": "Star 104.5",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC48.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC128.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC320.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "iRlwFTT7zPDTLf",
-    "name": "Star 106.3",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QJwdPyTE9kEz9o",
     "name": "Star 90.7",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2FTJiCXl4Rso0C",
+    "name": "Star 101.9",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NJEESyjXuYH9zY",
+    "name": "Star 102.7",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027AAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B3wVQiqygfYvRd",
+    "name": "Star 104.5",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iRlwFTT7zPDTLf",
+    "name": "Star 106.3",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nU4zwavnV9J8RD",
@@ -6292,7 +7249,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3ustNr7b2lUBXY",
@@ -6329,12 +7288,14 @@
       "streams": [
         "https://23153.live.streamtheworld.com/4SFMAAC.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t0S3xizNtOV9TR",
@@ -6346,7 +7307,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hyrivT1dih5vQL",
@@ -6358,19 +7321,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "0QDbfrhlOyobWU",
-    "name": "Surf FM 87.6",
-    "sources": {
-      "streams": [
-        "https://video1.getstreamhosting.com:8386/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0QDbfrhlOyobWU",
@@ -6396,7 +7349,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bYbHFFaSWAJVrF",
@@ -6409,7 +7364,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RqQ57ot8IpHpgI",
@@ -6422,19 +7379,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6PCdIvWQjThHIr",
     "name": "SYN 90.7",
-    "stream_urls": [
-      "https://23093.live.streamtheworld.com/3SYN.mp3",
-      "https://23203.live.streamtheworld.com/3SYNAAC_SC"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://23093.live.streamtheworld.com/3SYN.mp3",
+        "https://23203.live.streamtheworld.com/3SYNAAC_SC",
+        "https://23153.live.streamtheworld.com/3SYNAAC_SC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gnh9S8aphmCYm5",
@@ -6460,20 +7423,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tViyx9eRQenvUA",
     "name": "Tank FM 103.1",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kSkuzi9Q7jWLo0",
@@ -6485,7 +7452,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yGTktTftFobOLd",
@@ -6497,18 +7466,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "2RfnK32Up74jLc",
-    "name": "Ten FM 98.7",
-    "stream_urls": [
-      "https://stream.tcom.net.au/2ten"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2RfnK32Up74jLc",
@@ -6530,13 +7490,15 @@
     "sources": {
       "streams": [
         "https://s8.yesstreaming.net:17065/BrzCNQ",
-        "https://s8.yesstreaming.net:17065/BrzGC",
-        "https://s8.yesstreaming.net:17065/BrzDD"
+        "https://s8.yesstreaming.net:17065/BrzDD",
+        "https://s8.yesstreaming.net:17065/BrzGC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wroiPAIVQfUfjj",
@@ -6548,7 +7510,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b0aaCwALMq3CKC",
@@ -6560,7 +7524,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qyV6CFq086vZ8k",
@@ -6572,7 +7538,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uYd2tlcMLEOUyO",
@@ -6584,7 +7552,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oh4IIvr2vBgJSI",
@@ -6595,56 +7565,25 @@
       ]
     },
     "languages": [
-      "eng",
-      "ara"
-    ]
+      "ara",
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "FnrfcolUz09mwh",
-    "name": "TheLight Christmas",
+    "nanoid": "qWhfGYkA6C1HgQ",
+    "name": "Top 30",
     "sources": {
       "streams": [
-        "https://stream.thelight.com.au:8150/;stream/1"
+        "https://sa47.scastream.com.au/live/7top30_128.stream/playlist.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "kwbPXdt2evkGEk",
-    "name": "TheLight Mix",
-    "stream_urls": [
-      "https://stream.thelight.com.au:8140/stream/"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "r1Nmqox1n83NE6",
-    "name": "TheLight Worship",
-    "stream_urls": [
-      "https://stream.thelight.com.au:8160/;/;stream/1",
-      "https://stream.thelight.com.au:8160/stream/"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "pOp23dOnxXIRM2",
-    "name": "Today's Country 94one",
-    "sources": {
-      "streams": [
-        "https://audio-edge-d34v9.syd.o.radiomast.io/70cbd986-0f98-4506-a84d-6d8eeff50bc6"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "msLUIVDEzAmD49",
@@ -6656,57 +7595,70 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vWpK7lqEuxD5W5",
     "name": "Totally Radio 00s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC_SC",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC_SC"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TcKsDJqUis9aP4",
     "name": "Totally Radio 60s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eQBiJzKjTsef31",
     "name": "Totally Radio 70s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oblIjsGd0ehWqa",
     "name": "Totally Radio 80s",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01AAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01AAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j7BeYFKMHXEn72",
@@ -6718,7 +7670,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "J14igGbpqyn2DP",
@@ -6731,7 +7685,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ldNX0DQsseIIJB",
@@ -6743,7 +7699,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8Z7kyXhpZNstfa",
@@ -6755,7 +7713,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lzG1owzZflszhy",
@@ -6767,20 +7727,66 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OHf5gFGPVixmdB",
+    "name": "Totally Radio Pop",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_POP_S01.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YPfpoorBO3gRSC",
     "name": "Totally Radio Rock",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01AAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ag6vFQCOFUeQRV",
+    "name": "Trax FM",
+    "sources": {
+      "streams": [
+        "https://stream01.sigile.net/traxfm-64-aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iiUX4D3WzkJ0ye",
+    "name": "Trax FM 105.1",
+    "sources": {
+      "streams": [
+        "https://stream02.sigile.net/traxfm-128-mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P2MkJqVif5WGLY",
@@ -6793,41 +7799,18 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "8B4x0NJuNUfjjP",
-    "name": "Tribe FM",
-    "sources": {
-      "streams": [
-        "https://stream04.sigile.net/tribefm-128-mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Ml8A7eVv797nKC",
-    "name": "Tribe FM 91.1",
-    "sources": {
-      "streams": [
-        "https://stream02.sigile.net/tribefm-128-mp3"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "au",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QZuvb9k4fk16xM",
-    "name": "Triple A FM",
-    "stream_urls": [
-      "https://stream.tripleafm.com.au//"
-    ],
-    "country": "au",
+    "nanoid": "APzLbXy1VGPFRK",
+    "name": "Trending Now",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/7trendingnow_128.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -6859,54 +7842,38 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "COEqIccCsGHSjP",
-    "name": "Triple H 96.5 FM",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHHAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHH.mp3"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1OBc4b0rtDQe2b",
     "name": "triple j",
-    "stream_urls": [
-      "https://live-radio02.mediahubaustralia.com/2TJW/aac/",
-      "https://live-radio01.mediahubaustralia.com/4TJW/mp3/",
-      "https://live-radio02.mediahubaustralia.com/2TJW/mp3/"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://abc.streamguys1.com/live/triplejnsw/icecast.audio",
+        "https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/master.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "hNG7SKveRPShqf",
-    "name": "Triple M 80s",
-    "stream_urls": [
-      "https://legacy.scahw.com.au/280s_32"
-    ],
-    "country": "au",
+    "nanoid": "YHG29cbH4RSpwV",
+    "name": "triple j Hottest",
+    "sources": {
+      "streams": [
+        "https://mediaserviceslive.akamaized.net/hls/live/2100183/triplejhottest/masterhq.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "8FxSMcMm60lJPm",
-    "name": "Triple M 90s",
-    "stream_urls": [
-      "https://legacy.scahw.com.au/290s_32"
     ],
     "country": "au",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hNG7SKveRPShqf",
@@ -6946,7 +7913,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T0v9i8bBzeuEvU",
@@ -6958,7 +7927,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QK2fTJ7kXAow60",
@@ -6970,19 +7941,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kamizKFlf8Ovf2",
     "name": "Triple R 102.7 FM",
-    "stream_urls": [
-      "https://realtime.rrr.org.au/p1l",
-      "https://ondemand.rrr.org.au/getstream"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://realtime.rrr.org.au/p1h",
+        "https://realtime.rrr.org.au/p1l",
+        "https://ondemand.rrr.org.au/getstream"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2JlCMrbUzZGwqk",
@@ -6994,7 +7971,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WVlhoXiNql8R3q",
@@ -7006,7 +7985,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wWNP7i4BoVKiOA",
+    "name": "TUNE! FM 106.9",
+    "sources": {
+      "streams": [
+        "https://23153.live.streamtheworld.com/2UNEAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UZMKc8VyCBnTaz",
@@ -7018,19 +8013,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Gg55sZLmUgDoDX",
-    "name": "ultra106five",
-    "sources": {
-      "streams": [
-        "https://stream2.cnmns.net/106five"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gg55sZLmUgDoDX",
@@ -7056,20 +8041,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TywTuNdLp8pdn9",
     "name": "Valley FM 89.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/1VFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/1VFM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/1VFM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/1VFMAAC.aac"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7VpNPsf3AehFnK",
@@ -7081,7 +8070,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GpFzOefjwUy0Ep",
@@ -7093,7 +8084,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WYc0igAMudbZmt",
@@ -7105,7 +8098,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "szGmKcrewO8kfJ",
@@ -7117,7 +8112,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y4DLt5LyROtoer",
@@ -7129,7 +8126,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xRbZRQ0qbQ3U7x",
@@ -7141,7 +8140,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XG5aNiObdXFwsj",
@@ -7153,7 +8154,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1b6POByitCKRlw",
@@ -7165,19 +8168,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "r9fcu8uvlje48N",
-    "name": "Vision Australia Radio Adelaide",
+    "nanoid": "xMpFmvzjNHBhli",
+    "name": "Viral Throwbacks",
     "sources": {
       "streams": [
-        "https://28893.live.streamtheworld.com/5RPHAAC.aac"
+        "https://sa46.scastream.com.au/live/viral-throwbacks.stream/playlist.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wveiQxEtzaFfj8",
@@ -7189,31 +8196,67 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QoACZ2tqPWfTki",
+    "name": "Vision Australia Radio Perth",
+    "sources": {
+      "streams": [
+        "https://23163.live.streamtheworld.com/6RPHAAC.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aoMM05qvEuXr1C",
     "name": "Vision Christian Radio",
-    "stream_urls": [
-      "https://streams2.vision.org.au/vision128.mp3",
-      "https://streams2.vision.org.au/vision-128k.aac"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://streams2.vision.org.au/vision-128k.aac",
+        "https://streams2.vision.org.au/vision128.mp3"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1RQBnIoaId5aXS",
     "name": "Voice FM 99.9",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEFMAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEFM.mp3"
-    ],
-    "country": "au",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEFM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEFMAAC.aac"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dzCklDbuQZkqy4",
+    "name": "Voice of the Avon 101.3",
+    "sources": {
+      "streams": [
+        "https://23193.live.streamtheworld.com/6YCRAAC_SC"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wCSV28GKcMPGBe",
@@ -7225,7 +8268,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fhimfHZCj6e0zb",
@@ -7237,7 +8282,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AszsHFGCdoM7cK",
@@ -7249,7 +8296,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E1KOIoVfFCJm3y",
@@ -7261,7 +8310,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wpdNPWCeSZF0Cs",
@@ -7273,20 +8324,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mcrWG4YuUiy5yV",
+    "name": "Waterfall",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/waterfall_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gnwvsO1M0cnajS",
     "name": "Wave FM 96.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FM.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FMAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FMAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FM.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2xs8rAUoydjv00",
@@ -7298,7 +8367,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RLSiuNwzrBUpvL",
@@ -7310,7 +8381,37 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "obMLTpxEkQIgvP",
+    "name": "WFH 3pm Pick Me Up",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/wfh-3pm.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dgcdKc0kh36txg",
+    "name": "WFH 9am Coffee",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/wfh-9am.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1Wa2Oq2ONj7CM4",
@@ -7322,7 +8423,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pEgx5PytEZBnm6",
@@ -7335,7 +8438,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YmOLtwmwUTBic1",
@@ -7347,7 +8452,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZBEmK4k6LDLcWi",
@@ -7360,7 +8467,9 @@
     "languages": [
       "eng",
       "pli"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T9KOqWwf1NgaFh",
@@ -7379,25 +8488,17 @@
   {
     "nanoid": "BrpuGVISTZcrkD",
     "name": "WSFM 101.7",
-    "stream_urls": [
-      "https://ais-arn.streamguys1.com/au_002_icy"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "rbjZFqGTg1OfsZ",
-    "name": "Wyn FM 88.9",
     "sources": {
       "streams": [
-        "https://streamer5.rightclickitservices.com:19740/aac"
+        "https://ais-arn.streamguys1.com/au_002_icy",
+        "https://ais-arn.streamguys1.com/au_002/playlist.m3u8"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rbjZFqGTg1OfsZ",
@@ -7423,18 +8524,37 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "1bBYn96tHdGgYC",
-    "name": "Yarra Valley FM 99.1",
-    "stream_urls": [
-      "https://live.yarravalleyfm.org.au:8443/stream"
     ],
     "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "736usaJ2oDTqQy",
+    "name": "Y2K Party",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/y2k-party.stream/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5B6ZwOhvE2dAT0",
+    "name": "Yacht Rock",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/7yachtrock_128.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1bBYn96tHdGgYC",
@@ -7453,27 +8573,32 @@
   {
     "nanoid": "VHBNctBnWRw6h1",
     "name": "Yass FM 100.3",
-    "stream_urls": [
-      "https://28863.live.streamtheworld.com/2YAS.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2YASAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/2YAS.mp3"
-    ],
-    "country": "au",
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Bni0TaxzO9Ukfh",
-    "name": "YBTL Aviation Townsville",
     "sources": {
       "streams": [
-        "https://s1-bos.liveatc.net/ybtl1_atis"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2YASAAC.aac",
+        "https://28863.live.streamtheworld.com/2YAS.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2YAS.mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qIyUCTL6gKG3qn",
+    "name": "Yeah The Girls",
+    "sources": {
+      "streams": [
+        "https://sa47.scastream.com.au/live/yeah-thegirls.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AXNvvv1DdWGpt8",
@@ -7485,7 +8610,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YO0fMqojAMAh5q",
@@ -7497,7 +8624,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IQa8Tl8d3ut407",
@@ -7509,7 +8638,23 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UmwXouP2zIAt6l",
+    "name": "Zinc 96.1",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_ZINC96AAC.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RxIU8MagLzuqYO",
@@ -7521,6 +8666,8 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "au",
+    "isGeoBlocked": false
   }
 ]

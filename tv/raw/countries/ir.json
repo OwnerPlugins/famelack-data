@@ -1,5 +1,34 @@
 [
   {
+    "nanoid": "fggC9IDaIV7QIQ",
+    "name": "4 Music",
+    "sources": {
+      "streams": [
+        "https://musichls.persiana.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H6MgSXQWhc1xON",
+    "name": "4Kurd",
+    "sources": {
+      "streams": [
+        "https://4kuhls.persiana.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas",
+      "kur"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "oKPWYpqDC2QiXh",
     "name": "247 Box TV",
     "sources": {
@@ -42,19 +71,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Am77zbsA4kDJTi",
-    "name": "Afra Series",
-    "stream_urls": [
-      "https://afrashls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "sVMuojFlIFBAT6",
     "name": "Al Wilayah",
     "sources": {
@@ -76,7 +92,9 @@
         "https://cdn.faina.ir/faina-stream/tenants/3887e2cb-0766-419d-ac8a-6303ca2f09dc/videos/8582ec07-fbdf-4ef1-9ccd-346fcd76aac2/hls/master.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "ara"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   },
@@ -111,10 +129,11 @@
   {
     "nanoid": "Fr9iAxQAFp5S9O",
     "name": "Arvan TV",
-    "stream_urls": [
-      "https://arvhls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://arvhls.wns.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -131,32 +150,6 @@
     },
     "languages": [
       "ara"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QoND2rPdsKKROr",
-    "name": "Assirat TV",
-    "stream_urls": [
-      "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ara"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tSSDR7KimuYCdS",
-    "name": "AVA Family",
-    "stream_urls": [
-      "https://familyhls.avatv.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
     ],
     "country": "ir",
     "isGeoBlocked": false
@@ -190,19 +183,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4CH3D1e5BYIgIk",
-    "name": "Cafe Trade TV",
-    "stream_urls": [
-      "https://cafetradehls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "3FibakB882ByKy",
     "name": "Classic TV",
     "sources": {
@@ -217,25 +197,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "44xxX5UC9CRU0p",
-    "name": "Datis TV",
-    "stream_urls": [
-      "https://dathls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "r9svBVfKjlDKfR",
     "name": "Dej TV",
-    "stream_urls": [
-      "https://rdejhls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://rdejhls.wns.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -271,293 +239,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "93CM9mtPXtUAZS",
-    "name": "GEM Bollywood",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KslMKkUP4iO4M0",
-    "name": "GEM Classic",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vcFYvtoHN0XOiB",
-    "name": "GEM Comedy",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "yfslif1KmKHSGS",
-    "name": "GEM Drama",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "j2UxLyZK3bVit1",
-    "name": "GEM Drama +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "H8TNHXbL25sgwj",
-    "name": "GEM Entertainment",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SOotUeCwjiyN0g",
-    "name": "GEM Film",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jiXx4GsuxWDx57",
-    "name": "GEM Fit",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dMwPsf47CXZ2yo",
-    "name": "GEM Food",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "94ltA5AGOAszOY",
-    "name": "GEM Junior",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LjXkD4kqM4OLiE",
-    "name": "GEM Kids",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "NiVgCy0mmGxAMD",
-    "name": "GEM Life",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kKremBL5h6Xu9h",
-    "name": "GEM Mifa",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "r2MvNOrMG4ApNg",
-    "name": "GEM Mifa +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QCb8mMbBKkmfSE",
-    "name": "GEM Pixel",
-    "sources": {
-      "streams": [
-        "https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8"
-      ]
-    },
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mq7Qzxdrc6QS0N",
-    "name": "GEM River +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5OvKjIFuasmAQO",
-    "name": "GEM Rubix",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OVDUiZGyxtXYXz",
-    "name": "GEM Rubix +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kLHHUDsRYmlBPL",
-    "name": "GEM Series",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jw404M5EjXQCzL",
-    "name": "GEM Series +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CDNHgWIKB8OP2e",
-    "name": "GEM TV",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4gzjBAwp9jxpT3",
-    "name": "GEM TV +",
-    "stream_urls": [
-      "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "c6W4AcGWKSc8qs",
     "name": "Gold Star",
     "sources": {
@@ -572,12 +253,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gb422U2XCi76AZ",
-    "name": "HomePlus",
-    "stream_urls": [
-      "https://gcinemahls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "A3MFn4yUihk4dh",
+    "name": "Grand Cinema",
+    "sources": {
+      "streams": [
+        "https://gcinemahls.wns.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -631,7 +313,7 @@
     "name": "iFilm 2",
     "sources": {
       "streams": [
-        "https://live.presstv.ir/hls/ifilm2.m3u8"
+        "https://live.presstv.co.uk/hls/ifilm2.m3u8"
       ]
     },
     "languages": [
@@ -645,7 +327,7 @@
     "name": "iFilm Arabic",
     "sources": {
       "streams": [
-        "https://live.presstv.ir/hls/ifilmar.m3u8"
+        "https://live.presstv.co.uk/hls/ifilmar.m3u8"
       ]
     },
     "languages": [
@@ -659,7 +341,7 @@
     "name": "iFilm English",
     "sources": {
       "streams": [
-        "https://live.presstv.ir/hls/ifilmen.m3u8"
+        "https://live.presstv.co.uk/hls/ifilmen.m3u8"
       ]
     },
     "languages": [
@@ -673,7 +355,7 @@
     "name": "iFilm Persian",
     "sources": {
       "streams": [
-        "https://live.presstv.ir/hls/ifilmfa.m3u8"
+        "https://live.presstv.co.uk/hls/ifilmfa.m3u8"
       ]
     },
     "languages": [
@@ -683,42 +365,44 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "WqlviZN2uXxQxE",
-    "name": "Iran Press",
+    "nanoid": "bO295QluU8GdVM",
+    "name": "Iran National Revolution TV",
     "sources": {
       "streams": [
-        "https://live.presstv.ir/hls/presstv_5_482/index.m3u8"
+        "https://hls.irannrtv.live/hls/stream.m3u8"
       ]
     },
     "languages": [
-      "eng",
       "fas"
     ],
     "country": "ir",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "yZ6BTpbezMPkEI",
-    "name": "Khabarbin TV",
-    "stream_urls": [
-      "https://khbhls.wns.live/hls/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "fas"
-    ],
-    "country": "ir",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RPzsbGvay5vzZl",
-    "name": "Khalij TV",
+    "nanoid": "wVzuh54yEPRj8p",
+    "name": "Kalemeh TV",
     "sources": {
       "streams": [
-        "https://khalijhls.wns.live/hls/stream.m3u8"
+        "https://klmhls.wns.live/hls/stream.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fas"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r3pcMeCTNiXCm8",
+    "name": "Meta Film TV",
+    "sources": {
+      "streams": [
+        "https://metafilmhls.wns.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   },
@@ -737,12 +421,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mYoBudQll8V8v1",
-    "name": "Mohabat TV",
-    "stream_urls": [
-      "https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "2NOtI7fQ0BMhTi",
+    "name": "National Iranian Congress TV",
+    "sources": {
+      "streams": [
+        "https://tv.iraniancongress.com/stream/tv.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -825,6 +510,20 @@
     "sources": {
       "streams": [
         "https://familyhls.persiana.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T0WISoye0VXycS",
+    "name": "Persiana Fight",
+    "sources": {
+      "streams": [
+        "https://fighthls.persiana.live/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -1033,10 +732,25 @@
   {
     "nanoid": "xRGq4FvGDTWgUJ",
     "name": "RasoulallahTv",
-    "stream_urls": [
-      "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8"
+    "sources": {
+      "streams": [
+        "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
     ],
-    "youtube_urls": [],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UxlWXKU576oMex",
+    "name": "RJTV",
+    "sources": {
+      "streams": [
+        "https://rjtvhls.wns.live/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -1114,12 +828,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sufBrIYaOUMBHf",
-    "name": "Zed TV",
-    "stream_urls": [
-      "https://zedhls.wns.live/hls/stream.m3u8"
+    "nanoid": "hukeqny6nOwPuT",
+    "name": "WiseHumanTv",
+    "sources": {
+      "streams": [
+        "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "far"
     ],
-    "youtube_urls": [],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3CG7FQ47ykhGlU",
+    "name": "YourTime TV",
+    "sources": {
+      "streams": [
+        "https://live.yourtime.tv/hls/stream.m3u8"
+      ]
+    },
     "languages": [
       "fas"
     ],
@@ -1134,7 +863,9 @@
         "https://zedhls.wns.live/hls/stream.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "fas"
+    ],
     "country": "ir",
     "isGeoBlocked": false
   }

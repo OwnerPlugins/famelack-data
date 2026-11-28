@@ -96,88 +96,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
-  },
-  {
-    "nanoid": "eWOyMl7y80lFyc",
-    "name": "28Radio",
-    "stream_urls": [
-      "https://streaming.28radio.cc:8000/rock.mp3"
     ],
     "country": "at",
-    "languages": [
-      "deu",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "Wc52BpOQXrmH67",
-    "name": "88.6 Classic Rock",
-    "stream_urls": [
-      "https://edge17.streamonkey.net/radio886-classicrock/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "LIMzYKZGnIx5pA",
-    "name": "88.6 Hard Rock",
-    "stream_urls": [
-      "https://edge22.streamonkey.net/radio886-hardrock/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "R0xulvbEPnoXMb",
-    "name": "88.6 Metal",
-    "stream_urls": [
-      "https://edge64.streamonkey.net/radio886-metal/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "DrobMLoLU515og",
-    "name": "88.6 New Rock",
-    "stream_urls": [
-      "https://edge07.streamonkey.net/radio886-newrock/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "ytGuCfmxN1MQPK",
-    "name": "88.6 OnAir",
-    "stream_urls": [
-      "https://edge82.streamonkey.net/radio886-onair/stream/mp3",
-      "https://radio886.at/streams/radio_88.6/mp3",
-      "https://edge07.streamonkey.net/radio886-onair/stream/mp3",
-      "https://frontend.streamonkey.net/radio886-onair/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "tKsiEeqPeY80tl",
-    "name": "88.6 Rot Weiss Rock",
-    "stream_urls": [
-      "https://edge68.streamonkey.net/radio886-rotweissrock/stream/mp3"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NAolPysftD2rRP",
@@ -189,7 +110,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JzNIrRA0usAJHX",
@@ -201,7 +124,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "h49Drv046MLJyA",
@@ -213,7 +138,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pQYxd1HzorI9ZX",
+    "name": "Antenne Österreich",
+    "sources": {
+      "streams": [
+        "https://frontend.streamonkey.net/antoesterreich-live"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RRSiFSuyfOv6Mm",
@@ -225,7 +166,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VkFoCoF7Ov3rE6",
@@ -237,18 +180,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LHUdpOmE00NdLc",
     "name": "Antenne Steiermark",
-    "stream_urls": [
-      "https://live.antenne.at/as"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://live.antenne.at/as",
+        "https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "y2MsLa3wc1Tu8x",
@@ -260,7 +209,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wYRb7uWobvuia9",
@@ -272,7 +223,53 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oH3zjzsLMFYaOI",
+    "name": "Antenne Vorarlberg 70er Hits",
+    "sources": {
+      "streams": [
+        "https://web.radio.antennevorarlberg.at/av-70er"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B7pUmRMXc8m29q",
+    "name": "Antenne Vorarlberg 80er Hits",
+    "sources": {
+      "streams": [
+        "https://edge63.radio.antennevorarlberg.at/av-live",
+        "https://web.radio.antennevorarlberg.at/av-80er"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pyvq24pM2T6Qv5",
+    "name": "Antenne Vorarlberg 90er Hits",
+    "sources": {
+      "streams": [
+        "https://web.radio.antennevorarlberg.at/av-90er"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ToIqltCzm8cAxG",
@@ -284,7 +281,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eFuNnHL0Jn9AGv",
@@ -296,54 +295,24 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "oH3zjzsLMFYaOI",
-    "name": "Antenne Vorarlberg 70er Hits",
-    "stream_urls": [
-      "https://web.radio.antennevorarlberg.at/av-70er"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "B7pUmRMXc8m29q",
-    "name": "Antenne Vorarlberg 80er Hits",
-    "stream_urls": [
-      "https://web.radio.antennevorarlberg.at/av-80er",
-      "https://edge63.radio.antennevorarlberg.at/av-live"
-    ],
-    "country": "at",
-    "languages": [
-      "deu",
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "pyvq24pM2T6Qv5",
-    "name": "Antenne Vorarlberg 90er Hits",
-    "stream_urls": [
-      "https://web.radio.antennevorarlberg.at/av-90er"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DmX6gm2yTmZ09U",
     "name": "Antenne Vorarlberg Chillout Lounge",
-    "stream_urls": [
-      "https://web.radio.antennevorarlberg.at/av-chillout",
-      "https://web.radio.antennevorarlberg.at/av-chillout/stream/mp3"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://web.radio.antennevorarlberg.at/av-chillout/stream/mp3",
+        "https://web.radio.antennevorarlberg.at/av-chillout"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QLSvyOks8uctI3",
@@ -355,7 +324,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i1m6PRzWWGFiTn",
@@ -367,19 +338,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JVoPy2I4UDaygy",
     "name": "Antenne Vorarlberg Coffee Hits",
-    "stream_urls": [
-      "https://web.radio.antennevorarlberg.at/av-coffee",
-      "https://web.radio.antennevorarlberg.at/av-coffee/stream/mp3"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://web.radio.antennevorarlberg.at/av-coffee/stream/mp3",
+        "https://web.radio.antennevorarlberg.at/av-coffee"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hk2VqkvX3gS2Qz",
@@ -391,7 +367,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YMeqrpPkvUbyIP",
@@ -403,7 +381,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tHMjgydlfgKxwA",
@@ -415,7 +395,9 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ESiFdfKFLNlckl",
@@ -427,7 +409,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XyFQKIfQJBj7kT",
@@ -439,7 +423,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "43bhf2GJ17fUDK",
@@ -452,7 +438,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wTDcf5s8RoFwfe",
@@ -464,7 +452,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SpALtdtfJ2V4xL",
@@ -476,7 +466,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9NpQqyOw7TzBMO",
@@ -488,18 +480,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "pQYxd1HzorI9ZX",
-    "name": "Antenne Österreich",
-    "stream_urls": [
-      "https://frontend.streamonkey.net/antoesterreich-live"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fNx1dg4IORobL4",
@@ -511,7 +494,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qzErn8ahzgdTKA",
@@ -523,7 +508,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qhPiS6IbTA2G35",
@@ -535,7 +522,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ckSROeupJhad52",
@@ -547,7 +536,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hBTKZk9UShrnfS",
@@ -559,7 +550,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ute57q4CWnyPuC",
@@ -571,7 +564,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8BvwqPtRjLZcd5",
@@ -583,7 +578,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "05PpxhYXC8Im61",
+    "name": "Bluffphonica",
+    "sources": {
+      "streams": [
+        "https://bluffphonica.stream.laut.fm/bluffphonica"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WGcFLb63tOmIAK",
@@ -595,19 +607,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "NuIbrmhlC0i4r4",
-    "name": "Campus & City Radio 94.4",
-    "sources": {
-      "streams": [
-        "https://cr944.at:50443/cr944"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fI1IP8MUjoxDlk",
@@ -619,7 +621,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mP0vREF0l3Vmli",
@@ -631,32 +635,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zxaaD8Y4npYwYX",
     "name": "CITY23",
-    "stream_urls": [
-      "https://live.radiomax.technology/city23",
-      "https://edge61.stream.maxfive.com/max5-city23"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "XNn9UxURB3RQ1Y",
-    "name": "Darksynth Radio",
     "sources": {
       "streams": [
-        "https://darksynthradio.stream.laut.fm/darksynthradio"
+        "https://edge61.stream.maxfive.com/max5-city23",
+        "https://live.radiomax.technology/city23"
       ]
     },
     "languages": [
-      "deu",
-      "eng"
-    ]
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XNn9UxURB3RQ1Y",
@@ -683,7 +679,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1f0YrXrhAkNZR9",
@@ -695,7 +693,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2rdv9Yx3iwO6Bc",
+    "name": "ERF Süd Radio",
+    "sources": {
+      "streams": [
+        "https://erfradio.com/ERF_Sued"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iqYNZDujWY8h1R",
@@ -707,19 +721,38 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HLctXNsrZwNBST",
     "name": "Flash 90s",
-    "stream_urls": [
-      "https://stream.flash90s.at/flash90s/mp3-192/",
-      "https://liferadio.streamabc.net/lfr-flash90s-mp3-192-3814105"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://liferadio.streamabc.net/lfr-flash90s-mp3-192-3814105",
+        "https://stream.flash90s.at/flash90s/mp3-192"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BX22pjsZLbjXfj",
+    "name": "Freies Radio Freistadt",
+    "sources": {
+      "streams": [
+        "https://develop.servus.at:8443/frf"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o2rj6zrvuJwXlS",
@@ -731,7 +764,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eMvAxCqgsiLUkV",
@@ -743,7 +778,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dl68tOAZsMG84Z",
@@ -756,7 +793,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9Jls8FdfKPOdGb",
@@ -768,19 +807,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "151P9EGOyfRKQ3",
-    "name": "Garage Sounds",
-    "sources": {
-      "streams": [
-        "https://audio.gendercriminals.gay/listen/garage_sounds/radio.mp3"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gsw2kfptpqE7Lo",
@@ -792,7 +821,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cr7t1pMxnVNcj0",
+    "name": "Her.st Propaganda Broadcast",
+    "sources": {
+      "streams": [
+        "https://radio.her.st/listen/listen/128.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wiZwe0ouAwvvXj",
@@ -806,20 +851,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "T5HWLmSH2AeiSp",
-    "name": "I Love Deutschrap First",
-    "sources": {
-      "streams": [
-        "https://play.ilovemusic.de/ilm_ilovedeutschrapfirst",
-        "https://streams.ilovemusic.de/iloveradio104.mp3"
-      ]
-    },
-    "languages": [
-      "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AHEJA7n4caYgpx",
@@ -831,31 +865,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T5EJ29PiTSZTMU",
     "name": "JazzW3",
-    "stream_urls": [
-      "https://air.jazz.w3.at/jazzw3.mp3",
-      "https://air.jazz.w3.at/jazzw3.ogg"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://air.jazz.w3.at/jazzw3.mp3",
+        "https://air.jazz.w3.at/jazzw3.ogg"
+      ]
+    },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "WAEfyFGKrWl56Z",
-    "name": "JoyTürk Rock",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC",
-      "https://25643.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac"
     ],
     "country": "at",
-    "languages": [
-      "tur"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AIHbhLfLcZe0yB",
@@ -867,18 +894,39 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WAEfyFGKrWl56Z",
+    "name": "JoyTürk Rock",
+    "sources": {
+      "streams": [
+        "https://25643.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tp3GF27Ow5Vun2",
     "name": "Kronehit Digital",
-    "stream_urls": [
-      "https://secureonair.krone.at/kronehit-hp.mp3"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://secureonair.krone.at/kronehit64.aac",
+        "https://secureonair.krone.at/kronehit-hp.mp3"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BMKZwWwl2NrrA3",
@@ -890,7 +938,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "osSkjqSyq7V3F6",
@@ -902,7 +952,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uf2Z61YkFZIRvg",
@@ -915,7 +967,9 @@
     "languages": [
       "deu",
       "spa"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EZHvd5IoLaCYiC",
@@ -927,7 +981,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "M8s6JjzaqFtE1r",
@@ -939,7 +995,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8MQTZcPTtws5O5",
@@ -951,7 +1009,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bOukRCncTBPeK2",
@@ -963,18 +1023,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yaSlOQWdHqQ7y3",
     "name": "Life Radio 80er",
-    "stream_urls": [
-      "https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at/"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "61JyhcZTvBeO6N",
@@ -987,42 +1052,53 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EcLcxqG38xXGTK",
     "name": "Life Radio Classic Rock",
-    "stream_urls": [
-      "https://liferadio.streamabc.net/lfr-crock-mp3-192-6797911",
-      "https://stream11.liferadio.at/",
-      "https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at/"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://liferadio.streamabc.net/lfr-crock-mp3-192-6797911",
+        "https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at",
+        "https://stream11.liferadio.at/"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ImqOK8FcvHGMTa",
     "name": "Life Radio Greatest Hits",
-    "stream_urls": [
-      "https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at/"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iho850zCNI7qsC",
     "name": "Life Radio Sommersongs",
-    "stream_urls": [
-      "https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qjOuLbGn41Wt91",
@@ -1035,7 +1111,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6CkZaESD9uXwlU",
@@ -1047,7 +1125,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ee6KZp1KJAd9ck",
@@ -1059,7 +1139,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SpAYTehOu5Jncc",
@@ -1071,19 +1153,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "2NQY9CtPTsJ1Jk",
-    "name": "Lo-Fi Halloween and Chill",
-    "sources": {
-      "streams": [
-        "https://audio.gendercriminals.gay/listen/lo-fi_halloween_and_chill/radio-browser"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q1tDi40EdfQpKh",
@@ -1096,10 +1168,12 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "oSrx4mEipxFxOK",
+    "nanoid": "R7SpNdw94zgUeT",
     "name": "LoungeFM Wien",
     "sources": {
       "streams": [
@@ -1108,7 +1182,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O8Dmj9Qbh7p5jb",
+    "name": "Mein Kinderradio Radino",
+    "sources": {
+      "streams": [
+        "https://stream.zogl.net/stream"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nd3kBN59UJblmz",
@@ -1121,7 +1211,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1AeDT5OQPKE36l",
+    "name": "Moj Radio",
+    "sources": {
+      "streams": [
+        "https://eu4.fastcast4u.com/proxy/svidakov?mp=/1"
+      ]
+    },
+    "languages": [
+      "srp"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F6uwOyMLNCfUiH",
@@ -1133,7 +1239,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4tq4emKVzDalXq",
@@ -1145,18 +1253,67 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IMMuAX99APP5Nz",
     "name": "NORA Oldie Party",
-    "stream_urls": [
-      "https://streams.norawebstreams.de/oldieparty/mp3-192/vtuner/"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://streams.norawebstreams.de/oldieparty/mp3-192/vtuner"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mfOslOFaRw4BNP",
+    "name": "NOW Radio",
+    "sources": {
+      "streams": [
+        "https://stream.erf.at:8443/nowradio_192"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8KwSusbAYtSHV7",
+    "name": "Ö1",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/oe1-q2a",
+        "https://orf-live.ors-shoutcast.at/oe1-q1a"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zoEWPTptpebQGh",
+    "name": "Ö1 Campus",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/campus-q2a",
+        "https://orf-live.ors-shoutcast.at/campus-q1a"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s5hT05CT4IfqMH",
@@ -1168,7 +1325,51 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ICywLgEnBpykqQ",
+    "name": "oe24 Radio - Best of 60s and 70s",
+    "sources": {
+      "streams": [
+        "https://edge65.streamonkey.net/oe24-6070er"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GRTJIOnUdzFnvb",
+    "name": "oe24 Radio - Best of 80s",
+    "sources": {
+      "streams": [
+        "https://edge84.streamonkey.net/oe24-80er"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hLXFcXoLWc9KeU",
+    "name": "oe24 Radio - Best of 90s",
+    "sources": {
+      "streams": [
+        "https://edge65.streamonkey.net/oe24-90er"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IPt9a41FQrTVvv",
@@ -1180,40 +1381,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "ICywLgEnBpykqQ",
-    "name": "oe24 Radio - Best of 60s and 70s",
-    "stream_urls": [
-      "https://edge65.streamonkey.net/oe24-6070er"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "GRTJIOnUdzFnvb",
-    "name": "oe24 Radio - Best of 80s",
-    "stream_urls": [
-      "https://edge84.streamonkey.net/oe24-80er"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
-  },
-  {
-    "nanoid": "hLXFcXoLWc9KeU",
-    "name": "oe24 Radio - Best of 90s",
-    "stream_urls": [
-      "https://edge65.streamonkey.net/oe24-90er"
-    ],
-    "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E4cdCzluMMvwad",
@@ -1225,7 +1395,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8MvCpH42BiKgSb",
@@ -1237,7 +1409,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gwTc3RoJtLJ1Ov",
@@ -1249,7 +1423,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Kqk1ev74u3Blc5",
@@ -1261,7 +1437,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L4qQcfmCj90CtD",
@@ -1273,7 +1451,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hJwM8eQ4RN4mUH",
@@ -1285,7 +1465,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9zP9ZoF4mb086s",
@@ -1296,9 +1478,11 @@
       ]
     },
     "languages": [
-      "slv",
-      "deu"
-    ]
+      "deu",
+      "slv"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qFF1fmahD9DS4v",
@@ -1310,7 +1494,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bocQj2YLN0mSoI",
+    "name": "Pfarr-Radio Enzersfeld",
+    "sources": {
+      "streams": [
+        "https://server4.streamserver24.com/proxy/pfarre/stream"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E7uBIWeUNTDGRa",
@@ -1322,7 +1522,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JfSzvGEbJ9uzq7",
@@ -1334,7 +1536,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "som7L8S8p9ZsQc",
@@ -1346,7 +1550,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hB1ZrsVxjF6AxJ",
@@ -1358,7 +1564,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XZOJkJe9a5g0LX",
@@ -1370,7 +1578,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y7oUjRiCSnIlpZ",
@@ -1382,21 +1592,6 @@
     },
     "languages": [
       "deu"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1QBt3gSWP6B30X",
-    "name": "Radio Agora 105.5",
-    "sources": {
-      "streams": [
-        "https://livestream.agora.at/agora"
-      ]
-    },
-    "languages": [
-      "deu",
-      "slv"
     ],
     "country": "at",
     "isGeoBlocked": false
@@ -1539,7 +1734,8 @@
     "name": "Radio Arabella Hot",
     "sources": {
       "streams": [
-        "https://frontend.streams.arabella.at/arabella-hot/stream/mp3?aggregator=arabella-playlistfile"
+        "https://frontend.streams.arabella.at/arabella-hot/stream/mp3?aggregator=arabella-playlistfile",
+        "https://edge12.streams.arabella.at/arabella-hot"
       ]
     },
     "languages": [
@@ -1566,21 +1762,27 @@
   {
     "nanoid": "rWzVHNeAlvfaVD",
     "name": "Radio Arabella Niederösterreich",
-    "stream_urls": [
-      "https://frontend.streams.arabella.at/arabella-niederoesterreich/stream/mp3"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://frontend.streams.arabella.at/arabella-niederoesterreich/stream/mp3",
+        "https://edge68.streams.arabella.at/arabella-niederoesterreich"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VNDnDb3KgzHQlT",
     "name": "Radio Arabella Oberösterreich",
-    "stream_urls": [
-      "https://frontend.streams.arabella.at/arabella-oberoesterreich"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://edge22.streams.arabella.at/arabella-oberoesterreich",
+        "https://frontend.streams.arabella.at/arabella-oberoesterreich"
+      ]
+    },
     "languages": [
       "deu"
     ],
@@ -1701,7 +1903,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yey5PJ14LovYs9",
@@ -1713,7 +1917,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T1w9WYUWfYtrs0",
@@ -1725,7 +1931,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qSnhgc9LZCY5hZ",
@@ -1737,7 +1945,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QpuDAoxZMdWhJO",
@@ -1749,7 +1959,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4vj3wKcRUp7K00",
@@ -1761,7 +1973,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qDrQhEuBDSYcXh",
@@ -1773,7 +1987,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i39pnkpGr9W2y3",
@@ -1785,20 +2001,25 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SNbiEDopzAohct",
     "name": "Radio FM4",
-    "stream_urls": [
-      "https://orf-live.ors-shoutcast.at/fm4-q1a",
-      "https://orf-live.ors-shoutcast.at/fm4-q2a"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/fm4-q2a",
+        "https://orf-live.ors-shoutcast.at/fm4-q1a"
+      ]
+    },
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IMyxOlxxtMvGvK",
@@ -1810,7 +2031,37 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "25zHKTDcd5IX8l",
+    "name": "Radio FRO",
+    "sources": {
+      "streams": [
+        "https://stream.fro.at/fro320.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0zOmgPMEIRhlQq",
+    "name": "Radio GÖD",
+    "sources": {
+      "streams": [
+        "https://radiogoed.securestream.kapper.net/stream"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZnWqRhhJUSlBlk",
@@ -1822,30 +2073,23 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "0zOmgPMEIRhlQq",
-    "name": "Radio GÖD",
-    "stream_urls": [
-      "https://radiogoed.securestream.kapper.net/stream"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "nfwwZTyKgzRB7t",
-    "name": "Radio Helsinki",
+    "nanoid": "R4uRUkiwnllbnv",
+    "name": "Radio Harmonie",
     "sources": {
       "streams": [
-        "https://live.helsinki.at:8088/live160.mp3"
+        "https://v2.radiodienst.de:9630/live"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nfwwZTyKgzRB7t",
@@ -1871,7 +2115,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8tcGTW5XsB2Tpy",
+    "name": "Radio Kärnten",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/ktn-q2a",
+        "https://ors-sn02.ors-shoutcast.at/ktn-q1a"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VMOyfkyG8KWMQ9",
@@ -1883,19 +2144,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "8tcGTW5XsB2Tpy",
-    "name": "Radio Kärnten",
-    "stream_urls": [
-      "https://ors-sn02.ors-shoutcast.at/ktn-q1a",
-      "https://orf-live.ors-shoutcast.at/ktn-q2a"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UGwMiSz6mQzRxI",
@@ -1907,7 +2158,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lgi5Jokuc8FOlx",
@@ -1919,7 +2172,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CpgONYwBKOQQz7",
@@ -1931,18 +2186,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "CpgONYwBKOQQz7",
-    "name": "Radio MAX - Bipa",
-    "stream_urls": [
-      "https://listen.radiomax.technology/bipa"
     ],
     "country": "at",
-    "languages": [
-      "deu"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UyPIoxIA82UoNZ",
@@ -1954,7 +2200,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "92Fylflo2pGOwW",
@@ -1968,7 +2216,9 @@
       "deu",
       "hun",
       "slv"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4OAqJN4dpgTJgH",
@@ -1981,7 +2231,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VRjCJlT2Nm7zbr",
@@ -1994,7 +2246,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hw7Mt59mghvoG7",
+    "name": "Radio Osttirol",
+    "sources": {
+      "streams": [
+        "https://server10956.streamplus.de/;stream.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nSC0UjknDR9vrb",
@@ -2006,7 +2274,23 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aOYoulVxRQ4p2t",
+    "name": "Radio Radieschen",
+    "sources": {
+      "streams": [
+        "https://radioradieschen.stream.kapper.net/radioradieschen"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iIJbIpaE98GvjH",
@@ -2018,7 +2302,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2J1y1xOr9Q4Rbs",
@@ -2030,19 +2316,24 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XWIorZUdlN2au2",
     "name": "Radio Salzburg",
-    "stream_urls": [
-      "https://orf-live.ors-shoutcast.at/sbg-q1a",
-      "https://orf-live.ors-shoutcast.at/sbg-q2a"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/sbg-q2a",
+        "https://orf-live.ors-shoutcast.at/sbg-q1a"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CjsYnEIzRXfeV0",
@@ -2057,7 +2348,23 @@
       "eng",
       "hun",
       "pol"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZDRaN8CSiRcYTA",
+    "name": "Radio SOL",
+    "sources": {
+      "streams": [
+        "https://stream.radiosol.at/webstream"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SUwP9nMUkYftTJ",
@@ -2070,18 +2377,38 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JyN24XV5ynsova",
+    "name": "Radio Studio Enns",
+    "sources": {
+      "streams": [
+        "https://ice05.fluidstream.net/studio_enns.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IKt9BKKTiBjiJC",
     "name": "Radio Superfly",
-    "stream_urls": [
-      "https://stream01.superfly.fm/live"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://edge80.stream.superfly.fm/superfly-live",
+        "https://edge80.stream.superfly.fm/superfly-livesound"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A7nCLhVTQw08Yq",
@@ -2094,21 +2421,39 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pscBKH5b2VMG5w",
     "name": "Radio U1 Tirol",
     "sources": {
       "streams": [
-        "https://u1-tirol-stream07.radiohost.de/u1-tirol-live_mp3-192",
         "https://live.u1-radio.at/",
+        "https://u1-tirol-stream07.radiohost.de/u1-tirol-live_mp3-192",
         "https://live.u1-radio.at/u1-tirol-live/mp3-192"
       ]
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sN39B5ob75idtn",
+    "name": "Radio VM1",
+    "sources": {
+      "streams": [
+        "https://radiovm1.fluidstream.eu/radiovm1.mp3"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x3NfLP0fqs8ncx",
@@ -2120,7 +2465,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rAMHKpq7On97B5",
@@ -2132,32 +2479,68 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gfnqtzRNzJ5M2Z",
     "name": "Radio Vorarlberg",
-    "stream_urls": [
-      "https://orf-live.ors-shoutcast.at/vbg-q1a",
-      "https://orf-live.ors-shoutcast.at/vbg-q2a"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/vbg-q2a",
+        "https://orf-live.ors-shoutcast.at/vbg-q1a"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZDVYE4MtjvXLLk",
+    "name": "Radio Weanerisch gspielt",
+    "sources": {
+      "streams": [
+        "https://radiovm1.fluidstream.eu/weanarisch"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WTHUTfww1uuNoT",
     "name": "Radio Wien",
-    "stream_urls": [
-      "https://ors-sn05.ors-shoutcast.at/wie-q2a",
-      "https://orf-live.ors-shoutcast.at/wie-q2a",
-      "https://orf-live.ors-shoutcast.at/wie-q1a"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://orf-live.ors-shoutcast.at/wie-q2a",
+        "https://ors-sn05.ors-shoutcast.at/wie-q2a",
+        "https://orf-live.ors-shoutcast.at/wie-q1a"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hSTdCLnJtl1wpk",
+    "name": "Radio X-MAS",
+    "sources": {
+      "streams": [
+        "https://www.radio-xmas.at/xmas"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nNY9F1rRu7Fnj6",
@@ -2169,7 +2552,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HxKqXHNMcEzW6b",
@@ -2181,7 +2566,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Uw3BgIqJpzXvKg",
@@ -2193,7 +2580,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6QeDeNRUUK1ngF",
@@ -2206,7 +2595,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qTOxQyo5pVLQJ0",
@@ -2218,22 +2609,25 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kEmAi8L6NNR6Zu",
     "name": "ROCK ANTENNE Österreich",
-    "stream_urls": [
-      "https://s6-webradio.webradio.de/rockantenne-oesterreich",
-      "https://s2-webradio.webradio.de/rockantenne-oesterreich",
-      "https://mp3channels.webradio.de/rockantenne-oesterreich",
-      "https://stream.rockantenne.at/rockantenne-oesterreich/stream/mp3",
-      "https://stream.rockantenne.at/rockantenne-oesterreich/stream/aacp"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://s2-webradio.webradio.de/rockantenne-oesterreich",
+        "https://stream.rockantenne.at/rockantenne-oesterreich/stream/mp3",
+        "https://s6-webradio.webradio.de/rockantenne-oesterreich"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TSOnoclLlkZxbw",
@@ -2245,7 +2639,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P1X7a2O5eZNK5w",
@@ -2257,7 +2653,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O1g852d8OEAfsS",
@@ -2269,7 +2667,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jY91485AB9mq8s",
@@ -2281,7 +2681,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0IuzwHAVL9UIva",
@@ -2293,7 +2695,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JOD8TU4T9XJeVK",
+    "name": "SoundStorm Radio",
+    "sources": {
+      "streams": [
+        "https://stream.soundstorm-radio.com/listen/soundstorm/radio.mp3",
+        "https://stream.soundstorm-radio.com/listen/soundstorm/aac"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vDQrq3HdX3a14i",
@@ -2306,19 +2725,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "O46pvIzxHRaRuZ",
-    "name": "Splatoon Station Seven",
-    "sources": {
-      "streams": [
-        "https://audio.gendercriminals.gay/listen/splatoon_station_seven/radio-browser"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "W2XUYLhCAvRYX8",
@@ -2330,7 +2739,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x1BfmlefQ5V7u8",
@@ -2342,7 +2753,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rf1IYjW29uqjXN",
@@ -2368,7 +2781,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L6soNZPAd8RkoJ",
@@ -2380,7 +2795,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uSaoVPyF6s5pcQ",
@@ -2392,7 +2809,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ow6ivG17wez9S4",
@@ -2404,7 +2823,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WX3dXlhIs1uanm",
@@ -2416,7 +2837,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sfy2xIP8Uwju4I",
@@ -2428,7 +2851,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "18KxVaOKl61byc",
@@ -2440,7 +2865,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VK1nrFRL4XTCDR",
@@ -2452,7 +2879,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D9JEYQogDeowp2",
@@ -2463,9 +2892,11 @@
       ]
     },
     "languages": [
-      "tur",
-      "deu"
-    ]
+      "deu",
+      "tur"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tgd1voejis27Ce",
@@ -2477,31 +2908,38 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "T604vCwp9oe1tx",
     "name": "WELLE 1 Oberösterreich",
-    "stream_urls": [
-      "https://live.welle1.at:17128/stream",
-      "https://live.welle1.at:17256/stream"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://live.welle1.at:17128/stream"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "R2CzuctODgt3V8",
     "name": "WELLE 1 Salzburg",
-    "stream_urls": [
-      "https://live.welle1.at:18128/stream",
-      "https://live.welle1.at:18256/stream"
-    ],
-    "country": "at",
+    "sources": {
+      "streams": [
+        "https://live.welle1.at:18256/stream",
+        "https://live.welle1.at:18128/stream"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "at",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kKTt2pqkKeszGe",
@@ -2509,6 +2947,20 @@
     "sources": {
       "streams": [
         "https://yeshua.at:8443/stream"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ql5iuC2ckeoxzL",
+    "name": "YU Radio",
+    "sources": {
+      "streams": [
+        "https://stream.radiotechnikum.at:80/YURADIO"
       ]
     },
     "languages": [

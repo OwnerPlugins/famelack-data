@@ -1,14 +1,17 @@
 [
   {
-    "nanoid": "pqfOcNgtjQTNSP",
-    "name": "100% Salsa",
-    "stream_urls": [
-      "https://stm01.streammaximum.com:8194/;"
-    ],
-    "country": "es",
+    "nanoid": "tQidSBpjUig9hQ",
+    "name": "7TV Cádiz",
+    "sources": {
+      "streams": [
+        "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bqdbpxrfV4qN0R",
@@ -20,7 +23,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ha1dkeOs5Vd6bJ",
@@ -33,7 +38,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IdYqaXlfBXeNIB",
@@ -45,7 +52,23 @@
     },
     "languages": [
       "eus"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pqfOcNgtjQTNSP",
+    "name": "100% Salsa",
+    "sources": {
+      "streams": [
+        "https://stm01.streammaximum.com:8194/;"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AOEq3NoerlOlHl",
@@ -86,7 +109,9 @@
     "languages": [
       "glg",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vXbniCO3BlSRx7",
@@ -98,20 +123,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BnWNW27zkBFGcz",
     "name": "Absolute Chillout",
     "sources": {
       "streams": [
-        "https://streaming.live365.com/b05055_128mp3",
-        "https://edge4.peta.live365.net/b05055_128mp3"
+        "https://edge4.peta.live365.net/b05055_128mp3",
+        "https://streaming.live365.com/b05055_128mp3"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A23DZDDLkvsaei",
@@ -123,18 +152,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "PmM43PQEgmvXcn",
-    "name": "Adagio Radio 2",
-    "stream_urls": [
-      "https://streamingv2.shoutcast.com/AdagioRadio"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LVsaGPFtP4ouRj",
@@ -146,7 +166,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5JFNsrfmIx7DcJ",
@@ -158,32 +180,39 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lKjR4vZuOQPL49",
     "name": "AFN Rota",
     "sources": {
       "streams": [
-        "https://22193.live.streamtheworld.com/AFNE_RTA_SC",
-        "https://29083.live.streamtheworld.com/AFNE_RTA_SC"
+        "https://29083.live.streamtheworld.com/AFNE_RTA_SC",
+        "https://27913.live.streamtheworld.com/AFNE_RTA_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_RTA_SC"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "ru0uhazAVyxzBD",
-    "name": "Afro Radio",
+    "nanoid": "crwfzps1IVPf0H",
+    "name": "Ágora Sol Radio",
     "sources": {
       "streams": [
-        "https://itsshort.info/listen/afroradio/radio.mp3"
+        "https://cervera.eldialdigital.com:23141/stream"
       ]
     },
     "languages": [
-      "eng"
-    ]
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7cN5VzcKAmzfWa",
@@ -195,21 +224,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dC7lm33fq8LjQe",
     "name": "Alcúdia Ràdio",
     "sources": {
       "streams": [
-        "https://enacast.com/alcudiaradio/streams/HD",
-        "https://streaming.enacast.com/alcudiaradio128.mp3"
+        "https://streaming.enacast.com/alcudiaradio128.mp3",
+        "https://enacast.com/alcudiaradio/streams/HD"
       ]
     },
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yZNLSK2sjkNU4Q",
@@ -235,32 +268,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "3M8mle8G61WWfD",
-    "name": "Almodóvar en La Onda",
-    "stream_urls": [
-      "https://nrf1.newradio.it:9972/stream"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "wHnvwL5KDmuU1O",
-    "name": "Alpicat Ràdio",
-    "sources": {
-      "streams": [
-        "https://streaming.enacast.com/alpicatradio128.mp3",
-        "https://enacast.com/alpicatradio/streams/SD"
-      ]
-    },
-    "languages": [
-      "cat",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wHnvwL5KDmuU1O",
@@ -283,27 +293,16 @@
     "name": "Altafulla Ràdio",
     "sources": {
       "streams": [
-        "https://streaming.enacast.com/altafulla128.mp3",
-        "https://enacast.com/altafullaradio/streams/HD"
+        "https://enacast.com/altafullaradio/streams/HD",
+        "https://streaming.enacast.com/altafulla128.mp3"
       ]
     },
     "languages": [
       "cat",
       "spa"
-    ]
-  },
-  {
-    "nanoid": "2cjKJHC9H2izRp",
-    "name": "Alzira Ràdio",
-    "sources": {
-      "streams": [
-        "https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3"
-      ]
-    },
-    "languages": [
-      "cat",
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2cjKJHC9H2izRp",
@@ -330,7 +329,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RpELmfQsqUPCyO",
@@ -342,7 +343,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GmJIJJaKVrldsE",
@@ -354,7 +357,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ql5GuJdBxFa5jL",
@@ -362,31 +367,6 @@
     "sources": {
       "streams": [
         "https://quincy.torontocast.com:2260/;"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "XD18UsvuKkdI14",
-    "name": "Arrate Irratia",
-    "stream_urls": [
-      "https://online.arrateirratia.eus/zuzenean"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eKNeVwDGkPB5Og",
-    "name": "Aragón TV",
-    "sources": {
-      "streams": [
-        "https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8"
       ]
     },
     "languages": [
@@ -433,7 +413,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uJyzYd3GfzYSWT",
@@ -445,7 +427,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0hlLGtnslBobJV",
@@ -457,7 +441,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jj4OPZMBeYVz0b",
@@ -469,21 +455,25 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NVEyrTO50nE85C",
     "name": "BeachGrooves Radio",
     "sources": {
       "streams": [
-        "https://stream.beachgrooves.com:9000/;",
-        "https://stream.beachgrooves.com:9000/stream"
+        "https://stream.beachgrooves.com:9000/stream",
+        "https://stream.beachgrooves.com:9000/;"
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sxBv1w1yFpVGQh",
@@ -502,14 +492,17 @@
   {
     "nanoid": "LMH2aQdD1VBB8T",
     "name": "Bilbo Hiria Irratia",
-    "stream_urls": [
-      "https://server8.emitironline.com:18392/stream",
-      "https://server8.emitironline.com:18392//stream"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://server8.emitironline.com:18392//stream",
+        "https://server8.emitironline.com:18392/stream"
+      ]
+    },
     "languages": [
       "eus"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lqF71f9UB0PsKm",
@@ -521,7 +514,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MvoZQiuG7aj5xv",
@@ -534,16 +529,31 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TVabKXQSK8AYH3",
     "name": "Cadena 100",
     "sources": {
       "streams": [
-        "https://cadena100-cope.flumotion.com/chunks.m3u8",
         "https://cadena100-cope.flumotion.com/playlist.m3u8",
         "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DTNsjUOdbgvgqG",
+    "name": "Cadena 100 Barcelona",
+    "sources": {
+      "streams": [
+        "https://cadena100bcn-cope.flumotion.com/playlist.m3u8"
       ]
     },
     "languages": [
@@ -579,7 +589,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3UmIiSIREIjU21",
@@ -591,7 +603,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Sxg3I2CWzmxIQS",
@@ -603,7 +617,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O1M7XJCoBZi4Bn",
@@ -616,7 +632,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZPOe0Qoj0HKPKq",
@@ -628,18 +646,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "iBuP0kNh7o3Sn6",
-    "name": "Cadena SER Avilés",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_AVILES.mp3"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iBuP0kNh7o3Sn6",
@@ -665,7 +674,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yFfCpXu8BzjmwP",
@@ -677,7 +688,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i2Eqt8UNSPIzpV",
@@ -689,7 +702,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "15mEapCEDLplWW",
+    "name": "Cadena SER Málaga",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MALAGA.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ALGq2jDVyCCv1K",
@@ -701,18 +730,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "15mEapCEDLplWW",
-    "name": "Cadena SER Málaga",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MALAGA.mp3"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GrvWrI0Dg7c051",
@@ -724,7 +744,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FOwCszyQcwuLTm",
+    "name": "Cadena SER Ràdio Barcelona",
+    "sources": {
+      "streams": [
+        "https://25553.live.streamtheworld.com/SER_BARCELONA.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3PVGFMSI5x2YLL",
@@ -736,19 +774,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "wRvF8ie0A04UkC",
-    "name": "Cadena SER Radio Coruña",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_CORUNA.mp3"
     ],
     "country": "es",
-    "languages": [
-      "spa",
-      "glg"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xn4HFybv68Ap79",
@@ -789,7 +817,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RCcJY8ypBmVLFi",
@@ -800,24 +830,28 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WAXhSefArKJWA7",
     "name": "Cadena SER Radio Galicia",
     "sources": {
       "streams": [
-        "https://22593.live.streamtheworld.com/SER_GALICIA_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GALICIA_SC",
-        "https://23553.live.streamtheworld.com/SER_GALICIA_SC"
+        "https://21223.live.streamtheworld.com/SER_GALICIA_SC",
+        "https://23563.live.streamtheworld.com/SER_GALICIA_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GALICIA_SC"
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oRA0lq2GNsgyGE",
@@ -830,7 +864,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pEJqGx1tEjlkfb",
@@ -842,7 +878,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dS9liFsVVdVoA3",
@@ -854,7 +892,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6VkosrFfF2ZtMy",
@@ -865,9 +905,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "cat"
-    ]
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Jp1AXPZzh3iSkZ",
@@ -879,21 +921,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AklTu4bMIlOHAh",
     "name": "Cadena SER Radio Murcia",
     "sources": {
       "streams": [
-        "https://19993.live.streamtheworld.com/SER_MURCIA_SC",
+        "https://25543.live.streamtheworld.com/SER_MURCIA_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MURCIA_SC",
-        "https://25543.live.streamtheworld.com/SER_MURCIA_SC"
+        "https://27833.live.streamtheworld.com/SER_MURCIA_SC"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qMNzV1GxA13sJQ",
@@ -905,7 +951,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ARGVMEJEwkAlDG",
@@ -917,9 +965,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eus"
-    ]
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mjInMXJOL6GvJ3",
@@ -931,7 +981,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q1fnJpK7qWhU9B",
@@ -943,7 +995,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kBSnVzYwLfDx7s",
@@ -955,7 +1009,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iptEvtOlP8Ce38",
@@ -966,9 +1022,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eus"
-    ]
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6lS3BJLqW9LstK",
@@ -980,20 +1038,23 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "FOwCszyQcwuLTm",
-    "name": "Cadena SER Ràdio Barcelona",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
-      "https://25553.live.streamtheworld.com/SER_BARCELONA.mp3"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZuB1m1UCch5lgn",
+    "name": "Cadena SER+",
+    "sources": {
+      "streams": [
+        "https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac"
+      ]
+    },
     "languages": [
-      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gY6LU2LKqZaurF",
@@ -1019,7 +1080,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "njNFQIcqy2DaC1",
@@ -1031,7 +1094,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "suDCefoAqd9fpw",
+    "name": "Cadena SER+ Cádiz",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_CADIZ.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gFRXSkHn6vabi9",
@@ -1043,18 +1122,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "suDCefoAqd9fpw",
-    "name": "Cadena SER+ Cádiz",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_CADIZ.mp3"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ILBZTwPV4pgxG7",
@@ -1066,7 +1136,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gZRkxLZXvSfTmF",
@@ -1078,7 +1150,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UrwfHlVIZNSIeO",
@@ -1090,7 +1164,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rFsjuCEUnTxWWQ",
@@ -1102,7 +1178,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sTsdEEIW8qnczK",
@@ -1114,7 +1192,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P66duuyNPtqtNE",
@@ -1126,7 +1206,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "us8CPJlfv6RLnr",
@@ -1138,7 +1220,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ggy1XGnRxnkMl1",
@@ -1150,7 +1234,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UmvFssQqkgnhol",
@@ -1162,7 +1248,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qKIggER5G6ybBB",
+    "name": "Cadena SER+ Málaga",
+    "sources": {
+      "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MALAGA.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PTRlHThSWwFYc8",
@@ -1174,7 +1276,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BS8T7gaCj2zG9U",
@@ -1186,29 +1290,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "qKIggER5G6ybBB",
-    "name": "Cadena SER+ Málaga",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MALAGA.mp3"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "Ysh3KhckvC8HxB",
-    "name": "Cadena SER+ Ontinyent",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_ONTIYENT.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ysh3KhckvC8HxB",
@@ -1234,7 +1318,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MRnYlNMAuJh7mm",
@@ -1246,7 +1332,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0fqC7bphUflixn",
@@ -1258,7 +1346,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c1yI28TtWRMAoK",
@@ -1270,7 +1360,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GPVp74QswwywGF",
@@ -1282,7 +1374,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HZai3fT4e5Mrjg",
@@ -1294,7 +1388,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Qwhpc4YLmiNFiu",
@@ -1306,7 +1402,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DwQQMW1nmkpZx8",
@@ -1318,7 +1416,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kJzkEPxTVveMR7",
@@ -1330,7 +1430,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JvtMomTyhPFHDO",
@@ -1342,7 +1444,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YqPXfDeXdljUNu",
@@ -1354,7 +1458,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SAAeJ11QXz8tKm",
@@ -1366,7 +1472,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qbjaWHug0LjRNM",
@@ -1378,7 +1486,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vGCLql2aayLE7K",
@@ -1389,9 +1499,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cq7JWg8MhI2l3i",
@@ -1404,18 +1516,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
-  },
-  {
-    "nanoid": "aNSrudHqEA38ad",
-    "name": "Calimbre Radio",
-    "stream_urls": [
-      "https://control.streaming-pro.com:6048/stream"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aNSrudHqEA38ad",
@@ -1441,7 +1544,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S0s5igKabpfnIi",
@@ -1453,21 +1558,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PNGvpGraqBYyOg",
     "name": "Canal Blau",
     "sources": {
       "streams": [
-        "https://streaming.enacast.com/canalblau128.mp3",
-        "https://enacast.com/canalblau/streams/SD"
+        "https://enacast.com/canalblau/streams/SD",
+        "https://streaming.enacast.com/canalblau128.mp3"
       ]
     },
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xMPphedUFCurav",
@@ -1479,7 +1588,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F3pXx7M0Bq0H2R",
@@ -1491,7 +1602,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "u2aXnjf1PeSkdZ",
@@ -1503,7 +1616,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZrRq53eD3HVPnE",
@@ -1515,7 +1630,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xzzzA8MXKmoOvm",
@@ -1527,7 +1644,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lUSsqGwbMGR7Xd",
@@ -1539,7 +1658,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "y7zjUEbE8HjdeH",
@@ -1551,7 +1672,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KKL3PVY6H4vEF5",
@@ -1563,7 +1686,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5qZAUD666QmcyW",
@@ -1575,7 +1700,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O6NnalZzDId58D",
+    "name": "Capital Radio",
+    "sources": {
+      "streams": [
+        "https://mdstrm.com/audio/67d2a8685ae4234de49e40f6/live.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fmSYp7fxRgbQr7",
@@ -1588,7 +1729,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S2W3rNzkhZOGyW",
@@ -1600,7 +1743,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tu81uAQlYycI81",
@@ -1613,7 +1758,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "X7HPfj3x6LEVIb",
@@ -1627,7 +1774,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "F3nDo9g3XRGBkq",
@@ -1640,19 +1789,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
-  },
-  {
-    "nanoid": "hioDa9VvpiPZyN",
-    "name": "CCmixes",
-    "sources": {
-      "streams": [
-        "https://audio.apps.dj/ccmixes"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qwOqtYkeb6gfMK",
@@ -1665,18 +1804,23 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vdHcilKNSICHQR",
     "name": "China FM",
-    "stream_urls": [
-      "https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream"
+      ]
+    },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "prXE1xyz388UEb",
@@ -1702,7 +1846,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LeRTcvUd1fQDKx",
@@ -1714,7 +1860,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ctd5SKYHgj5fVc",
@@ -1726,7 +1874,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OUZJnsFBFw8t87",
@@ -1739,7 +1889,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t1L4qrGL3wBik0",
@@ -1751,7 +1903,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sSVOl0pvUYN9LQ",
@@ -1773,7 +1927,7 @@
     "name": "COPE Albacete",
     "sources": {
       "streams": [
-        "https://wecast05-h-cloud.flumotion.com/copesedes/albacete.mp3"
+        "https://wecast15-h-cloud.flumotion.com/copesedes/albacete.mp3"
       ]
     },
     "languages": [
@@ -1801,7 +1955,7 @@
     "name": "COPE Gijón",
     "sources": {
       "streams": [
-        "https://wecast07-h-cloud.flumotion.com/copesedes/gijon.mp3"
+        "https://wecast04-h-cloud.flumotion.com/copesedes/gijon.mp3"
       ]
     },
     "languages": [
@@ -1813,11 +1967,12 @@
   {
     "nanoid": "JmfYVN0wvPNWgd",
     "name": "COPE Granada",
-    "stream_urls": [
-      "https://flucast13-h-cloud.flumotion.com/cope/net1.mp3",
-      "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3",
+        "https://flucast13-h-cloud.flumotion.com/cope/net1.mp3"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -1848,14 +2003,16 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BTBj0IFl4yVYAr",
     "name": "COPE Tenerife",
     "sources": {
       "streams": [
-        "https://wecast06-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3"
+        "https://wecast03-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3"
       ]
     },
     "languages": [
@@ -1874,7 +2031,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HbvX3LkSPI1o7P",
@@ -1885,9 +2044,11 @@
       ]
     },
     "languages": [
-      "nld",
-      "eng"
-    ]
+      "eng",
+      "nld"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7X9ZjEkVM96CU7",
@@ -1900,7 +2061,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NWtmVmQtpDjOvo",
@@ -1913,7 +2076,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UR3EdaTuRVdUlJ",
@@ -1925,7 +2090,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D3O8qxGh3QI20b",
@@ -1936,22 +2103,27 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ptQGOCWdeMIW5X",
     "name": "CUAC FM",
-    "stream_urls": [
-      "https://streaming.cuacfm.org/cuacfm.ogg",
-      "https://streaming.cuacfm.org/cuacfm-128k.mp3"
+    "sources": {
+      "streams": [
+        "https://streaming.cuacfm.org/cuacfm.ogg",
+        "https://streaming.cuacfm.org/cuacfm-128k.mp3"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
     ],
     "country": "es",
-    "languages": [
-      "spa",
-      "glg"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NvOrP6s2nONDhO",
@@ -1978,7 +2150,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0R92NdM2XXhkV6",
@@ -1990,19 +2164,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "9iviCIssEyTClV",
-    "name": "Decibelia FM",
+    "nanoid": "Sj7xc7DT8INHXR",
+    "name": "Deep Mix Radio",
     "sources": {
       "streams": [
-        "https://streaming.shoutcast.com/decibelia"
+        "https://deepmixradio.com/stream"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RF3mTCgQlVt0uv",
@@ -2013,10 +2191,12 @@
       ]
     },
     "languages": [
-      "spa",
+      "deu",
       "eng",
-      "deu"
-    ]
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U2yaaCeYOgJUJE",
@@ -2028,7 +2208,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D9rcZ9jH0qQo9i",
@@ -2054,7 +2236,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nTjocNYCdGEeH9",
@@ -2066,7 +2250,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q6P6275q8Y1PLl",
@@ -2078,7 +2264,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GPaohfT29hvkQd",
@@ -2090,7 +2278,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TIAShROfVH3zc3",
@@ -2102,21 +2292,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "1d2VzANEXoQsyD",
-    "name": "dublab BCN",
-    "sources": {
-      "streams": [
-        "https://dublabbcn.out.airtime.pro:8000/dublabbcn_a",
-        "https://dublabbcn.out.airtime.pro/dublabbcn_a"
-      ]
-    },
-    "languages": [
-      "spa",
-      "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VnwQ7yXQYejgez",
@@ -2128,7 +2306,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ElpITQpgWvKNCl",
@@ -2140,20 +2320,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "l6mXLTt3IjPAXX",
     "name": "EDM Festival",
     "sources": {
       "streams": [
-        "https://stream.technolovers.fm/edm",
-        "https://stream.0nlineradio.com/edm-festival"
+        "https://stream.0nlineradio.com/edm-festival",
+        "https://stream.technolovers.fm/edm"
       ]
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vslee7GLWoLv9f",
@@ -2165,7 +2349,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g86wlLmfxiehUg",
@@ -2177,31 +2363,52 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aEGFhfxoqacSMs",
+    "name": "EITB Euskal Kantak",
+    "sources": {
+      "streams": [
+        "https://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eus"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CndeeJaYClmCoQ",
     "name": "Eixample Barcelona Radio",
-    "stream_urls": [
-      "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
+      ]
+    },
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "BOrjcKlthuXn9I",
-    "name": "El Salto Radio",
+    "nanoid": "Z4WUEeDPxCBDc3",
+    "name": "El Toro TV",
     "sources": {
       "streams": [
-        "https://radio.radiobot.org/listen/salto/elsaltoradio.mp3"
+        "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t49dKsIdITQxKL",
@@ -2214,7 +2421,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uBkZEoyguetZVu",
@@ -2226,19 +2435,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "eWCHLAqMAaTF9f",
-    "name": "Elixir FM",
-    "sources": {
-      "streams": [
-        "https://radio.grupoelixir.es:9006/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AgK2D9a1JQWj82",
@@ -2251,7 +2450,23 @@
     "languages": [
       "glg",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GFQcBsNkxskNDH",
+    "name": "Eñe Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/am74zvzksv8uv"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wp8IUjytMjAzZb",
@@ -2263,7 +2478,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "k3a94OfUad174D",
@@ -2289,7 +2506,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZZJmeCZgOufUvr",
@@ -2316,19 +2535,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "g1vMub50vZNesr",
     "name": "Esencia Radio Tres Cantos",
-    "stream_urls": [
-      "https://stream.zenolive.com/51nrp77pbsquv",
-      "https://stream.zeno.fm/51nrp77pbsquv"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/51nrp77pbsquv",
+        "https://stream.zenolive.com/51nrp77pbsquv"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2GuKSfgPiwUN4x",
@@ -2340,7 +2564,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "w2lXHudy5y3gdh",
@@ -2352,20 +2578,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VA7TZyqJPnk1Pw",
     "name": "esRadio",
     "sources": {
       "streams": [
-        "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.mp3",
-        "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3"
+        "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3",
+        "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.mp3"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fMlu4sWiQgHk2A",
@@ -2377,7 +2607,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tw7LsgHcdxNzuE",
@@ -2389,7 +2621,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cSgnMIBvdkNrkc",
@@ -2400,20 +2634,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
-  },
-  {
-    "nanoid": "gcuhLQajV2Ikiv",
-    "name": "esRadio Granada",
-    "stream_urls": [
-      "https://azura.abcorp.es/listen/esradio_granada/radio.mp3"
+      "glg",
+      "spa"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gcuhLQajV2Ikiv",
@@ -2439,7 +2664,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YXFNBnbMnm9yXO",
@@ -2451,7 +2678,9 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9MV1rOjykQgcoF",
@@ -2463,7 +2692,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5WkuYLwSK2YmQi",
@@ -2475,30 +2706,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "GFQcBsNkxskNDH",
-    "name": "Eñe Radio",
-    "stream_urls": [
-      "https://stream.zeno.fm/am74zvzksv8uv"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "zNHAsZ0PSq9D17",
-    "name": "Fedi Drama Radio",
-    "sources": {
-      "streams": [
-        "https://dramaradio.tuiter.ovh/listen/fedi_drama_radio/radio.mp3"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rnvdqImYpJSjie",
@@ -2510,7 +2720,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "U9pM3DPaN42s0z",
@@ -2522,7 +2734,9 @@
     },
     "languages": [
       "zho"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3AhdSiQiIKGytn",
@@ -2534,7 +2748,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IjKCjpOPMB81iF",
@@ -2546,7 +2762,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "of9arwTeZc9vtO",
+    "name": "Fiesta 89.1 FM",
+    "sources": {
+      "streams": [
+        "https://acp2.lorini.net:36050/stream"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ADMK6v6CrsxW75",
@@ -2558,18 +2790,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "of9arwTeZc9vtO",
-    "name": "Fiesta 89.1 FM",
-    "stream_urls": [
-      "https://acp2.lorini.net:36050/stream"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7NSpWna1Y5a58t",
@@ -2581,7 +2804,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EHvFJEwKSjnHgm",
@@ -2594,7 +2819,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uOnNzsy08MzLlY",
@@ -2606,7 +2833,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QqyAYv5iFJlZrL",
@@ -2618,7 +2847,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C1lUKSDH92d5cR",
@@ -2631,19 +2862,38 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1mZDiwRWnmYK6Y",
     "name": "Forever The Beatles",
-    "stream_urls": [
-      "https://stream.zeno.fm/bucptksk6ebtv"
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/bucptksk6ebtv"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Xr98ZkbaUaMYFl",
+    "name": "Fórmula 10 Música",
+    "sources": {
+      "streams": [
+        "https://formula10musica.stream.laut.fm/formula10musica"
+      ]
+    },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G8IM8Vn6EMkcvN",
@@ -2655,7 +2905,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UYESBOBxO0tPU7",
@@ -2667,7 +2919,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DA4wVBfQ9Syrad",
@@ -2679,7 +2933,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Nwt2VKbwHOJ5rX",
@@ -2691,7 +2947,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2UjjnlCA9t9NpA",
@@ -2703,7 +2961,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fgDlJTMZDNaf1j",
@@ -2715,7 +2975,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8iY8ne3Vsfwm4g",
@@ -2727,19 +2989,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "wzqnh8YjV6a14G",
-    "name": "Free Techno",
-    "sources": {
-      "streams": [
-        "https://audio.apps.dj/freetechno"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rRgm812CHfL5BX",
@@ -2751,7 +3003,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tKoIstPKzFCowI",
@@ -2763,41 +3017,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Xr98ZkbaUaMYFl",
-    "name": "Fórmula 10 Música",
-    "stream_urls": [
-      "https://formula10musica.stream.laut.fm/formula10musica"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "GW1HTZ4FcWojpN",
-    "name": "Fórmula Fun",
-    "stream_urls": [
-      "https://s30.myradiostream.com/30464/listen.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "em1uVb8ouBcTwn",
-    "name": "GameOver Music Radio",
-    "sources": {
-      "streams": [
-        "https://gameover-radio.com:8000/gameover-radio"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hXh00b88iXIqNT",
@@ -2837,7 +3059,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "789oGiItX3c4mL",
@@ -2849,19 +3073,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "9ps3uxCOBNosml",
-    "name": "Gozadera FM",
-    "sources": {
-      "streams": [
-        "https://streaming.shoutcast.com/gozadera"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dNKv7Bgch3sbwR",
@@ -2873,32 +3087,9 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "Od0C9vDu3SLaoG",
-    "name": "GUM FM",
-    "stream_urls": [
-      "https://s4.radio.co/sc1cb45a9f/listen"
     ],
     "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "jmYCGeAQFtXqT3",
-    "name": "Happy FM Fuerteventura",
-    "sources": {
-      "streams": [
-        "https://control.streaming-pro.com:6003/live",
-        "https://happyfuerteventura.streaming-pro.com:6003/live"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "21sDFz42wN6Ymj",
@@ -2911,7 +3102,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zo28eGJofhWZfj",
@@ -2937,7 +3130,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A5wd5CK4kK0umh",
@@ -2950,7 +3145,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NUmlkvtVUEEjah",
@@ -2976,7 +3173,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yeSNWlr52JqPiZ",
@@ -2988,7 +3187,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1otPNYcV1s9OA8",
@@ -3000,7 +3201,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dwzpl8QKeqAH4V",
@@ -3012,19 +3215,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "Q5IY1ankZwwbId",
-    "name": "HKM Radio",
-    "stream_urls": [
-      "https://stream.zenolive.com/rhf9cqkz3yzuv.aac",
-      "https://stream.zeno.fm/rhf9cqkz3yzuv.aac"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q5IY1ankZwwbId",
@@ -3051,7 +3244,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6So3TJUp5Y2ISO",
@@ -3063,7 +3258,9 @@
     },
     "languages": [
       "nld"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZjZP9xKVz2PccZ",
@@ -3076,7 +3273,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DAHb4ZvlWNwLuC",
@@ -3088,7 +3287,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n7HNCaPJnWGCOF",
@@ -3100,7 +3301,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "btEcB21bkZwqX9",
@@ -3113,7 +3316,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Co3EzbPURiIGOd",
@@ -3126,7 +3331,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ILLJBDECXPKlw6",
@@ -3137,9 +3344,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JnKvGCtudCJtU4",
@@ -3152,7 +3361,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pEaDn463oi4BLO",
@@ -3165,7 +3376,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ok2YvoBVvxpGmL",
@@ -3178,7 +3391,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DjhNFXAHA051jo",
@@ -3192,7 +3407,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "puTmR1yeiOaWhA",
@@ -3205,7 +3422,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SiVhEN1EXG2r0G",
@@ -3218,7 +3437,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4lH0g3oDSoXx8m",
@@ -3231,7 +3452,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YhpYHp8hUUv2f6",
@@ -3244,7 +3467,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Dow0E8pRlXerCw",
@@ -3256,7 +3481,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Jj5Z9EIGeeKvwS",
@@ -3268,7 +3495,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fMwxFt1OLztWVb",
@@ -3280,18 +3509,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "g7kt617CbKKm8l",
-    "name": "InterRadio Tenerife",
-    "stream_urls": [
-      "https://server8.emitironline.com:8200/;"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gJmCKIZfAa5RyN",
@@ -3303,20 +3523,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "hU7WBcAt9XLXps",
-    "name": "Intimidad Relax",
-    "sources": {
-      "streams": [
-        "https://eu1.lhdserver.es:9121/stream"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hU7WBcAt9XLXps",
@@ -3343,9 +3552,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eus"
-    ]
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z6sS1zAG6D1wJH",
@@ -3357,7 +3568,23 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pLtlc0vCouebe8",
+    "name": "JAM 66 Radio",
+    "sources": {
+      "streams": [
+        "https://eu4.fastcast4u.com/proxy/jam66?mp=/1"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jaNwyttf3sAfY7",
@@ -3370,7 +3597,9 @@
     "languages": [
       "deu",
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "85sXvmNphe5UVO",
@@ -3383,7 +3612,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wrDSj5RKgA7Ck4",
@@ -3394,9 +3625,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Iu8PxGuVZWo1cG",
@@ -3409,7 +3642,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ni2J15Zgvl1idE",
@@ -3421,7 +3656,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L4OZfx5YS2gc2u",
@@ -3434,7 +3671,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DZTy8NlrRKeGYz",
@@ -3447,7 +3686,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vK5DIpaK6IUspc",
@@ -3459,19 +3700,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SiLEkoNzeq0DRT",
     "name": "Kiss FM",
-    "stream_urls": [
-      "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
-      "https://frontend.streamonkey.net/fhn-gong971/stream/mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://frontend.streamonkey.net/fhn-gong971/stream/mp3",
+        "https://kissfm.kissfmradio.cires21.com/kissfm.mp3"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lak561KUSMDT17",
@@ -3483,7 +3729,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q3aqyOWiPwcFjS",
@@ -3495,7 +3743,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lo23Zv84vogR3z",
@@ -3507,7 +3757,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0wNHrV26pydfXS",
@@ -3519,7 +3771,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mc8DGYNohbtgqr",
@@ -3545,7 +3799,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1jUyHncPyGk80N",
@@ -3557,18 +3813,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "YhKLIIZ003yqbv",
-    "name": "La Kalle FM",
-    "stream_urls": [
-      "https://icecasthd.net/proxy/lakalle/lakalle"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3d4B4XIzEGzJeT",
@@ -3580,7 +3827,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jnFXZJ9MS83nAp",
@@ -3592,19 +3841,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "jgT5MeTfvdcFLi",
-    "name": "La MIX Radio",
-    "stream_urls": [
-      "https://lamixradio.com/radio"
     ],
     "country": "es",
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jgT5MeTfvdcFLi",
@@ -3631,7 +3870,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZXQynXJPaECIn7",
@@ -3643,33 +3884,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3axbJ4G3arE6vB",
     "name": "La Plana Ràdio",
-    "stream_urls": [
-      "https://enacast.com/laplanaradio/streams/HD",
-      "https://streaming.enacast.com/laplanaradio128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "gDRThE4R1HOPtA",
-    "name": "La Urban Radio",
     "sources": {
       "streams": [
-        "https://st1.urbanrevolution.es:8443/laurbanfm.mp3"
+        "https://streaming.enacast.com/laplanaradio128.mp3",
+        "https://enacast.com/laplanaradio/streams/HD"
       ]
     },
     "languages": [
-      "eng",
+      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gDRThE4R1HOPtA",
@@ -3697,7 +3930,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TA7PE70cOarSkL",
@@ -3709,7 +3944,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jYFikiWs8RyyCQ",
@@ -3721,7 +3958,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9JI2m0hYd1azbZ",
@@ -3733,7 +3972,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zKwu9mj3QMa3qp",
@@ -3745,7 +3986,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9hA3XcGKKD6gEC",
@@ -3785,7 +4028,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ox1WH1HEEF9vBW",
@@ -3797,7 +4042,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dbI6xDFfIsdZou",
@@ -3809,7 +4056,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uTFS9Yzxz0Owb2",
@@ -3821,7 +4070,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XKXmxfmgEL2WRQ",
@@ -3833,7 +4084,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3czb1JZGX4xrrR",
@@ -3845,19 +4098,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8mTFVDFHMzk41U",
     "name": "Loca FM",
-    "stream_urls": [
-      "https://s3.we4stream.com:2020/stream/locafm",
-      "https://s47.myradiostream.com:13914/;"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://s47.myradiostream.com:13914/;",
+        "https://s3.we4stream.com:2020/stream/locafm"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lzaJeiTEnZP9nA",
@@ -3869,7 +4127,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vGnUyTbYZ3EeeT",
@@ -3881,7 +4141,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SkauLTqyE70Zoc",
@@ -3893,7 +4155,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MFnEox1vxsRcwO",
@@ -3905,7 +4169,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q0EXOIqmWC0ddF",
@@ -3917,7 +4183,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vGqmPlacZ9xk7j",
@@ -3929,7 +4197,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yNnBUgbEjDyAkZ",
@@ -3941,18 +4211,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "K8cSLYvC7cBb2s",
-    "name": "Lola 80s",
-    "stream_urls": [
-      "https://digitalcreative.es:9000/lolafm_80s"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "K8cSLYvC7cBb2s",
@@ -3978,7 +4239,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jfRepOo1a7sRA1",
@@ -3990,7 +4253,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jXYf6FQmBvKXWR",
@@ -4002,7 +4267,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QXRkEgv3kQRVJA",
@@ -4010,13 +4277,15 @@
     "sources": {
       "streams": [
         "https://20103.live.streamtheworld.com/LOS40_SC",
-        "https://22653.live.streamtheworld.com/LOS40.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/Los40.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/Los40.mp3",
+        "https://22653.live.streamtheworld.com/LOS40.mp3"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sPkxC3gU84ImPV",
@@ -4029,22 +4298,25 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RjpHP4sqlFIVlp",
     "name": "LOS40 Classic",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSICAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC",
-      "https://25633.live.streamtheworld.com/LOS40_CLASSIC.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSICAAC.aac",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://25633.live.streamtheworld.com/LOS40_CLASSIC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SHVe5FKlFbH7co",
@@ -4057,7 +4329,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XkXFc5qeOlbZwh",
@@ -4069,7 +4343,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jJY2tAKWWTkXLn",
@@ -4081,7 +4357,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aXp88xRBSXgyt5",
@@ -4093,7 +4371,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Au4cp9rWGLaryi",
@@ -4104,9 +4384,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LrbPm7atZQ2R3l",
@@ -4118,7 +4400,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wkU2C5y9O2NOql",
@@ -4130,19 +4414,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3wvS3ugjyKV4Bx",
     "name": "Makina FM",
-    "stream_urls": [
-      "https://stream.zeno.fm/roqewn7dp4gtv",
-      "https://stream-157.zeno.fm/roqewn7dp4gtv"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/roqewn7dp4gtv",
+        "https://stream-157.zeno.fm/roqewn7dp4gtv"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YJt5CM8YZqx6IJ",
@@ -4153,9 +4442,11 @@
       ]
     },
     "languages": [
-      "eng",
-      "deu"
-    ]
+      "deu",
+      "eng"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j7BuNDsjJnMApb",
@@ -4168,19 +4459,9 @@
     "languages": [
       "fra",
       "spa"
-    ]
-  },
-  {
-    "nanoid": "jATHhyGOhB44OF",
-    "name": "MariskalRock Radio",
-    "sources": {
-      "streams": [
-        "https://media.profesionalhosting.com:8047/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jATHhyGOhB44OF",
@@ -4206,7 +4487,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZOGHDdwXxl0bwr",
@@ -4218,7 +4501,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "26TCTwZMTJFHQy",
@@ -4230,7 +4515,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AR6DjZQ8EPkiPP",
@@ -4243,7 +4530,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7ZAa8owa0J46wc",
@@ -4255,67 +4544,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "JWrFrowZTQ5a3z",
-    "name": "MDT Radio Alicante",
-    "sources": {
-      "streams": [
-        "https://streams1.mdtradio.com:8443/MdtAlicante"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "4XTcXDTkWGbVKg",
-    "name": "MDT Radio Castellón",
-    "sources": {
-      "streams": [
-        "https://streams1.mdtradio.com:8443/MdtCastellon"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "6u8SD41uvEX8LF",
-    "name": "MDT Radio Madrid",
-    "sources": {
-      "streams": [
-        "https://streams1.mdtradio.com:8443/MdtMadrid"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "omiqRYz3fIeY4a",
-    "name": "MDT Radio Murcia",
-    "sources": {
-      "streams": [
-        "https://streams1.mdtradio.com:8443/MdtMurciaEstudio"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "azOvSmGy3ODT6V",
-    "name": "MDT Radio Valencia",
-    "sources": {
-      "streams": [
-        "https://streams1.mdtradio.com:8443/mdtnewapp"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WhCDUcJAyy3zdL",
@@ -4328,7 +4559,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hM0Un4mkmvdQfl",
@@ -4349,7 +4582,6 @@
     "name": "MegaStar FM",
     "sources": {
       "streams": [
-        "https://megastar-cope.flumotion.com/chunks.m3u8",
         "https://megastar-cope.flumotion.com/playlist.m3u8"
       ]
     },
@@ -4369,7 +4601,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GhE3FnPHNaeauv",
@@ -4381,31 +4615,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "9lKSPtf3tvICSv",
-    "name": "Misterium",
-    "sources": {
-      "streams": [
-        "https://streamingv2.shoutcast.com/Misterium"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "iNtl6jjg57JZZb",
-    "name": "Misterium II",
-    "sources": {
-      "streams": [
-        "https://streamingv2.shoutcast.com/misterium-ii"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GJs6SxDNYmKvte",
@@ -4417,7 +4629,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gtp1hx6rSgZERl",
@@ -4428,9 +4642,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tQFxcplECvYnQg",
@@ -4441,10 +4657,12 @@
       ]
     },
     "languages": [
-      "spa",
+      "deu",
       "eng",
-      "deu"
-    ]
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WnxEvusuqPK2LA",
@@ -4456,9 +4674,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "cat"
-    ]
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JDE9Olp5KB6SKh",
@@ -4470,7 +4690,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5sWD1h6IAK8zuW",
@@ -4483,7 +4705,9 @@
     "languages": [
       "eus",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nyJauBlXpYvZaG",
@@ -4495,7 +4719,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "59aMvEsSj7ZX7f",
@@ -4507,7 +4733,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XR2mnDOasX93JO",
@@ -4519,7 +4747,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2qPFwpizi10eit",
@@ -4532,7 +4762,23 @@
     "languages": [
       "eus",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jh9HjTG3PqHw2S",
+    "name": "Negocios TV",
+    "sources": {
+      "streams": [
+        "https://streaming013.gestec-video.com/hls/negociostv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NufhlY4u9qTs5g",
@@ -4544,7 +4790,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KZcqGMmnBNOIBx",
@@ -4557,7 +4805,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6S5pOJFKKvLTKR",
@@ -4569,7 +4819,79 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iwMyKvg7BBzPDc",
+    "name": "OcioNews Classics",
+    "sources": {
+      "streams": [
+        "https://radios.ocionews.com/listen/ocionews_classics/radio128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "flLVLSrrm9uQsq",
+    "name": "OcioNews Fiesta",
+    "sources": {
+      "streams": [
+        "https://radios.ocionews.com/listen/ocionews_fiesta/radio128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L95JwmUL7UH3MT",
+    "name": "OcioNews Indie",
+    "sources": {
+      "streams": [
+        "https://radios.ocionews.com/listen/ocionews_indie/radio128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1kORZBDFHG9C4r",
+    "name": "OcioNews Radio",
+    "sources": {
+      "streams": [
+        "https://radios.ocionews.com/listen/ocionews/radio320.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eRZJWp3aonQgdX",
+    "name": "OcioNews Urbanwine",
+    "sources": {
+      "streams": [
+        "https://radios.ocionews.com/listen/ocionews_urbanwine/radio128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LOvBfCemXQxzSN",
@@ -4581,7 +4903,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "q5NibvxQY2c12u",
@@ -4593,7 +4917,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "f9ze1cpiAZGF7L",
@@ -4605,7 +4931,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uQqKQVWkKz4K0S",
@@ -4617,7 +4945,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yyRR6CWZMzxeli",
@@ -4629,7 +4959,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QoZa4s0ESxmpzD",
@@ -4641,7 +4973,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5PqB1P3OEfRHGK",
@@ -4663,14 +4997,16 @@
     "name": "Ona Mediterrània",
     "sources": {
       "streams": [
-        "https://streaming.enacast.com/onamediterrania128.mp3",
-        "https://enacast.com/onamediterrania/streams/HD"
+        "https://enacast.com/onamediterrania/streams/HD",
+        "https://streaming.enacast.com/onamediterrania128.mp3"
       ]
     },
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zYBC7VCdmHYa6K",
@@ -4682,7 +5018,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VBcRD3FJbWtKE8",
@@ -4694,7 +5032,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Lp61RxiqscQ1rT",
@@ -4706,7 +5046,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Onb5Bba820Xy00",
@@ -4725,13 +5067,116 @@
   {
     "nanoid": "Q7g5fUWRQP1r94",
     "name": "Onda Cero",
-    "stream_urls": [
-      "https://server8.emitironline.com:18544/stream"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VvBkqxjdgXfGjL",
+    "name": "Onda Cero Almería",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/almeria/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "piiIWwHyzZYJjX",
+    "name": "Onda Cero Alzira",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IRzj03GAg7dWnL",
+    "name": "Onda Cero Badajoz",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/badajoz/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hClaow2mH90BLv",
+    "name": "Onda Cero Barcelona",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/barcelona/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ymH1yCxR6Thho6",
+    "name": "Onda Cero Bilbao",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/bilbao/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IYZMrJec5EaVFR",
+    "name": "Onda Cero Cádiz",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/cadiz/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4AVlfNuA6FAXDo",
+    "name": "Onda Cero Cartagena",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/delegaciones/oc/cartagena/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6adYL0N7seJIlq",
@@ -4743,15 +5188,18 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "WQPoKbnnqmecfI",
-    "name": "Onda Cero La Bañeza y Astorga",
-    "stream_urls": [
-      "https://srv7021.dns-lcinternet.com/8012/stream"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "URpSEhjAxvKQy2",
+    "name": "Onda Cero Eventos 1",
+    "sources": {
+      "streams": [
+        "https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8"
+      ]
+    },
     "languages": [
       "spa"
     ],
@@ -4969,7 +5417,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SGXEZk2GwzJ5Tm",
@@ -4981,7 +5431,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "clEi6SkbYPcUnr",
@@ -4993,7 +5445,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jqOT89Nkpzfw0A",
@@ -5005,7 +5459,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NxjV6QZsp72FIc",
@@ -5020,18 +5476,6 @@
     ],
     "country": "es",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IG4OKGqzeYLlNK",
-    "name": "Onda Pro",
-    "sources": {
-      "streams": [
-        "https://hoth.alonhosting.com:1045/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
   },
   {
     "nanoid": "26kccYnXxHGVrY",
@@ -5058,7 +5502,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3Squ4dh2QfB3df",
@@ -5070,9 +5516,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "por"
-    ]
+      "por",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BuYc6lOh5ZolyU",
@@ -5084,7 +5532,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oZejZeDQn0lq5z",
@@ -5096,7 +5546,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MUfTjo0Pt0Z5n9",
@@ -5108,7 +5560,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hWHMZjvtGmVQw5",
@@ -5121,7 +5575,39 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0xFAienkbCKUGg",
+    "name": "Otaku Music Radio",
+    "sources": {
+      "streams": [
+        "https://kathy.torontocast.com:2880/;"
+      ]
+    },
+    "languages": [
+      "jpn",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8tGxn8yeNNRUMg",
+    "name": "Our Music Hub",
+    "sources": {
+      "streams": [
+        "https://azuracast.ourmusichub.com/listen/our_music_hub_radio_-_spain/spain.mp3"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9275QwWEZhEDOA",
@@ -5147,7 +5633,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2maCMqnFwdEHZg",
@@ -5159,7 +5647,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4nyNsrVV4f5L9i",
@@ -5171,7 +5661,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lJ5UoEwgJxw6Hn",
@@ -5183,7 +5675,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2wBHBSKxlISrdG",
@@ -5195,7 +5689,9 @@
     },
     "languages": [
       "ita"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QGhqnXO670OLTG",
@@ -5221,7 +5717,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MULMIeEsqc6t91",
@@ -5233,7 +5731,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RRVksghUDLu5RN",
@@ -5245,9 +5745,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TGJ2s3eUDzlIId",
@@ -5258,9 +5760,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OOhJy5oLMwqzx9",
@@ -5285,9 +5789,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5hgwlj1gmcIj4f",
@@ -5298,9 +5804,11 @@
       ]
     },
     "languages": [
-      "rus",
-      "eng"
-    ]
+      "eng",
+      "rus"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L5p2SyKfiEHDJ4",
@@ -5313,7 +5821,9 @@
     "languages": [
       "eus",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yxJm5Vc01u3nGY",
@@ -5326,19 +5836,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
-  },
-  {
-    "nanoid": "YzZJQkwBvonynh",
-    "name": "Pure Ibiza Radio",
-    "stream_urls": [
-      "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio"
     ],
     "country": "es",
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YzZJQkwBvonynh",
@@ -5365,7 +5865,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dTIog0iJCbMVBN",
@@ -5377,7 +5879,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Q0g6E38RduenMD",
@@ -5389,7 +5893,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4iuY19gaNJRlJT",
@@ -5401,19 +5907,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "UXbNA1pIga1NQt",
-    "name": "Radio 90FM Valencia",
-    "sources": {
-      "streams": [
-        "https://azura.radio90.fm/listen/radio90/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oWBFoFgi9SXsao",
@@ -5425,7 +5921,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H5RTkwxGEydeWv",
+    "name": "Ràdio Alfacs",
+    "sources": {
+      "streams": [
+        "https://radioalfacs.com/emissioogg"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n9igfJXwEPDWUa",
@@ -5439,7 +5952,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FqAK0GDsFbJ3iD",
+    "name": "Ràdio Altea",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioaltea128.mp3",
+        "https://enacast.com/radioaltea/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JKH7ueDh7nr73Q",
@@ -5451,7 +5982,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ayDsijzr6F0PGI",
+    "name": "Ràdio Arenys de Munt",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioarenysmunt128.mp3",
+        "https://enacast.com/radioarenysdemunt/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "l3sKTfCtRIWnvO",
@@ -5463,7 +6012,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lXXb9fAUbXBvgU",
@@ -5475,7 +6026,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fKmbQqDmxqZjrr",
@@ -5487,16 +6040,24 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "Uf742aiwDbO40O",
-    "name": "Radio Bluesflac",
-    "stream_urls": [
-      "https://audio-edge-jfbmv.sin.d.radiomast.io/radioblues-flac"
     ],
     "country": "es",
-    "languages": []
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MLCQY4TmoByyEy",
+    "name": "Ràdio Benicarló",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiobenicarlo128.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QADAFyaSujyjMM",
@@ -5508,7 +6069,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Xc97qMcc8uU6GZ",
@@ -5520,7 +6083,9 @@
     },
     "languages": [
       "hun"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xQYuavPZE6vX1l",
@@ -5532,7 +6097,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xK9QADUuPBEewV",
@@ -5543,9 +6110,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "ita"
-    ]
+      "ita",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C2EEDLis6XBWaF",
@@ -5557,7 +6126,81 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZzHLCx7urGXRUR",
+    "name": "Ràdio Canet de Mar",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiocanetdemar/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "V3xKZBsQ6SNGYI",
+    "name": "Ràdio Capital de l'Empordà",
+    "sources": {
+      "streams": [
+        "https://radio.martiproduccions.com/capitalhd"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tKttxPXae21X50",
+    "name": "Ràdio Castelldefels",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiocastelldefels128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zRryjsyuv3Yxi8",
+    "name": "Ràdio Ciutat Barcelona",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/uxz8vzvdbw3vv"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TeIV3fLOaQ7HaI",
+    "name": "Ràdio Ciutat de Badalona",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiob/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ofR774NvIqFscL",
@@ -5569,7 +6212,37 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gD2wU6Yz017hqP",
+    "name": "Ràdio Corbera 107.0",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiocorbera128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WqzGEXprUsOzuE",
+    "name": "Ràdio Cornellà",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiocornella/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5NKN4mzG8Z7KuA",
@@ -5581,7 +6254,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Iq5acjYkmKBfiZ",
@@ -5593,9 +6268,26 @@
     },
     "languages": [
       "eng",
-      "spa",
-      "eus"
-    ]
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cmStXq4qbTSvzg",
+    "name": "Ràdio Desvern",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiodesvern/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7x9dLGstZ88nep",
@@ -5606,9 +6298,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xXF3wfeAQIuapu",
@@ -5620,7 +6314,51 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "s1hNiqmPb9fkDD",
+    "name": "Radio EduNeu 1: ElectricCircus",
+    "sources": {
+      "streams": [
+        "https://radio.eduneu.eu/hls/radio1/live.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YT7N9eAzyupv5s",
+    "name": "Ràdio el Vendrell",
+    "sources": {
+      "streams": [
+        "https://enacast.com/rtvelvendrell/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KQUxThqumnW1BN",
+    "name": "Ràdio El Vendrell 107.1",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/rtvelvendrell56.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ScFhTegENRHNhS",
@@ -5632,7 +6370,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BYejJrVUl02vGM",
@@ -5645,7 +6385,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ygxKcf9HIoj1bz",
@@ -5657,7 +6399,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "M56xqA5pUdKkJM",
@@ -5669,7 +6413,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5HON6ufXWK2QUr",
@@ -5681,7 +6427,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DOn1R9bNOR9y4e",
+    "name": "Ràdio Estel",
+    "sources": {
+      "streams": [
+        "https://srv6021.dns-lcinternet.com:10244/stream"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UdPi41A779w5P0",
@@ -5693,7 +6456,9 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oDiT2RCjY9pPLk",
@@ -5706,11 +6471,13 @@
     "languages": [
       "ara",
       "eng",
-      "spa",
       "fra",
       "por",
-      "rus"
-    ]
+      "rus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "oRcCTu9b7FJGkg",
@@ -5722,7 +6489,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "irbxAN4vrHh34g",
@@ -5734,7 +6503,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G0AioStQUQtDzT",
@@ -5746,7 +6517,83 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xoWf5pMcIJcKiD",
+    "name": "Rádio FilispiM",
+    "sources": {
+      "streams": [
+        "https://streaming.cuacfm.org/filispim.mp3"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qI7Rr5XyAYuoqz",
+    "name": "Radio Galega",
+    "sources": {
+      "streams": [
+        "https://crtvg-radiogalega-hls.flumotion.cloud/playlist_dvr.m3u8",
+        "https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BzKNoWy3Q75KIP",
+    "name": "Radio Galega Música",
+    "sources": {
+      "streams": [
+        "https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DKffvRFeuxtSwJ",
+    "name": "Ràdio Gavà",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiogava/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2Rx8YPTCMDGSCZ",
+    "name": "Ràdio Gavà 91.2",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiogava56.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "d3yKyLcWKGlks5",
@@ -5758,7 +6605,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "csx6fsAXIVmXpX",
@@ -5770,7 +6619,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0taNYWgT6ITO05",
@@ -5782,7 +6633,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "rV37LbEPIxK7Ul",
@@ -5794,7 +6647,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O1qHRRTcCk12z2",
@@ -5820,19 +6675,9 @@
     },
     "languages": [
       "deu"
-    ]
-  },
-  {
-    "nanoid": "Tta4rPzwggHHVO",
-    "name": "Radio Hogar de la Brisa",
-    "stream_urls": [
-      "https://stream.zeno.fm/ra4a8ebe0rhvv"
     ],
     "country": "es",
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Tta4rPzwggHHVO",
@@ -5859,7 +6704,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BR3yEEEticiudF",
+    "name": "Ràdio Hostafrancs",
+    "sources": {
+      "streams": [
+        "https://radiohostafrancs.cat/directe.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "upqX98X4H3IJdc",
@@ -5871,7 +6733,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dOzwS1hw4ZmSrk",
@@ -5883,7 +6747,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PlBC0rNAKNCTWG",
@@ -5895,7 +6761,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0dFB1YrtGKb2P3",
@@ -5907,7 +6775,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SKCAC7oswXQrJz",
@@ -5919,7 +6789,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KSDxmEHfrszX6S",
@@ -5931,7 +6803,37 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IPvcNjGNmbIDII",
+    "name": "Ràdio Klara 104.4 FM",
+    "sources": {
+      "streams": [
+        "https://cervera.eldialdigital.com:21111/stream"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LyLM07JvV5ikb3",
+    "name": "Ràdio l'Hospitalet de l'Infant 107.9",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiohospitalet56.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qFulAAdIIoLGOh",
@@ -5973,7 +6875,37 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mC3lL8t3KuIs0T",
+    "name": "Ràdio la Selva",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiolaselva/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n0DnsNoaH3lUO0",
+    "name": "Ràdio la Selva 105.8",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiolaselva56.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mb3UFgERQrSjPi",
@@ -5985,7 +6917,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YPsaIaxrnxgoNM",
@@ -5998,20 +6932,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1xVCU0ZPXgyWRB",
     "name": "Radio Libertad",
     "sources": {
       "streams": [
-        "https://ice42.securenetsystems.net/KDAE",
-        "https://server9.emitironline.com:19482/stream"
+        "https://server9.emitironline.com:19482/stream",
+        "https://ice42.securenetsystems.net/KDAE"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6YmuG8Ym83Ju6W",
@@ -6053,26 +6991,72 @@
     "languages": [
       "deu",
       "eng",
-      "spa",
       "fra",
       "glg",
       "ita",
       "jpn",
       "por",
+      "spa",
       "zho"
-    ]
-  },
-  {
-    "nanoid": "G9uGtYmkON97JG",
-    "name": "Radio Líder Santiago",
-    "stream_urls": [
-      "https://server8.emitironline.com:18520/stream"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9qDREfLVlaAa5l",
+    "name": "Ràdio Litoral",
+    "sources": {
+      "streams": [
+        "https://stream.serviciospararadios.es/radio/8310/litoralfm.mp3"
+      ]
+    },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6nb4quodiEKm8h",
+    "name": "Ràdio Litoral Oro",
+    "sources": {
+      "streams": [
+        "https://stream.serviciospararadios.es/listen/litoral_oro/litoral-oro.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KrNpKKorVG6uKW",
+    "name": "Ràdio Manlleu",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiomanlleu/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R0NiqtiHF6GKTi",
+    "name": "Ràdio Manlleu 107.0",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiomanlleu128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SQeh3POrTRaS4B",
@@ -6084,7 +7068,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VE4ugSFdsgRjVo",
@@ -6096,19 +7082,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x4vPyLTR0gaLFI",
     "name": "Radio Marca Coruña",
-    "stream_urls": [
-      "https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3",
-      "https://27793.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://27793.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3",
+        "https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "BFUbzVRSnckWBm",
@@ -6120,7 +7111,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jfBphh65YjG5XE",
+    "name": "Radio Marca Lanzarote",
+    "sources": {
+      "streams": [
+        "https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y2mA2qpM7zFnKv",
@@ -6132,19 +7139,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gCVw37l22cKSo7",
     "name": "Radio Marca Málaga",
-    "stream_urls": [
-      "https://malagafm.streaming-pro.com:8131/malagafmmobile",
-      "https://malagafm.streaming-pro.com:8130/malagafmmobile"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://malagafm.streaming-pro.com:8131/malagafmmobile",
+        "https://malagafm.streaming-pro.com:8130/malagafmmobile"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "jPBL9m0PyXstK2",
@@ -6156,7 +7168,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5VXagq4a4jbrKJ",
@@ -6168,7 +7182,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2ZYcaoQk4udLdR",
+    "name": "Ràdio Marina",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiomarina128.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0k5hzSzxb56Lga",
@@ -6180,7 +7211,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bfOqI8KRMUuuyS",
@@ -6193,7 +7226,9 @@
     "languages": [
       "nld",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kChlvEHwprY1rx",
@@ -6219,19 +7254,24 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "zkVf5taC6PxGBf",
-    "name": "Radio Monteolivete",
-    "stream_urls": [
-      "https://online.monteolivete.org:8005/stream",
-      "https://online.monteolivete.org:8030/stream"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hLyQPIMc243Jdp",
+    "name": "Ràdio Molins de Rei",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiomolinsderei/streams/HD"
+      ]
+    },
     "languages": [
+      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wOooD0L0zjk2RF",
@@ -6243,7 +7283,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AqqnFkkUuj66Oj",
@@ -6256,18 +7298,24 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6AJ0Q4Ch4Rf48M",
     "name": "Radio Nature",
-    "stream_urls": [
-      "https://stream.zeno.fm/3ac97ysh6f0uv.aac"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/3ac97ysh6f0uv.aac",
+        "https://stream.zeno.fm/sfpqezsh6f0uv"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nNUnIPoSuaGqmV",
@@ -6279,20 +7327,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "eLSKdQnPZwG99V",
-    "name": "Radio Nostalgia Spain",
+    "nanoid": "IMz1UpgtiCXf6m",
+    "name": "Ràdio Palafrugell",
     "sources": {
       "streams": [
-        "https://streamingv2.shoutcast.com/nostalgiaspain"
+        "https://radio.martiproduccions.com/radiopalafrugell"
       ]
     },
     "languages": [
-      "eng",
-      "spa"
-    ]
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a0za5n6yC3VWY2",
@@ -6304,7 +7355,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bUGca3nHWySvGS",
@@ -6315,32 +7368,41 @@
       ]
     },
     "languages": [
-      "spa",
-      "cat"
-    ]
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "26T9DHwPxdU1Fj",
     "name": "Radio Pimienta",
-    "stream_urls": [
-      "https://cervera.eldialdigital.com:21182/stream",
-      "https://www.ivoox.com/emision-1451_mh_120373925_feed_1.mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://www.ivoox.com/emision-1451_mh_120373925_feed_1.mp3",
+        "https://cervera.eldialdigital.com:21182/stream"
+      ]
+    },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "0rpgWaB3Amop3f",
-    "name": "Radio Piratona",
-    "stream_urls": [
-      "https://zeppelin.streampunk.cc/_stream/radiopiratona.ogg"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H3deaAEL4lzUsx",
+    "name": "Ràdio Pineda 94.6",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiopineda56.mp3"
+      ]
+    },
     "languages": [
-      "glg"
-    ]
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0rpgWaB3Amop3f",
@@ -6367,7 +7429,81 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6Uh3Rw9e7jwnoB",
+    "name": "Ràdio Pollença",
+    "sources": {
+      "streams": [
+        "https://stream.recasound.es/proxy/radiopollensa/stream"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wz0tdSPyNH0ABA",
+    "name": "Radio Poniente 94.5 FM",
+    "sources": {
+      "streams": [
+        "https://broadcast.radioponiente.org:8036/;"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "deiZDwG6WRcdz2",
+    "name": "Ràdio Ponts",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radioponts/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "thfdFcbKLjpzMr",
+    "name": "Ràdio Ponts 107.1",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioponts128.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kyxB0yR7bENZhF",
+    "name": "Rádio POP",
+    "sources": {
+      "streams": [
+        "https://pop.jmvstream.com/stream"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1NOC7Myoix0wR7",
@@ -6378,9 +7514,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eus"
-    ]
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4tPkbMlv8LBpeI",
@@ -6392,7 +7530,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UrHNiQhVu8uns9",
+    "name": "Radio Principau Asturies (RPA)",
+    "sources": {
+      "streams": [
+        "https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ast",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D9FsNtvInkVr8y",
@@ -6404,7 +7559,38 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Kx71VF8mrRPDdl",
+    "name": "Ràdio Puig-reig",
+    "sources": {
+      "streams": [
+        "https://enacast.com/puigreig/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LLizMiL1U61iul",
+    "name": "Ràdio Puig-Reig 107.3",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiopuigreig56.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ajW88jWj8F5Jzd",
@@ -6415,9 +7601,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "ast"
-    ]
+      "ast",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8NRm0yGLplWyVc",
@@ -6443,7 +7631,38 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WQAMd8HGTQ5qDv",
+    "name": "Ràdio Ràpita",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiorapita/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KmFg5aTnb0Tbyk",
+    "name": "Ràdio Ràpita 107.9",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiorapita56.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "PRujTNvnjnxIq3",
@@ -6455,7 +7674,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iWGN13WUCONgHi",
@@ -6467,19 +7688,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "JbqLFuSSupFWHs",
-    "name": "Radio Redondela 94.9 FM",
-    "stream_urls": [
-      "https://stream.visualtec.host:8000/redondela.mp3"
     ],
     "country": "es",
-    "languages": [
-      "glg",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JbqLFuSSupFWHs",
@@ -6506,7 +7717,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZAjRhT8s67IeDr",
@@ -6518,7 +7731,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2p3rFWf0ts3cbE",
@@ -6530,7 +7745,39 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u4Nt0wmIOUGUWO",
+    "name": "Ràdio Riba-roja",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioribarroja128.mp3",
+        "https://enacast.com/radioribarroja/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DSqFJbR4htxxeF",
+    "name": "Ràdio Riba-roja 105.2",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioribarroja56.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Vg0k1Iuw9dyByJ",
@@ -6542,19 +7789,52 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "jAFOTiddflpQUC",
-    "name": "Radio Sefarad",
+    "nanoid": "XPA4yqkOEc19h2",
+    "name": "Ràdio Sant Boi 89.4",
     "sources": {
       "streams": [
-        "https://www2.radiosefarad.com/joomla/images/mp3/sefaradparaweb.mp3"
+        "https://streaming.enacast.com/radiosantboi128.mp3"
       ]
     },
     "languages": [
+      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1njoBpMY9gaDgI",
+    "name": "Ràdio Sant Fruitós",
+    "sources": {
+      "streams": [
+        "https://ascella.streamerr.co/listen/radiosantfruitos/radio.mp3"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2naRvgqKQlULY2",
+    "name": "Ràdio SantVi 107.4 FM",
+    "sources": {
+      "streams": [
+        "https://dhits.frilab.com:8443/santvi"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LATCgBFZwGfehs",
@@ -6566,7 +7846,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "FYAbe6snNzUz6n",
@@ -6578,7 +7860,37 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "503RJaVfXtUWW6",
+    "name": "Ràdio Sentmenat",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiosentmenat/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2fwiX5NjLIszmB",
+    "name": "Ràdio Sentmenat 106.4",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiosentmenat96.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IjNdurIyQPoVmK",
@@ -6590,7 +7902,39 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QKrcAouscQZqn2",
+    "name": "Ràdio Silenci",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiosilenci/streams/HD"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T8bVsFLtl1BKXv",
+    "name": "Ràdio Silenci 107.4",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com:8000/radiosilenci56.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gvaxlXmm9HfCrK",
@@ -6602,19 +7946,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "yZ3rTxCfolxZ3x",
-    "name": "Radio Sintonía",
-    "sources": {
-      "streams": [
-        "https://eu1.lhdserver.es:8055/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JFiApj4UkCL1cr",
@@ -6641,7 +7975,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "cZMoTSFsOOGdDv",
@@ -6653,7 +7989,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z97TcO3N9BUL6v",
@@ -6665,7 +8003,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aMPRisZG2jTI8I",
@@ -6677,18 +8017,38 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "HXk9DhKDl0Ss2L",
-    "name": "Radio TeleTaxi",
-    "stream_urls": [
-      "https://radiott-web.streaming-pro.com:6103/radiott.mp3"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eC8d4qX18Dhehb",
+    "name": "Ràdio Tàrrega",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiotarrega/streams/HD"
+      ]
+    },
     "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j3BG5yCQR2HeP4",
+    "name": "Ràdio Tàrrega 92.3",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiotarrega128.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MCt7PrURYXai2f",
@@ -6699,9 +8059,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "eC8WN9NtMDnAPE",
@@ -6713,18 +8075,53 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ix37mnT5HlqsCa",
     "name": "Radio Topo",
-    "stream_urls": [
-      "https://radiobot.radioslibres.info/radio/8060/radio.mp3"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://radiobot.radioslibres.info/radio/8060/radio.mp3",
+        "https://radiobot.radioslibres.info/listen/radio_topo/radio96.mp3"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4AM70x1wFKpGJs",
+    "name": "Ràdio Tordera 107.1 FM",
+    "sources": {
+      "streams": [
+        "https://relay.stream.enacast-cloud.com:40295/radiotorderaHD.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "keMRbJAnzoAjNW",
+    "name": "Radio Túria",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com:8000/radioturiaHD.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GVMLQEVXoOSf0u",
@@ -6736,18 +8133,38 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "keMRbJAnzoAjNW",
-    "name": "Radio Túria",
-    "stream_urls": [
-      "https://streaming.enacast.com:8000/radioturiaHD.mp3"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IglAvQMeKbJ9Ll",
+    "name": "Ràdio Ulldecona",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radioulldecona/streams/HD"
+      ]
+    },
     "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "irs1vq8wqe9qiV",
+    "name": "Ràdio Ulldecona 95.0",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radioulldecona128.mp3"
+      ]
+    },
+    "languages": [
+      "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a5dgnlSJi98q4U",
@@ -6758,9 +8175,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YMB8qouNGLPoUB",
@@ -6773,7 +8192,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Is4pSTEaXVbr7e",
@@ -6786,7 +8207,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x5Onz0C2QisHWs",
@@ -6798,7 +8221,52 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X7dOI1180ZoPuS",
+    "name": "Ràdio Vila",
+    "sources": {
+      "streams": [
+        "https://streaming.enacast.com/radiovila128.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fCAZhGTXaK4QCR",
+    "name": "Ràdio Vilablareix",
+    "sources": {
+      "streams": [
+        "https://enacast.com/radiovilablareix/streams/SD"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pc7wXI4eyvSLtL",
+    "name": "Ràdio Vilafant 107.3 FM",
+    "sources": {
+      "streams": [
+        "https://sonic.mediatelekom.net/9986/stream"
+      ]
+    },
+    "languages": [
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y2NOmWjPw1KbF1",
@@ -6809,9 +8277,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "eng"
-    ]
+      "eng",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nquihstKH2q5VH",
@@ -6823,7 +8293,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YvkvXC4zXaAFII",
+    "name": "Radio Vitoria",
+    "sources": {
+      "streams": [
+        "https://multimedia.eitb.eus/live-content/radiovitoria-hls/bitrate_1.m3u8"
+      ]
+    },
+    "languages": [
+      "eus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EP5ZHoFqlwrJdV",
@@ -6834,9 +8321,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3Bu2iziPm7DzCT",
@@ -6847,9 +8336,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "neuPtxLpGYg0Ao",
@@ -6860,9 +8351,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7OSAXBMFftcNv8",
@@ -6873,9 +8366,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OvgUvZFPFhSB3V",
@@ -6886,9 +8381,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ioDxmA7iqZRsTw",
@@ -6900,7 +8397,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JvMFzglts0VN9z",
@@ -6913,7 +8412,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tExr9w8m4xSdqo",
@@ -6925,7 +8426,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H97nbSRYWBsbtU",
@@ -6937,7 +8440,25 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eBxpGBXQ50KzKC",
+    "name": "Radiolé",
+    "sources": {
+      "streams": [
+        "https://20043.live.streamtheworld.com/RADIOLE.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLEAAC_SC"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "e83E0f3x2NGrSq",
@@ -6949,20 +8470,23 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "eBxpGBXQ50KzKC",
-    "name": "Radiolé",
-    "stream_urls": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE.mp3",
-      "https://20043.live.streamtheworld.com/RADIOLE.mp3",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLEAAC_SC"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oEbLAKS2ElWx0L",
+    "name": "RadioMv Español",
+    "sources": {
+      "streams": [
+        "https://stream.radiomv.com/spanish/stream.mp3"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ql3ljD2c9Xctvr",
@@ -6974,7 +8498,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Ey3kzLvL70fniY",
@@ -6986,7 +8512,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VgZfahJlYBMjYu",
@@ -7042,7 +8570,9 @@
     },
     "languages": [
       "ron"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YRJ63txJ313455",
@@ -7054,7 +8584,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AG45GFjvenNy43",
@@ -7067,7 +8599,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VRBNaAs7IUUgxy",
@@ -7080,7 +8614,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pPk5zE12udQWSh",
@@ -7092,7 +8628,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IPrOMqsTD47XjZ",
@@ -7104,7 +8642,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5SfAYd32NvUVNn",
@@ -7116,7 +8656,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1bfjWu8en3fIzv",
@@ -7128,19 +8670,39 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Hh1Ug2UdJjJZjm",
     "name": "RKV Radio",
-    "stream_urls": [
-      "https://sonicpanel.globalstream.pro/8196/stream"
+    "sources": {
+      "streams": [
+        "https://sonicpanel.globalstream.pro/8196/stream"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ObNuwpt64A1nKK",
+    "name": "RNE Radio 1 Comunidad Valenciana",
+    "sources": {
+      "streams": [
+        "https://rnelivestream.rtve.es/rne1/val/128/seglist.m3u8"
+      ]
+    },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "cat",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZN3VI2IvY6ERi3",
@@ -7152,7 +8714,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mFUdXya5gYoVb3",
@@ -7164,7 +8728,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yyuBf1Xzf7uW7U",
@@ -7175,9 +8741,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "5UzRE0u4oRSTAe",
@@ -7189,7 +8757,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "gRrNxTS1z4uYdX",
@@ -7201,7 +8771,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yuesKJJtBzbVEz",
@@ -7213,7 +8785,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "A6nL4B9TIUryDJ",
@@ -7225,7 +8799,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "zbBvYLrVRSfXb5",
@@ -7237,7 +8813,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dwJkk3Igl9SDzQ",
@@ -7249,7 +8827,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "icCWMXSVKRUf7N",
@@ -7260,23 +8840,27 @@
       ]
     },
     "languages": [
-      "spa",
-      "glg"
-    ]
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YGh9UNtt2336Wm",
     "name": "Rock FM",
     "sources": {
       "streams": [
-        "https://rockfm-cope.flumotion.com/chunks.m3u8",
         "https://flucast-rb01-02.flumotion.com/cope/rockfm.aac",
+        "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
         "https://rockfm-cope.flumotion.com/playlist.m3u8"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MPniZaRkCgzYNT",
@@ -7288,7 +8872,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MTghnsF08h0jeR",
@@ -7300,7 +8886,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DCFeRUqyFkdRDT",
@@ -7311,9 +8899,11 @@
       ]
     },
     "languages": [
-      "spa",
-      "rus"
-    ]
+      "rus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0RP27McqZXvpTv",
@@ -7325,686 +8915,9 @@
     },
     "languages": [
       "rus"
-    ]
-  },
-  {
-    "nanoid": "H5RTkwxGEydeWv",
-    "name": "Ràdio Alfacs",
-    "stream_urls": [
-      "https://radioalfacs.com/emissioogg"
     ],
     "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "FqAK0GDsFbJ3iD",
-    "name": "Ràdio Altea",
-    "stream_urls": [
-      "https://enacast.com/radioaltea/streams/HD",
-      "https://streaming.enacast.com/radioaltea128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "ayDsijzr6F0PGI",
-    "name": "Ràdio Arenys de Munt",
-    "stream_urls": [
-      "https://enacast.com/radioarenysdemunt/streams/HD",
-      "https://streaming.enacast.com/radioarenysmunt128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "MLCQY4TmoByyEy",
-    "name": "Ràdio Benicarló",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiobenicarlo128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa",
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "ZzHLCx7urGXRUR",
-    "name": "Ràdio Canet de Mar",
-    "stream_urls": [
-      "https://enacast.com/radiocanetdemar/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "V3xKZBsQ6SNGYI",
-    "name": "Ràdio Capital de l'Empordà",
-    "stream_urls": [
-      "https://radio.martiproduccions.com/capitalhd"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "tKttxPXae21X50",
-    "name": "Ràdio Castelldefels",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiocastelldefels128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "zRryjsyuv3Yxi8",
-    "name": "Ràdio Ciutat Barcelona",
-    "stream_urls": [
-      "https://stream.zeno.fm/uxz8vzvdbw3vv"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "TeIV3fLOaQ7HaI",
-    "name": "Ràdio Ciutat de Badalona",
-    "stream_urls": [
-      "https://enacast.com/radiob/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "gD2wU6Yz017hqP",
-    "name": "Ràdio Corbera 107.0",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiocorbera128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "WqzGEXprUsOzuE",
-    "name": "Ràdio Cornellà",
-    "stream_urls": [
-      "https://enacast.com/radiocornella/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "cmStXq4qbTSvzg",
-    "name": "Ràdio Desvern",
-    "stream_urls": [
-      "https://enacast.com/radiodesvern/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "YT7N9eAzyupv5s",
-    "name": "Ràdio el Vendrell",
-    "stream_urls": [
-      "https://enacast.com/rtvelvendrell/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "KQUxThqumnW1BN",
-    "name": "Ràdio El Vendrell 107.1",
-    "stream_urls": [
-      "https://streaming.enacast.com/rtvelvendrell56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "DKffvRFeuxtSwJ",
-    "name": "Ràdio Gavà",
-    "stream_urls": [
-      "https://enacast.com/radiogava/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "2Rx8YPTCMDGSCZ",
-    "name": "Ràdio Gavà 91.2",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiogava56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "BR3yEEEticiudF",
-    "name": "Ràdio Hostafrancs",
-    "stream_urls": [
-      "https://radiohostafrancs.cat/directe.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "IPvcNjGNmbIDII",
-    "name": "Ràdio Klara 104.4 FM",
-    "stream_urls": [
-      "https://cervera.eldialdigital.com:21111/stream"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "LyLM07JvV5ikb3",
-    "name": "Ràdio l'Hospitalet de l'Infant 107.9",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiohospitalet56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "mC3lL8t3KuIs0T",
-    "name": "Ràdio la Selva",
-    "stream_urls": [
-      "https://enacast.com/radiolaselva/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "n0DnsNoaH3lUO0",
-    "name": "Ràdio la Selva 105.8",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiolaselva56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "9qDREfLVlaAa5l",
-    "name": "Ràdio Litoral",
-    "stream_urls": [
-      "https://stream.serviciospararadios.es/radio/8310/litoralfm.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "6nb4quodiEKm8h",
-    "name": "Ràdio Litoral Oro",
-    "stream_urls": [
-      "https://stream.serviciospararadios.es/listen/litoral_oro/litoral-oro.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "O3W1B8JdVhasyH",
-    "name": "Ràdio Llavaneres 107.8",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiollavaneres128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "KrNpKKorVG6uKW",
-    "name": "Ràdio Manlleu",
-    "stream_urls": [
-      "https://enacast.com/radiomanlleu/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "R0NiqtiHF6GKTi",
-    "name": "Ràdio Manlleu 107.0",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiomanlleu128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "2ZYcaoQk4udLdR",
-    "name": "Ràdio Marina",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiomarina128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "N0XBMBLmLDbn11",
-    "name": "Ràdio Mistelera",
-    "stream_urls": [
-      "https://radiobot.radioslibres.info/listen/radio_mistelera/radio.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "hLyQPIMc243Jdp",
-    "name": "Ràdio Molins de Rei",
-    "stream_urls": [
-      "https://enacast.com/radiomolinsderei/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "IMz1UpgtiCXf6m",
-    "name": "Ràdio Palafrugell",
-    "stream_urls": [
-      "https://radio.martiproduccions.com/radiopalafrugell"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "H3deaAEL4lzUsx",
-    "name": "Ràdio Pineda 94.6",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiopineda56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "6Uh3Rw9e7jwnoB",
-    "name": "Ràdio Pollença",
-    "stream_urls": [
-      "https://stream.recasound.es/proxy/radiopollensa/stream"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "deiZDwG6WRcdz2",
-    "name": "Ràdio Ponts",
-    "stream_urls": [
-      "https://enacast.com/radioponts/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "thfdFcbKLjpzMr",
-    "name": "Ràdio Ponts 107.1",
-    "stream_urls": [
-      "https://streaming.enacast.com/radioponts128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "Kx71VF8mrRPDdl",
-    "name": "Ràdio Puig-reig",
-    "stream_urls": [
-      "https://enacast.com/puigreig/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "LLizMiL1U61iul",
-    "name": "Ràdio Puig-Reig 107.3",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiopuigreig56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "u4Nt0wmIOUGUWO",
-    "name": "Ràdio Riba-roja",
-    "stream_urls": [
-      "https://enacast.com/radioribarroja/streams/SD",
-      "https://streaming.enacast.com/radioribarroja128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "DSqFJbR4htxxeF",
-    "name": "Ràdio Riba-roja 105.2",
-    "stream_urls": [
-      "https://streaming.enacast.com/radioribarroja56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "WQAMd8HGTQ5qDv",
-    "name": "Ràdio Ràpita",
-    "stream_urls": [
-      "https://enacast.com/radiorapita/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "KmFg5aTnb0Tbyk",
-    "name": "Ràdio Ràpita 107.9",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiorapita56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "2x5A8BHNjZ9jr3",
-    "name": "Ràdio Sant Andreu",
-    "stream_urls": [
-      "https://www.radiosantandreu.com:8443/online"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "XPA4yqkOEc19h2",
-    "name": "Ràdio Sant Boi 89.4",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiosantboi128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "1njoBpMY9gaDgI",
-    "name": "Ràdio Sant Fruitós",
-    "stream_urls": [
-      "https://ascella.streamerr.co/listen/radiosantfruitos/radio.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "2naRvgqKQlULY2",
-    "name": "Ràdio SantVi 107.4 FM",
-    "stream_urls": [
-      "https://dhits.frilab.com:8443/santvi"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "503RJaVfXtUWW6",
-    "name": "Ràdio Sentmenat",
-    "stream_urls": [
-      "https://enacast.com/radiosentmenat/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "2fwiX5NjLIszmB",
-    "name": "Ràdio Sentmenat 106.4",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiosentmenat96.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "QKrcAouscQZqn2",
-    "name": "Ràdio Silenci",
-    "stream_urls": [
-      "https://enacast.com/radiosilenci/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "T8bVsFLtl1BKXv",
-    "name": "Ràdio Silenci 107.4",
-    "stream_urls": [
-      "https://streaming.enacast.com:8000/radiosilenci56.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "4AM70x1wFKpGJs",
-    "name": "Ràdio Tordera 107.1 FM",
-    "stream_urls": [
-      "https://relay.stream.enacast-cloud.com:40295/radiotorderaHD.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "eC8d4qX18Dhehb",
-    "name": "Ràdio Tàrrega",
-    "stream_urls": [
-      "https://enacast.com/radiotarrega/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "j3BG5yCQR2HeP4",
-    "name": "Ràdio Tàrrega 92.3",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiotarrega128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "IglAvQMeKbJ9Ll",
-    "name": "Ràdio Ulldecona",
-    "stream_urls": [
-      "https://enacast.com/radioulldecona/streams/HD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "irs1vq8wqe9qiV",
-    "name": "Ràdio Ulldecona 95.0",
-    "stream_urls": [
-      "https://streaming.enacast.com/radioulldecona128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "X7dOI1180ZoPuS",
-    "name": "Ràdio Vila",
-    "stream_urls": [
-      "https://streaming.enacast.com/radiovila128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "fCAZhGTXaK4QCR",
-    "name": "Ràdio Vilablareix",
-    "stream_urls": [
-      "https://enacast.com/radiovilablareix/streams/SD"
-    ],
-    "country": "es",
-    "languages": [
-      "cat"
-    ]
-  },
-  {
-    "nanoid": "aKIoLniLYq01jd",
-    "name": "RàdioSeu 107.2 FM",
-    "stream_urls": [
-      "https://enacast.com/radioseu/streams/HD",
-      "https://streaming.enacast.com/radiolaseu128.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "cat",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "xoWf5pMcIJcKiD",
-    "name": "Rádio FilispiM",
-    "stream_urls": [
-      "https://streaming.cuacfm.org/filispim.mp3"
-    ],
-    "country": "es",
-    "languages": [
-      "spa",
-      "glg"
-    ]
-  },
-  {
-    "nanoid": "kyxB0yR7bENZhF",
-    "name": "Rádio POP",
-    "stream_urls": [
-      "https://pop.jmvstream.com/stream"
-    ],
-    "country": "es",
-    "languages": [
-      "por"
-    ]
-  },
-  {
-    "nanoid": "TPX3JFhPsSZFL4",
-    "name": "scannerFM",
-    "stream_urls": [
-      "https://eu10.fastcast4u.com/scannerfm"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TPX3JFhPsSZFL4",
@@ -8030,7 +8943,9 @@
     },
     "languages": [
       "eus"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3J1wODYdQ0L9cY",
@@ -8042,7 +8957,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "WiedodI0hhMtBt",
@@ -8054,7 +8971,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "a0DQPBQrjpVwHL",
@@ -8066,7 +8985,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y9aCMnDpCbuDML",
@@ -8078,7 +8999,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tZfXN1rnCP5PXa",
@@ -8090,18 +9013,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "n1DCmSAigMGtuf",
-    "name": "Shock FM",
-    "stream_urls": [
-      "https://streaming2.shock.fm:8040/normal"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "n1DCmSAigMGtuf",
@@ -8127,19 +9041,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DpczDzMkZChT7D",
     "name": "Smooth Jazz Classics",
-    "stream_urls": [
-      "https://stream.zeno.fm/w3phtkukfg8uv",
-      "https://stream-57.zeno.fm/w3phtkukfg8uv"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://stream-57.zeno.fm/w3phtkukfg8uv",
+        "https://stream.zeno.fm/w3phtkukfg8uv"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qLSKhHI2KTQd5J",
@@ -8151,7 +9070,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T6gxQseEQoAkYN",
+    "name": "Son Galicia Radio",
+    "sources": {
+      "streams": [
+        "https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DoIIy0TB59NmCT",
@@ -8164,7 +9100,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kSoJPpBvc5dMbw",
@@ -8177,7 +9115,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H5A4U6D5cVg90D",
@@ -8189,19 +9129,24 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aiJoAhU3Wp3Bni",
     "name": "SoundDigital",
-    "stream_urls": [
-      "https://radio.hostlagarto.com:9770/;",
-      "https://radio.hostlagarto.com/8054/stream"
-    ],
-    "country": "es",
+    "sources": {
+      "streams": [
+        "https://radio.hostlagarto.com/8054/stream",
+        "https://radio.hostlagarto.com:9770/;"
+      ]
+    },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7Jkq9wPIPSmFb8",
@@ -8213,7 +9158,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mmrXaWEl3tSo1N",
@@ -8225,7 +9172,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ClWMsDuM2wLxFr",
@@ -8237,7 +9186,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UcjQEZuKdoR0nv",
@@ -8249,7 +9200,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "sHR6YEpo9kJo3L",
@@ -8261,7 +9214,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SbR8z7U4PyDFwm",
@@ -8273,21 +9228,11 @@
     },
     "languages": [
       "cat",
-      "spa",
-      "rus"
-    ]
-  },
-  {
-    "nanoid": "xrOHmQTtZTLFiw",
-    "name": "Studio Più Ibiza",
-    "stream_urls": [
-      "https://ice.studiopiu.net/studiopiuibiza.aac"
+      "rus",
+      "spa"
     ],
     "country": "es",
-    "languages": [
-      "ita",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xrOHmQTtZTLFiw",
@@ -8315,7 +9260,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tDzTmjF5BQKYjY",
@@ -8327,7 +9274,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xJ45AO6spqdUJw",
@@ -8340,7 +9289,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "CqXyQC08tcCrm8",
@@ -8352,19 +9303,9 @@
     },
     "languages": [
       "cat"
-    ]
-  },
-  {
-    "nanoid": "jE9WNX6e14rteC",
-    "name": "The Beatles Radio",
-    "stream_urls": [
-      "https://thebeatlesradio-rowrigos.radioca.st/live"
     ],
     "country": "es",
-    "languages": [
-      "spa",
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xZBe0cAE64J449",
@@ -8390,44 +9331,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "XAOn7yWKx6aJEm",
-    "name": "The Waiting Room",
-    "sources": {
-      "streams": [
-        "https://streaming.coolmusicradio.com/listen/waiting-room/radio"
-      ]
-    },
-    "languages": [
-      "eng"
-    ]
-  },
-  {
-    "nanoid": "lMHXdf37YE4RH6",
-    "name": "TopCat Radio",
-    "stream_urls": [
-      "https://radio.elsmussols.net/radio/8010/radio.mp3",
-      "https://radio.elsmussols.net/listen/topcat_radio/radio.mp3"
     ],
     "country": "es",
-    "languages": [
-      "eng",
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "3TnoK9wzCu2d1i",
-    "name": "Trendy FM",
-    "stream_urls": [
-      "https://broadcast.radioponiente.org:8038/index"
-    ],
-    "country": "es",
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "QxA0YX9kW4NGIb",
@@ -8445,18 +9351,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uIiKmCjJhdS0gR",
-    "name": "Tres Patines Radio",
-    "sources": {
-      "streams": [
-        "https://s1.nexuscast.com:8054/1"
-      ]
-    },
-    "languages": [
-      "spa"
-    ]
-  },
-  {
     "nanoid": "ZFcTJb1mYSbSBb",
     "name": "UA1 Lleida",
     "sources": {
@@ -8467,7 +9361,9 @@
     "languages": [
       "cat",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Rs6HZy8K6tYLyN",
@@ -8478,21 +9374,25 @@
       ]
     },
     "languages": [
-      "ukr",
-      "spa"
-    ]
+      "spa",
+      "ukr"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "UQz201nBO70ySu",
-    "name": "Urban con Ñ",
+    "nanoid": "ROacWultgVoNUe",
+    "name": "Únika FM",
     "sources": {
       "streams": [
-        "https://st1.urbanrevolution.es:8443/hispano"
+        "https://server1.easystreaming.pro:8443/unika"
       ]
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "UQz201nBO70ySu",
@@ -8518,7 +9418,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "es0MWAP7f03fhm",
@@ -8530,7 +9432,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "luZeDniTIFwUTJ",
@@ -8543,7 +9447,9 @@
     "languages": [
       "eng",
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dp8ufFVY6mlLvm",
@@ -8555,7 +9461,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x5irANYojIeam0",
@@ -8567,7 +9475,9 @@
     },
     "languages": [
       "cat"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nNSb32RNpABfn7",
@@ -8579,7 +9489,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NeTzUZe3Q2lSeF",
@@ -8591,7 +9503,23 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XKqpTSaxOTkDtx",
+    "name": "Voltaje Radio",
+    "sources": {
+      "streams": [
+        "https://stream.tunerplay.com/listen/voltaje/voltaje.mp3"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ITImb6fBRNfYMf",
@@ -8603,7 +9531,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Fu2nr7I8kJERcR",
@@ -8615,7 +9545,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ni3wp1xaJuoiNF",
@@ -8627,7 +9559,9 @@
     },
     "languages": [
       "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2wPC2XFuFUj9RV",
@@ -8639,20 +9573,9 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "so8wlC56Cg0UvV",
-    "name": "Yumbo FM",
-    "sources": {
-      "streams": [
-        "https://panel.amediastream.eu:8600/yumbofm"
-      ]
-    },
-    "languages": [
-      "spa",
-      "eng"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NUxhybQIqorynW",
@@ -8664,20 +9587,9 @@
     },
     "languages": [
       "eus"
-    ]
-  },
-  {
-    "nanoid": "NCo6DOHGM6CRF7",
-    "name": "Zona Electrónica",
-    "sources": {
-      "streams": [
-        "https://st1.urbanrevolution.es:8443/zonaelectronica"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ]
+    ],
+    "country": "es",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NCo6DOHGM6CRF7",
@@ -8704,39 +9616,8 @@
     },
     "languages": [
       "spa"
-    ]
-  },
-  {
-    "nanoid": "crwfzps1IVPf0H",
-    "name": "Ágora Sol Radio",
-    "stream_urls": [
-      "https://cervera.eldialdigital.com:23141/stream"
     ],
     "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "C01kXUnqsnhm9B",
-    "name": "Ática FM",
-    "stream_urls": [
-      "https://server8.emitironline.com:18571/atica"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
-  },
-  {
-    "nanoid": "ROacWultgVoNUe",
-    "name": "Únika FM",
-    "stream_urls": [
-      "https://server1.easystreaming.pro:8443/unika"
-    ],
-    "country": "es",
-    "languages": [
-      "spa"
-    ]
+    "isGeoBlocked": false
   }
 ]

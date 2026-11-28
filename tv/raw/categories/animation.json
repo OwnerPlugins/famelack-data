@@ -7,7 +7,7 @@
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/wMghm5USzOY"
+        "https://www.youtube-nocookie.com/embed/8AisZ5MGwlU"
       ]
     },
     "languages": [
@@ -70,20 +70,7 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "724JcFRQ3UIDmr",
-    "name": "Aqua Teen Hunger Force",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/Vx8AlG4Omqw"
-    ],
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "u2iS7uczBAriSJ",
@@ -111,20 +98,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "E3w7foWiEC1jDQ",
-    "name": "Archie's Weird Mysteries",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/z5kh_v4D2o8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
     "isGeoBlocked": false
   },
   {
@@ -156,6 +129,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hHP7RghMB1V7G5",
+    "name": "Cartoon Cartoons",
+    "sources": {
+      "streams": [
+        "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0lVBw32w9JPjcN",
     "name": "Cartoon Network",
     "sources": {
@@ -171,25 +158,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "co6UrhPBemum5j",
-    "name": "Cartoon Network",
-    "sources": {
-      "streams": [
-        "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8"
-      ]
-    },
-    "languages": [
-      "hin",
-      "kan",
-      "mal",
-      "mar",
-      "tam",
-      "tel"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Z2RG0xDeG0qYnE",
     "name": "Cartoon Network [Not 24/7;Geo-blocked]",
     "sources": {
@@ -202,18 +170,20 @@
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "TAW3V6RUdxKtJQ",
-    "name": "Cartoon Network HD+",
+    "nanoid": "4E09xz1EeHsYD2",
+    "name": "Cartoon Network CEE Russia",
     "sources": {
       "streams": [
-        "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8"
+        "https://s7.merlive.am/CartoonNetwork/index.m3u8"
       ]
     },
-    "languages": [],
-    "country": "in",
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -263,28 +233,13 @@
     "name": "CONtv: Yu-Gi-Oh! Duel Monsters (Español)",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/434nAi7ibV4"
+        "https://www.youtube-nocookie.com/embed/K6iRhLDRaJg"
       ]
     },
     "languages": [
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional HD",
-    "sources": {
-      "streams": [
-        "https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8"
-      ]
-    },
-    "languages": [
-      "por",
-      "spa"
-    ],
-    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -393,7 +348,9 @@
         "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "us",
     "isGeoBlocked": false
   },
@@ -552,6 +509,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vMgWGkw75a08Mt",
+    "name": "Mangas",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "HMnAQkRBUvy7iD",
     "name": "Marvel HQ: Marvel's Future Avengers",
     "sources": {
@@ -594,14 +565,29 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "AEeYcID6Rdmmt5",
+    "name": "MeTV Toons",
+    "sources": {
+      "streams": [
+        "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "R6VpE6L98QcSep",
     "name": "Mr. Bean Animated",
-    "stream_urls": [
-      "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8",
-      "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
-      "https://d2t1w90tnft92.cloudfront.net/Mr_Bean_Animated.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8",
+        "https://d2t1w90tnft92.cloudfront.net/Mr_Bean_Animated.m3u8",
+        "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -665,11 +651,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dlSxOcHpkY3viD",
+    "name": "NickOnline Bob Esponja",
+    "sources": {
+      "streams": [
+        "https://bob.x1colegal.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "B7oUuXqbWsfBhP",
     "name": "OGGY",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pxmIY1oPW6w"
+        "https://www.youtube-nocookie.com/embed/IEYoMSDOiaA"
       ]
     },
     "languages": [
@@ -683,7 +683,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/WjUPAfbtwQE"
+        "https://www.youtube-nocookie.com/embed/g2EoALwg1BY"
       ]
     },
     "languages": [
@@ -726,7 +726,8 @@
     "sources": {
       "streams": [
         "https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8",
-        "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8"
+        "https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8",
+        "https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8"
       ]
     },
     "languages": [
@@ -754,7 +755,7 @@
     "name": "Shaun the Sheep Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-uMSBnD6lJ0"
+        "https://www.youtube-nocookie.com/embed/K47K4HP7NjA"
       ]
     },
     "languages": [
@@ -766,10 +767,11 @@
   {
     "nanoid": "P0LU27eSLAz1HY",
     "name": "Shout! Studios: Speed Racer",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/uOj6BlzPePY"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GwoF4dEczT0"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -781,7 +783,7 @@
     "name": "Simon Super Lapin",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/O_lDHikFUoY"
+        "https://www.youtube-nocookie.com/embed/wiwRy5bsEhI"
       ]
     },
     "languages": [
@@ -810,7 +812,6 @@
     "name": "Sonic TV",
     "sources": {
       "streams": [
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764",
         "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
       ]
     },
@@ -818,6 +819,27 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7ciyDUkvEk2Lrd",
+    "name": "Sony Yay!",
+    "sources": {
+      "streams": [
+        "https://r2.amml.in/sony-yay/live.m3u8"
+      ]
+    },
+    "languages": [
+      "ben",
+      "hin",
+      "kan",
+      "mal",
+      "mar",
+      "ori",
+      "tam",
+      "tel"
+    ],
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -835,17 +857,47 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FK7yIcWeinLWEP",
-    "name": "Super Soccer Cartoons: SupaStrikas",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/9dFVOPLJHFY"
-    ],
+    "nanoid": "9O197zg8eEKLG6",
+    "name": "Spacetoon Arabic",
+    "sources": {
+      "streams": [
+        "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8"
+      ]
+    },
     "languages": [
-      "eng"
+      "ara"
     ],
-    "country": "us",
+    "country": "ae",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zBlO9YDZ68nfoc",
+    "name": "Spacetoon Turkey",
+    "sources": {
+      "streams": [
+        "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pIMH6WPwb6VNHf",
+    "name": "SX3",
+    "sources": {
+      "streams": [
+        "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
+        "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "yua0MMLiJjjDoi",
@@ -864,10 +916,11 @@
   {
     "nanoid": "Ul1MxG7pzChnBN",
     "name": "Teenage Mutant Ninja Turtles: TMNT",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/HsExpIO4gwc"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Xeye9s3uxbs"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -891,10 +944,11 @@
   {
     "nanoid": "vxuvNL1pu9DfjK",
     "name": "TokuSHOUTsu: Speed Racer",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/u9q-PBdmpjE"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/UzItZLuKQxo"
+      ]
+    },
     "languages": [
       "eng"
     ],

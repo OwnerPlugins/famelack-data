@@ -1,14 +1,4 @@
 [
-
-  {
-    "country": "it",
-    "isGeoBlocked": false,
-    "languages": ["ita"],
-    "name": "3BMeteo",
-    "nanoid": "3BmEtEo3BmE",
-    "stream_urls": ["https://jmp2.uk/stvp-IT500008CB"],
-    "youtube_urls": []
-  },
   {
     "nanoid": "JVUe7nnKCNgESR",
     "name": "3Cat Cameres del temps",
@@ -26,11 +16,13 @@
   {
     "nanoid": "AQflHxNei4CCgO",
     "name": "AccuWeather NOW",
-    "stream_urls": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
-      "https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://amg00684-amg00684c1-vizio-us-7303.playouts.now.amagi.tv/playlist.m3u8",
+        "https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8"
+      ]
+    },
     "languages": [
       "eng"
     ],
@@ -38,13 +30,55 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "1kPn5WUN1FAQwp",
+    "name": "FOX 2 San Francisco CA (KTVU)",
+    "sources": {
+      "streams": [
+        "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kEgOUfSUjjJtof",
+    "name": "FOX 32 Chicago IL (WFLD)",
+    "sources": {
+      "streams": [
+        "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "cbCoXMuG4X0boF",
+    "name": "FOX 35 Orlando FL (WOFL)",
+    "sources": {
+      "streams": [
+        "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IP9BtoTfdM66NO",
     "name": "Fox Weather",
     "sources": {
       "streams": [
-        "https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8",
-        "https://247wlive.foxweather.com/stream/index.m3u8",
-        "https://aegis-cloudfront-1.tubi.video/d4d03a5e-dd3e-4b9a-8b11-b86c88d717fe/index.m3u8"
+        "https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8",
+        "https://amg01542-foxweatherllc-weather-vizious-exojt.amagi.tv/playlist/amg01542-foxweatherllc-weather-vizious/playlist.m3u8",
+        "https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/wt6SIE7BXS8"
@@ -87,19 +121,6 @@
   {
     "nanoid": "CkqK0vHvwZKLiX",
     "name": "Sky News Weather",
-    "stream_urls": [
-      "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CkqK0vHvwZKLiX",
-    "name": "Sky News Weather",
     "sources": {
       "streams": [
         "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
@@ -127,13 +148,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rsgBN1CiczuZvL",
-    "name": "WeatherNation",
+    "nanoid": "o94Wa6r2SObZ5m",
+    "name": "Weathernews",
     "sources": {
       "streams": [
-        "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
-        "https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8",
-        "https://stream.weathernationtv.com/WNTVStirr_eokxldieulowixkdimn/ND1/playlistSCTE35.m3u8"
+        "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8"
+      ]
+    },
+    "languages": [
+      "jpn"
+    ],
+    "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1e4u9CoSiGAicT",
+    "name": "WeatherSpy",
+    "sources": {
+      "streams": [
+        "https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8"
       ]
     },
     "languages": [

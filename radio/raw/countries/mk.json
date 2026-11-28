@@ -9,19 +9,9 @@
     },
     "languages": [
       "mkd"
-    ]
-  },
-  {
-    "nanoid": "zxZ7Dqs6lkkg4I",
-    "name": "Club Radio",
-    "sources": {
-      "streams": [
-        "https://radiomk-portal.com/listen/club_radio_macedonia/radio.mp3"
-      ]
-    },
-    "languages": [
-      "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "clwPgwr2yAwYzT",
@@ -33,30 +23,9 @@
     },
     "languages": [
       "mkd"
-    ]
-  },
-  {
-    "nanoid": "dudeyjFGw7VQZH",
-    "name": "Just Music Radio",
-    "stream_urls": [
-      "https://radiostream.neotel.mk/justmusicradio"
     ],
     "country": "mk",
-    "languages": [
-      "eng",
-      "mkd"
-    ]
-  },
-  {
-    "nanoid": "W7bCwkx7XKw8wv",
-    "name": "Kanal 103",
-    "stream_urls": [
-      "https://radiostream.neotel.mk/kanal103"
-    ],
-    "country": "mk",
-    "languages": [
-      "mkd"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dudeyjFGw7VQZH",
@@ -79,13 +48,29 @@
     "sources": {
       "streams": [
         "https://radiocnd.mms.mk/proxy/reactradio/stream",
-        "https://radiocnd.mms.mk/proxy/player/stream",
-        "https://radiocnd.mms.mk/proxy/offnet/stream"
+        "https://radiocnd.mms.mk/proxy/offnet/stream",
+        "https://radiocnd.mms.mk/proxy/player/stream"
       ]
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W7bCwkx7XKw8wv",
+    "name": "Kanal 103",
+    "sources": {
+      "streams": [
+        "https://radiostream.neotel.mk/kanal103"
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EsQYjAaFQOJ6Ob",
@@ -111,7 +96,23 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "13ehmFMWnz1TbY",
+    "name": "Radio Buba Mara",
+    "sources": {
+      "streams": [
+        "https://stream.bubamara.com.mk/live"
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fJ0rNTFGqgYqtp",
@@ -123,20 +124,24 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "O7VuTxRMroEHwz",
     "name": "Radio Fortuna",
     "sources": {
       "streams": [
-        "https://radiofortuna.ipradio.mk/;*.mp3%22",
-        "https://radiofortuna.ipradio.mk/;*.mp3"
+        "https://radiofortuna.ipradio.mk/;*.mp3",
+        "https://radiofortuna.ipradio.mk/;*.mp3%22"
       ]
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Hlfg18zOFXOg3K",
@@ -148,7 +153,9 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j2LwVWJPfIj4Ti",
@@ -160,19 +167,23 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
-    "nanoid": "ilzYBIW2Y7eBPr",
-    "name": "Sky Radio",
+    "nanoid": "lLnJah7uuCMZD3",
+    "name": "Sky Folk",
     "sources": {
       "streams": [
-        "https://s1.skyradio.com.mk/;*.mp3"
+        "https://eu.live.skyfolk.mk/live.m3u8"
       ]
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ilzYBIW2Y7eBPr",
@@ -198,7 +209,9 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VyIGgNZHFWqfDy",
@@ -210,18 +223,9 @@
     },
     "languages": [
       "mkd"
-    ]
-  },
-  {
-    "nanoid": "S0gRlTVLISIIEE",
-    "name": "Star Radio",
-    "stream_urls": [
-      "https://radiostar.pro/stream/starlive.php"
     ],
     "country": "mk",
-    "languages": [
-      "mkd"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "S0gRlTVLISIIEE",
@@ -247,51 +251,9 @@
     },
     "languages": [
       "mkd"
-    ]
-  },
-  {
-    "nanoid": "YcwwwLAZTJ1Fwb",
-    "name": "Star Radio Ex-YU Retro",
-    "stream_urls": [
-      "https://radiostar.pro/stream/exyuretro.php"
     ],
     "country": "mk",
-    "languages": [
-      "mkd"
-    ]
-  },
-  {
-    "nanoid": "ZEADPg8yVJs6u5",
-    "name": "Star Radio MK Narodna",
-    "stream_urls": [
-      "https://radiostar.pro/stream/mknarodna.php"
-    ],
-    "country": "mk",
-    "languages": [
-      "mkd"
-    ]
-  },
-  {
-    "nanoid": "mKdKRm0V1TXbws",
-    "name": "Star Radio Urban Folk",
-    "stream_urls": [
-      "https://radiostar.pro/stream/narodna.php"
-    ],
-    "country": "mk",
-    "languages": [
-      "mkd"
-    ]
-  },
-  {
-    "nanoid": "nlIxIzbs2XBXSa",
-    "name": "Star Radio World Hits",
-    "stream_urls": [
-      "https://radiostar.pro/stream/worldretro.php"
-    ],
-    "country": "mk",
-    "languages": [
-      "mkd"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YcwwwLAZTJ1Fwb",
@@ -373,7 +335,9 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "wTKPnafPAPcZBn",
@@ -385,6 +349,8 @@
     },
     "languages": [
       "mkd"
-    ]
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
   }
 ]

@@ -4,7 +4,7 @@
     "name": "1062 Mad Radio Live",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/rq3T2gY-oww"
+        "https://www.youtube-nocookie.com/embed/udCzorshUeM"
       ]
     },
     "languages": [
@@ -34,6 +34,34 @@
     "sources": {
       "streams": [
         "https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KbaV0qyfK90k60",
+    "name": "Aeolos TV",
+    "sources": {
+      "streams": [
+        "https://cdn.istoikona.com/aeolostv/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vy0AuCngWxJT2u",
+    "name": "Aigaio TV",
+    "sources": {
+      "streams": [
+        "https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -113,12 +141,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nur67kMzGvKND6",
-    "name": "Best TV",
-    "stream_urls": [
-      "https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "fUzoQspzSgVpqR",
+    "name": "Baraza TV Relaxing",
+    "sources": {
+      "streams": [
+        "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -168,11 +197,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gTRpcJwVgakhrn",
-    "name": "Diavata TV",
+    "nanoid": "cx45qZDgJuoYCN",
+    "name": "Channel 8",
     "sources": {
       "streams": [
-        "https://183.bozztv.com/giatv/giatv-diavatatvonline/diavatatvonline/playlist.m3u8"
+        "https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8"
       ]
     },
     "languages": [
@@ -182,12 +211,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "c5sRTm8qGDYdgm",
-    "name": "ecclesiaTV.gr",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/naqX3HlsPnk"
+    "nanoid": "0iu8NXGmAws9mO",
+    "name": "Corfu Channel",
+    "sources": {
+      "streams": [
+        "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
     ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "czhjHEIYdtj7dY",
+    "name": "Ecclesia TV",
+    "sources": {
+      "streams": [
+        "https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -223,12 +267,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rNwXK8U9QtgSSA",
-    "name": "Faros TV2",
-    "stream_urls": [
-      "https://s1.cystream.net/live/faros2/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "HQxmczuRTCLJHk",
+    "name": "Ellinikos FM",
+    "sources": {
+      "streams": [
+        "https://rtmp.win:3603/live/ellinikosfmlive.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -238,10 +283,25 @@
   {
     "nanoid": "W3ePyy3g6gIjfs",
     "name": "ENA Channel",
-    "stream_urls": [
-      "https://rtmp.win:3603/live/ellinikosfmlive.m3u8"
+    "sources": {
+      "streams": [
+        "https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
     ],
-    "youtube_urls": [],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cwC9NJaJZp5UMP",
+    "name": "Epiloges TV",
+    "sources": {
+      "streams": [
+        "https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -268,33 +328,6 @@
     "sources": {
       "streams": [
         "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4z3jjg4HjNupEG",
-    "name": "ERT2",
-    "stream_urls": [
-      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/index.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "99p8zNQRqAzy6r",
-    "name": "ERT3",
-    "sources": {
-      "streams": [
-        "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
       ]
     },
     "languages": [
@@ -334,22 +367,9 @@
   {
     "nanoid": "zfdgzXgQZmoAvu",
     "name": "Hellenic Parliament TV",
-    "stream_urls": [
-      "https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AURLtstTTkUIiV",
-    "name": "Hlektra TV",
     "sources": {
       "streams": [
-        "https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8"
+        "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
       ]
     },
     "languages": [
@@ -387,12 +407,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "syiSHu51AliWkD",
-    "name": "Lychnos TV",
-    "stream_urls": [
-      "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
+    "nanoid": "xWjSZw9S9xgZ2w",
+    "name": "Kos TV",
+    "sources": {
+      "streams": [
+        "https://eu1.streams.gr:8081/kostv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
     ],
-    "youtube_urls": [],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1vkifiAz0M09X4",
+    "name": "Kriti TV",
+    "sources": {
+      "streams": [
+        "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -444,11 +479,12 @@
   {
     "nanoid": "nOgaKVJqtjFRdy",
     "name": "Nea TV",
-    "stream_urls": [
-      "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8",
-      "https://live.neatv.gr:8888/hls/neatv.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://live.neatv.gr:8888/hls/neatv.m3u8",
+        "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -540,12 +576,14 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CMlxA1iloVyrYH",
+    "nanoid": "yPVwjKCneNspdH",
     "name": "Star Channel International",
-    "stream_urls": [
-      "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+        "https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -567,12 +605,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ExXGZtUJaG1vOi",
-    "name": "Telekriti",
-    "stream_urls": [
-      "https://neon.streams.gr:8081/telekriti/index.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "lH4dJFZ2RLNxKP",
+    "name": "Syros TV1",
+    "sources": {
+      "streams": [
+        "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ell"
     ],
@@ -594,11 +633,81 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "L7DGt24WcQkuGo",
+    "name": "Top Channel",
+    "sources": {
+      "streams": [
+        "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "m8BDyIFQ09DrYt",
+    "name": "TRT",
+    "sources": {
+      "streams": [
+        "https://av.hellasnet.tv/rst/trt/main_stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TGMLWTxBfujR39",
+    "name": "TV 100",
+    "sources": {
+      "streams": [
+        "https://gwebstream.net/hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Xstsz3HxvmyGSQ",
     "name": "TV Creta",
     "sources": {
       "streams": [
         "https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cu6RCMF1x7RHRd",
+    "name": "Vergina TV",
+    "sources": {
+      "streams": [
+        "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "at2mNido4XOnuc",
+    "name": "Zougla TV",
+    "sources": {
+      "streams": [
+        "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
       ]
     },
     "languages": [

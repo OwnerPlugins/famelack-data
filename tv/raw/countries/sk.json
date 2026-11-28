@@ -16,10 +16,11 @@
   {
     "nanoid": "zO4DDyplOGEqbh",
     "name": "Česko-Slovenská regionálna televízia",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/FkuqpEOo320"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/K3crrDFQVWk"
+      ]
+    },
     "languages": [
       "slk"
     ],
@@ -171,10 +172,12 @@
   {
     "nanoid": "NePDHatqqYOqTp",
     "name": "TV Central",
-    "stream_urls": [
-      "https://dash4.antik.sk/live/test_central/playlist.m3u8"
-    ],
-    "youtube_urls": [],
+    "sources": {
+      "streams": [
+        "https://arenasportslovakia.ddns.net/hls/cetv2.m3u8",
+        "https://dash4.antik.sk/live/test_central/playlist.m3u8"
+      ]
+    },
     "languages": [
       "slk"
     ],
@@ -240,10 +243,11 @@
   {
     "nanoid": "Hl4DNT44hH94dC",
     "name": "TV Nitra",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/WYsgqzF3bd8"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/MWB6RKBw0EA"
+      ]
+    },
     "languages": [
       "slk"
     ],
@@ -312,20 +316,6 @@
     "sources": {
       "streams": [
         "https://lb.streaming.sk/tvruzinov/stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "slk"
-    ],
-    "country": "sk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "b5XSCQKaTuYvtJ",
-    "name": "TV Vita",
-    "sources": {
-      "streams": [
-        "https://dash3.antik.sk/live/test_vita/playlist.m3u8"
       ]
     },
     "languages": [

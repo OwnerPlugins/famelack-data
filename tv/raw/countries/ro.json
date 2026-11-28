@@ -183,15 +183,44 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "oRcDPIbbTYiK2b",
-    "name": "Bollywood HD",
-    "stream_urls": [
-      "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
+    "nanoid": "wq27mSSdEnCXS6",
+    "name": "B1",
+    "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
     ],
-    "youtube_urls": [],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sfu9EhmwBmV8Ny",
+    "name": "Bihor TV",
+    "sources": {
+      "streams": [
+        "https://bihor-tv.ro/hls/bihortv.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TZNdjDVfVrlQUD",
+    "name": "Bollywood Classic Romania",
+    "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8"
+      ]
+    },
     "languages": [
       "hin",
-      "rus"
+      "ron"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -211,11 +240,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QwrXrJ43PZBFLz",
-    "name": "Cartoon Network România",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/5e31prxEol0"
+    "nanoid": "1DmoeocJqgePZb",
+    "name": "Cinemaraton Plus",
+    "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -407,6 +440,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "DS0ehq9kdFE5AD",
+    "name": "Formula 1 AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IMncHMrJjF21TQ",
+    "name": "Formula 2 AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "lhCxqE1AXbE8qH",
     "name": "HD365 TV",
     "sources": {
@@ -426,20 +487,6 @@
     "sources": {
       "streams": [
         "https://netstreaming.eu/hd1.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4ghiPmfhBHh5Ly",
-    "name": "IasiTV Life",
-    "sources": {
-      "streams": [
-        "https://tv.streambox.ro/hls/itv/index.m3u8"
       ]
     },
     "languages": [
@@ -519,6 +566,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "zPI0sdm1ojmTzf",
+    "name": "Info HD",
+    "sources": {
+      "streams": [
+        "https://netstreaming.eu/InfoHd.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dwPib6Di7weUvt",
     "name": "Informatia TV",
     "sources": {
@@ -564,23 +625,9 @@
   {
     "nanoid": "H8lAJKYghBWOpW",
     "name": "Kanal D",
-    "stream_urls": [
-      "https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8",
-      "https://stream1.kanald.ro/iphone/knd-live.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vGwUbhuNa4lldk",
-    "name": "Kapital TV",
     "sources": {
       "streams": [
-        "https://1a-1791.com/live/qt9k24wa/live-hls/41w5-c26y/chunklist_i1_DVR.m3u8"
+        "https://stream1.kanald.ro/iphone/knd-live.m3u8"
       ]
     },
     "languages": [
@@ -618,11 +665,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NodY8gBnmYHwO8",
-    "name": "Magic TV",
+    "nanoid": "kLXxG3ocDPl7MZ",
+    "name": "M9TV Romania",
     "sources": {
       "streams": [
-        "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
+        "https://netstreaming.eu/m9tv.m3u8"
       ]
     },
     "languages": [
@@ -632,12 +679,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dfvV9SkyUqJgjs",
-    "name": "MeteoTV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/lqMWeBc6_Kg"
-    ],
+    "nanoid": "NodY8gBnmYHwO8",
+    "name": "Magic TV",
+    "sources": {
+      "streams": [
+        "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
+      ]
+    },
     "languages": [
       "ron"
     ],
@@ -673,70 +721,43 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "wAAXdhWFrvqJmH",
-    "name": "Mooz Dance",
-    "stream_urls": [
-      "https://rtmp.digitalbroadcast.ro/moozdance/moozdance.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "HXUJ0Y6Fs5W3Ui",
-    "name": "Mooz Hits",
-    "stream_urls": [
-      "https://rtmp.digitalbroadcast.ro/moozhits/moozhits.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "YDDs1fELyb6Zbe",
-    "name": "Mooz Love",
+    "nanoid": "uFc4JRQCXBgXRD",
+    "name": "MISA TV Czech",
     "sources": {
       "streams": [
-        "https://tvextra-hls.b-cdn.net/moozlove/moozlove.m3u8"
+        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng",
-      "ron"
+      "ces"
     ],
     "country": "ro",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "M4hlHF27RchkXg",
-    "name": "Mooz Retro",
+    "nanoid": "yJ3aMpGOP5xWgf",
+    "name": "MISA TV English",
     "sources": {
       "streams": [
-        "https://tvextra-hls.b-cdn.net/moozretro/moozretro.m3u8"
+        "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
       ]
     },
     "languages": [
-      "eng",
-      "ron"
+      "eng"
     ],
     "country": "ro",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2U91fowazsObgI",
-    "name": "Mooz Ro!",
-    "stream_urls": [
-      "https://rtmp.digitalbroadcast.ro/moozro/moozro.m3u8"
-    ],
-    "youtube_urls": [],
+    "nanoid": "ebMqZekNSUI3t1",
+    "name": "MISA TV Hungarian",
+    "sources": {
+      "streams": [
+        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
+      ]
+    },
     "languages": [
-      "ron"
+      "hun"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -798,6 +819,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9xUJv2oeOBDuxS",
+    "name": "NBA AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Q3QVK9ztLV6QB3",
     "name": "NCN",
     "sources": {
@@ -807,6 +842,20 @@
     },
     "languages": [
       "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "19bVQttgqOEZ2W",
+    "name": "NHL AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -870,19 +919,6 @@
   {
     "nanoid": "R7k8oMS31tDfb7",
     "name": "PROFI 24 TV",
-    "stream_urls": [
-      "https://owncast-jjg42-u20330.vm.elestio.app/hls/0/stream.m3u8"
-    ],
-    "youtube_urls": [],
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4h6cMZ9oIjvfDv",
-    "name": "PROTV News",
     "sources": {
       "streams": [
         "https://live.ro24tv.ro/hls/stream.m3u8"
@@ -895,12 +931,183 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "o2mdLct3Etcuk8",
+    "name": "Qub TV",
+    "sources": {
+      "streams": [
+        "https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "V2O33fBcF0imvd",
+    "name": "Radio Fx Net",
+    "sources": {
+      "streams": [
+        "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mJwYIq4WQH48qf",
+    "name": "Radio Romania 3Net",
+    "sources": {
+      "streams": [
+        "https://media.3netmedia.ro/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BEYVH24fbdnqEV",
+    "name": "Radio Romania Antena Satelor 720p",
+    "sources": {
+      "streams": [
+        "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "okDHJ83ZlAyFOY",
+    "name": "Radio Romania Oltenia-Craiova",
+    "sources": {
+      "streams": [
+        "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lu21lJ2ydo0AAT",
+    "name": "Radio Romania Targu Mures",
+    "sources": {
+      "streams": [
+        "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pOHRct9Et3AyRM",
+    "name": "Rapsodia TV",
+    "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ANI4hASUhHAk6D",
     "name": "Rock TV",
-    "stream_urls": [
-      "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8"
+    "sources": {
+      "streams": [
+        "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
     ],
-    "youtube_urls": [],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BcuPHrC9bsxRXv",
+    "name": "Romania TV",
+    "sources": {
+      "streams": [
+        "https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bUaFKYa76wVfhc",
+    "name": "Sangeorz TV",
+    "sources": {
+      "streams": [
+        "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iX8TW3q2fi8FGK",
+    "name": "Sens TV",
+    "sources": {
+      "streams": [
+        "https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "trH7SqpEADmNbG",
+    "name": "Smart Radio",
+    "sources": {
+      "streams": [
+        "https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4apagZXEOsADeK",
+    "name": "SperantaTV",
+    "sources": {
+      "streams": [
+        "https://jstre.am/live/jsl:2gNjpghXRLE.m3u8"
+      ]
+    },
     "languages": [
       "ron"
     ],
@@ -950,6 +1157,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Njn8bJGKqOkI3F",
+    "name": "Tele7music",
+    "sources": {
+      "streams": [
+        "https://live.tele7music.ro/hls/stream/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hIj4Fm6gOaC8Wj",
     "name": "TeleMoldova +",
     "sources": {
@@ -983,6 +1204,20 @@
     "sources": {
       "streams": [
         "https://stream.tequilamusic.net/hls/tequila_tv.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u0hkmFoeexuAOa",
+    "name": "Timeless Dizi Channel",
+    "sources": {
+      "streams": [
+        "https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8"
       ]
     },
     "languages": [
@@ -1035,11 +1270,15 @@
   },
   {
     "nanoid": "zOxDRevVPSzLb6",
-    "name": "TRINITAS TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/-yivulGb_HQ"
-    ],
+    "name": "Trinitas TV",
+    "sources": {
+      "streams": [
+        "https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/W3OEty_o2AU"
+      ]
+    },
     "languages": [
       "ron"
     ],
@@ -1049,19 +1288,9 @@
   {
     "nanoid": "8x10WRiweiEa7q",
     "name": "Tu Decizi",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/TSwwbKvn1bE"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8x10WRiweiEa7q",
-    "name": "Tu Decizi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XNbwnDZ0e94"
+        "https://www.youtube-nocookie.com/embed/tAua-y7HwmQ"
       ]
     },
     "languages": [
@@ -1090,6 +1319,20 @@
     "sources": {
       "streams": [
         "https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DKhhhSET195MGM",
+    "name": "TV1",
+    "sources": {
+      "streams": [
+        "https://netstreaming.eu/tv1.m3u8"
       ]
     },
     "languages": [
@@ -1229,7 +1472,8 @@
     "name": "TVR International",
     "sources": {
       "streams": [
-        "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8"
+        "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1281,40 +1525,27 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lCGm4msWtl1OQW",
-    "name": "UTV",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/714.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wmwjQ27aToc3v2",
-    "name": "Voyo Sport 1",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "wEoUUNJpcYsZs6",
     "name": "Z-TV",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/tG8iGmlmEWg"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/35UbhLWpyZ0"
+      ]
+    },
+    "languages": [
+      "ron"
     ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mWfFlD5CEk8pJo",
+    "name": "Zece TV",
+    "sources": {
+      "streams": [
+        "https://zecetv.ilink.ro:8088/hls/live.m3u8"
+      ]
+    },
     "languages": [
       "ron"
     ],

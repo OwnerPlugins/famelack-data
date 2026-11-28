@@ -14,12 +14,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "R3nEpkv51x8AF7",
+    "name": "Al Ghad TV",
+    "sources": {
+      "streams": [
+        "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "eg",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WErO3slydR02br",
     "name": "Alghad TV: قناة الغد",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/kOYNCXiG4IM"
-    ],
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/e72W2O8nFk8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -29,10 +44,25 @@
   {
     "nanoid": "aAl4vb2m3u5Edc",
     "name": "AlKahera WalNas 2",
-    "stream_urls": [],
-    "youtube_urls": [
-      "https://www.youtube-nocookie.com/embed/JH232wZusks"
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/ENOR_-SUZkA"
+      ]
+    },
+    "languages": [
+      "ara"
     ],
+    "country": "eg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PKOl6YLNA3xe6A",
+    "name": "ATVSat",
+    "sources": {
+      "streams": [
+        "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
+      ]
+    },
     "languages": [
       "ara"
     ],
@@ -72,7 +102,7 @@
     "name": "eXtra news",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Oudk5dTmIS4"
+        "https://www.youtube-nocookie.com/embed/MVe2G9vL84w"
       ]
     },
     "languages": [
@@ -115,6 +145,20 @@
     "sources": {
       "streams": [
         "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "eg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PF2rCdojbPLZSt",
+    "name": "MBC Masr",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8"
       ]
     },
     "languages": [

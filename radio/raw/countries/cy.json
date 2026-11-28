@@ -9,7 +9,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZBWTNkml2vuac1",
@@ -21,18 +23,9 @@
     },
     "languages": [
       "ell"
-    ]
-  },
-  {
-    "nanoid": "LZxy4HFg3IXx28",
-    "name": "BFBS Cyprus",
-    "stream_urls": [
-      "https://edge-audio-01-gos2.sharp-stream.com/ssvcbfbs8.aac"
     ],
     "country": "cy",
-    "languages": [
-      "eng"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YkExtWTOXLZYFq",
@@ -44,7 +37,9 @@
     },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yJVYCfhATGXjE8",
@@ -56,7 +51,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Z6dH3Ii9BCeu8z",
@@ -82,7 +79,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y4aesWVrAebHnL",
@@ -94,7 +93,23 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a9AoArSIfHYK9o",
+    "name": "Diyalog Radyo",
+    "sources": {
+      "streams": [
+        "https://yayin1.canlitv.fun/radyo/diyalogradyo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "c5UlD8X1KSW8tb",
@@ -106,7 +121,9 @@
     },
     "languages": [
       "tur"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "GFPsclY3DNkuii",
@@ -118,7 +135,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4MrMOtoHeBUPEZ",
@@ -130,19 +149,25 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EuVOi7vUHtPVHe",
     "name": "Mix FM",
-    "stream_urls": [
-      "https://link.radiojar.com/c27wx6pdh8vtv"
-    ],
-    "country": "cy",
+    "sources": {
+      "streams": [
+        "https://link.radiojar.com/c27wx6pdh8vtv",
+        "https://strm.mixlive.eu/mixfm/index.m3u8"
+      ]
+    },
     "languages": [
       "ell",
       "eng"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SqtZTNsPUYmqHK",
@@ -154,7 +179,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vS30GuPruLmrcS",
@@ -166,7 +193,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Qs1PCOw8usqRn8",
@@ -178,7 +207,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vcwL09lxrxNLSR",
@@ -190,7 +221,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hLEddtzEYrjmRg",
@@ -202,7 +235,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VJogPAnch4I58C",
@@ -214,7 +249,65 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XpPhYL4xAEDWYw",
+    "name": "RIK Classic",
+    "sources": {
+      "streams": [
+        "https://r1.cloudskep.com/cybcr/cybc4/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "utCvSyAu6kP7BR",
+    "name": "RIK Deftero",
+    "sources": {
+      "streams": [
+        "https://r1.cloudskep.com/cybcr/cybc2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DxWHAfpqBRF7U5",
+    "name": "RIK Proto",
+    "sources": {
+      "streams": [
+        "https://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PjbmlwlRjiYAa7",
+    "name": "RIK Sat",
+    "sources": {
+      "streams": [
+        "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ABYENI1nUr9Qq4",
@@ -226,7 +319,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xakAuGtYpluONS",
@@ -238,7 +333,9 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9OOatjfNsRGZpV",
@@ -250,18 +347,23 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VMaKp1zVpRDx4w",
     "name": "Russkoe Radio Cyprus",
-    "stream_urls": [
-      "https://stream.veblot.net/proxy/russianradio/stream/"
-    ],
-    "country": "cy",
+    "sources": {
+      "streams": [
+        "https://stream.veblot.net/proxy/russianradio/stream"
+      ]
+    },
     "languages": [
       "rus"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "D2Ps0j2q4bKFYT",
@@ -273,19 +375,24 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "0MEl1OkpJ7UIVH",
     "name": "Super Sport FM",
-    "stream_urls": [
-      "https://sportfm-cyprus.live24.gr/sportfm-cyprus",
-      "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio"
-    ],
-    "country": "cy",
+    "sources": {
+      "streams": [
+        "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio",
+        "https://sportfm-cyprus.live24.gr/sportfm-cyprus"
+      ]
+    },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9Em7nmdvz0Rodl",
@@ -297,7 +404,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "s5gU0ddqLclRl8",
@@ -309,6 +418,22 @@
     },
     "languages": [
       "ell"
-    ]
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CFtxtxCnGf6WZL",
+    "name": "Zucca Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zuccaradio.com/stream"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
   }
 ]

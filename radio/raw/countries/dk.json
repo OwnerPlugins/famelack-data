@@ -9,7 +9,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EsPdpSEWZCjfHy",
@@ -21,7 +23,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6pj1gf30YoxhCM",
@@ -33,7 +37,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "XtJRQHuOO4SkjO",
@@ -45,19 +51,24 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "unAjjDeMj3p6aP",
     "name": "Classic FM",
-    "stream_urls": [
-      "https://webradio.classicfm.dk/classichorsens",
-      "https://netradio.classicfm.dk/cla8d"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://netradio.classicfm.dk/cla8d",
+        "https://webradio.classicfm.dk/classichorsens"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pG2ZBDY9pyA34s",
@@ -69,7 +80,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7nCUH4oHoHfghk",
@@ -81,7 +94,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "aPG3oOKsLPcQEE",
@@ -93,7 +108,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fErrF9xsxvmDqz",
@@ -105,7 +122,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "pAC3G73bR4vz9z",
@@ -117,7 +136,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "j9NT5Qr3CJpWlQ",
@@ -129,20 +150,24 @@
     },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RWXkBX2Ma2DiRh",
     "name": "DR Nyheder",
     "sources": {
       "streams": [
-        "https://live-icy.gss.dr.dk/A/A02H.mp3",
-        "https://live-icy.gslb01.dr.dk/A/A02L.mp3"
+        "https://live-icy.gslb01.dr.dk/A/A02L.mp3",
+        "https://live-icy.gss.dr.dk/A/A02H.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "P5vwRFH8zkpXFf",
@@ -154,21 +179,25 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "x3A6FWlnd802mT",
     "name": "DR P2",
     "sources": {
       "streams": [
+        "https://live-icy.gss.dr.dk/A/A04H.mp3",
         "https://live-icy.dr.dk/A/A04L.mp3",
-        "https://live-icy.gslb01.dr.dk/A/A04H.mp3",
         "https://live-icy.dr.dk/A/A27L.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "LqCdSPetys5n74",
@@ -180,7 +209,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2IPEYmBJKvx3Ks",
@@ -194,7 +225,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vpSzgm3M9ipYtr",
@@ -207,7 +240,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZvzdlSNHnfuhVO",
@@ -219,21 +254,25 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "bcfWLGANQwWcLE",
     "name": "DR P4 København",
     "sources": {
       "streams": [
+        "https://live-icy.dr.dk/A/A08H.mp3",
         "https://live-icy.gslb01.dr.dk/A/A08H.mp3",
-        "https://live-icy.gss.dr.dk/A/A08H.mp3",
-        "https://live-icy.dr.dk/A/A08H.mp3"
+        "https://live-icy.gss.dr.dk/A/A08H.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H1EsdIzcv3sG0x",
@@ -246,7 +285,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "NnTVYFytnSxycq",
@@ -286,7 +327,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6ICzYVoDHZKhr0",
@@ -299,7 +342,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Zrdo0JnpkepHR9",
@@ -311,18 +356,9 @@
     },
     "languages": [
       "dan"
-    ]
-  },
-  {
-    "nanoid": "UbU4mcRQoQik1G",
-    "name": "DR P4 Østjylland",
-    "stream_urls": [
-      "https://live-icy.gslb01.dr.dk/A/A14H.mp3"
     ],
     "country": "dk",
-    "languages": [
-      "dan"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "xSzMcoR7MZE1c7",
@@ -348,7 +384,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "6kXqThCcGJMy2Q",
@@ -397,27 +435,31 @@
     "name": "DR P6 Beat",
     "sources": {
       "streams": [
-        "https://live-icy.dr.dk/A/A29H.mp3",
         "https://live-icy.gslb01.dr.dk/A/A29H.mp3",
+        "https://live-icy.dr.dk/A/A29H.mp3",
         "https://live-icy.gss.dr.dk/A/A29H.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "I7dSwN4weWnUwF",
     "name": "DR P8 Jazz",
-    "stream_urls": [
-      "https://live-icy.gslb01.dr.dk/A/A22H.mp3",
-      "https://live-icy.gss.dr.dk/A/A22H.mp3",
-      "https://drliveradio1.akamaized.net/hls/live/2097651/p8jazz/playlist-96000.m3u8"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://live-icy.gslb01.dr.dk/A/A22H.mp3",
+        "https://live-icy.gss.dr.dk/A/A22H.mp3"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SpMwDA0nf9pW3M",
@@ -429,18 +471,9 @@
     },
     "languages": [
       "dan"
-    ]
-  },
-  {
-    "nanoid": "q8lRLlw31XAUmE",
-    "name": "Femern FM",
-    "stream_urls": [
-      "https://cast1.asurahosting.com/proxy/femernfm/stream"
     ],
     "country": "dk",
-    "languages": [
-      "dan"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vBzkGpKLePOQID",
@@ -452,7 +485,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RgmwOAQ3taNYEc",
@@ -464,7 +499,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ThwGsEDPv64T5n",
@@ -476,7 +513,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ns7QtZFtoJkWud",
@@ -488,45 +527,69 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "E3wGa5jvln1ryJ",
     "name": "Limfjord Slager",
-    "stream_urls": [
-      "https://media.limfjordnetradio.dk/plusslager128",
-      "https://media.limfjordnetradio.dk/plusslageraac"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://media.limfjordnetradio.dk/plusslageraac",
+        "https://media.limfjordnetradio.dk/plusslager128"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "i5xcD8zsQKk4Uf",
     "name": "myROCK",
     "sources": {
       "streams": [
-        "https://live-bauerdk.sharp-stream.com/myrock.mp3",
-        "https://live-bauerdk.sharp-stream.com/myrock_dk_mp3"
+        "https://live-bauerdk.sharp-stream.com/myrock_dk_mp3",
+        "https://live-bauerdk.sharp-stream.com/myrock.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0LH1iPBpmMHJiN",
+    "name": "Nordic Lodge Copenhagen",
+    "sources": {
+      "streams": [
+        "https://radio.streemlion.com:1160/stream"
+      ]
+    },
+    "languages": [
+      "dan",
+      "eng"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tt1qwaCFwGO03J",
     "name": "NOVA",
     "sources": {
       "streams": [
-        "https://live-bauerdk.sharp-stream.com/nova128.mp3",
-        "https://live-bauerdk.sharp-stream.com/nova_dk_mp3"
+        "https://live-bauerdk.sharp-stream.com/nova_dk_mp3",
+        "https://live-bauerdk.sharp-stream.com/nova128.mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OBpcHnea87hcME",
@@ -538,19 +601,38 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "10w3E8oAqQERgS",
+    "name": "ØstFM",
+    "sources": {
+      "streams": [
+        "https://stream.probroadcast.dk/oestfmmp3"
+      ]
+    },
+    "languages": [
+      "dan"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OOdS39SObxFDYS",
     "name": "PartyFM",
-    "stream_urls": [
-      "https://stream1.partyfm.dk/Party320",
-      "https://stream.partyfm.dk/Party320/"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://stream1.partyfm.dk/Party320",
+        "https://stream.partyfm.dk/Party320"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7pKzYNT8bDAsRq",
@@ -562,7 +644,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Y0cb1GPSim2XBe",
@@ -574,7 +658,23 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Nsi7IHbeu3WOln",
+    "name": "Radio 40plus",
+    "sources": {
+      "streams": [
+        "https://stream.radiosolutions.dk/radio40plus"
+      ]
+    },
+    "languages": [
+      "dan"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dsHxlYUubQoSVn",
@@ -587,18 +687,9 @@
     },
     "languages": [
       "dan"
-    ]
-  },
-  {
-    "nanoid": "Nsi7IHbeu3WOln",
-    "name": "Radio 40plus",
-    "stream_urls": [
-      "https://stream.radiosolutions.dk/radio40plus"
     ],
     "country": "dk",
-    "languages": [
-      "dan"
-    ]
+    "isGeoBlocked": false
   },
   {
     "nanoid": "RGP0slsmCqv6FH",
@@ -610,7 +701,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "YhZcZhUOLT5id2",
@@ -622,7 +715,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "EAsdpswPTHkdNo",
@@ -634,7 +729,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "mWFZNKAwfyf81c",
@@ -646,7 +743,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Clex8PVqKHcN28",
@@ -658,7 +757,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "2ay49fL3ZdMLC7",
@@ -670,7 +771,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Wccs1LcGRWRIUC",
@@ -682,7 +785,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "kcwIimf1IdaZ8W",
@@ -694,7 +799,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "nwPoSwyHd2pp0C",
@@ -706,7 +813,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vFRl0vwTckcH2D",
@@ -718,7 +827,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9341SgMYqz5uvQ",
@@ -730,7 +841,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "dynU7nIJzMdLNb",
@@ -742,7 +855,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Gd9aEFjZ8MKVNd",
@@ -754,7 +869,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "G0Pp9qzYbZ38nA",
@@ -766,7 +883,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "uuGxUUMojajmUz",
@@ -778,7 +897,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "DecvKiTtBGTtSV",
@@ -790,7 +911,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "MO1Z0cKCCSBdOy",
@@ -802,19 +925,24 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "hd55XnaGq9pLEy",
     "name": "Radio Limfjord",
-    "stream_urls": [
-      "https://media.limfjordnetradio.dk/limfjord128",
-      "https://media.limfjordnetradio.dk/limfjordaac"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://media.limfjordnetradio.dk/limfjordaac",
+        "https://media.limfjordnetradio.dk/limfjord128"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8eC7T3Ex8m4Csn",
@@ -826,7 +954,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "fJHkYE3arOZIps",
@@ -839,7 +969,9 @@
     "languages": [
       "dan",
       "eng"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "C9wmeJqdMVRsC0",
@@ -851,7 +983,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KURhlzkjFi1A2R",
@@ -863,20 +997,24 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "1bVRQADhfuCH1o",
     "name": "Radio Soft",
     "sources": {
       "streams": [
-        "https://live-bauerdk.sharp-stream.com/radiosoft_dk_tunein_mp3",
-        "https://edge-bauerdk-03-gos2.sharp-stream.com/radiosoft_dk_mp3"
+        "https://edge-bauerdk-03-gos2.sharp-stream.com/radiosoft_dk_mp3",
+        "https://live-bauerdk.sharp-stream.com/radiosoft_dk_tunein_mp3"
       ]
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "iHq36OHCP40lWv",
@@ -888,20 +1026,9 @@
     },
     "languages": [
       "dan"
-    ]
-  },
-  {
-    "nanoid": "dUL1WWTz6d6nHB",
-    "name": "Radio Stinesen",
-    "sources": {
-      "streams": [
-        "https://st1.stinesen.dk/StineM320"
-      ]
-    },
-    "languages": [
-      "dan",
-      "eng"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "saY0uDKFLpPwLf",
@@ -913,7 +1040,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "HjP9TVI0GxVWg6",
@@ -925,7 +1054,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "09blZz0C64sBTZ",
@@ -938,7 +1069,9 @@
     "languages": [
       "dan",
       "eng"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "VIkz21CiRan7Dz",
@@ -950,7 +1083,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "TuRV1aAlO7datK",
@@ -963,7 +1098,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "4tpmuAjPXEKzzr",
@@ -975,7 +1112,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KGLtvIpqf5hNtP",
@@ -987,7 +1126,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "H48A3rsgP4BAQs",
@@ -999,19 +1140,24 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "Eh9S3J9WCIpLsu",
     "name": "Skala FM",
-    "stream_urls": [
-      "https://webradio.skala.fm/kolding",
-      "https://netradio.skala.fm/ska8d"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://netradio.skala.fm/ska8d",
+        "https://webradio.skala.fm/kolding"
+      ]
+    },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "KkQ4KxsEOY9YPl",
@@ -1024,19 +1170,24 @@
     "languages": [
       "dan",
       "eng"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "AK2ruqpuSmKsSW",
     "name": "TechnoBase.FM",
-    "stream_urls": [
-      "https://listen.technobase.fm/tunein-aacplus-pls",
-      "https://listen.technobase.fm/tunein-mp3-pls"
-    ],
-    "country": "dk",
+    "sources": {
+      "streams": [
+        "https://listen.technobase.fm/tunein-mp3-pls",
+        "https://listen.technobase.fm/tunein-aacplus-pls"
+      ]
+    },
     "languages": [
       "deu"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "7GubNJ2ZY21xnP",
@@ -1049,7 +1200,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JsW8A3e32C9FZc",
@@ -1061,7 +1214,9 @@
     },
     "languages": [
       "eng"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tSiqOZUJOpcXcH",
@@ -1102,7 +1257,9 @@
     },
     "languages": [
       "dan"
-    ]
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qMgo697x8OT0gl",
@@ -1114,17 +1271,8 @@
     },
     "languages": [
       "eng"
-    ]
-  },
-  {
-    "nanoid": "10w3E8oAqQERgS",
-    "name": "ØstFM",
-    "stream_urls": [
-      "https://stream.probroadcast.dk/oestfmmp3"
     ],
     "country": "dk",
-    "languages": [
-      "dan"
-    ]
+    "isGeoBlocked": false
   }
 ]
