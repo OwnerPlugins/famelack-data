@@ -6,12 +6,14 @@ The dataset is kept up to date automatically with the upstream repository. All o
 
 ## How this fork handles customizations
 
-To avoid conflicts during automatic syncs, **personal changes are never applied directly to upstream files**. Instead, they are stored in override files next to the file they modify, named `<name>.local.json`, for example:
+To avoid conflicts during automatic syncs, **personal changes are never applied directly to upstream files**. Instead, they are stored in the `overrides/` folder, which mirrors the data layout (`overrides/<media>/<countries|categories>/<name>.json`), for example:
 
-- `tv/raw/countries/it.local.json`
-- `radio/raw/countries/it.local.json` (also `de`, `fr`, `uk`)
-- `webcams/raw/countries/it.local.json`
-- `tv/raw/categories/music.local.json`, `tv/raw/categories/sports.local.json`
+- `overrides/tv/countries/it.json`
+- `overrides/radio/countries/it.json` (also `de`, `fr`, `uk`)
+- `overrides/webcams/countries/it.json`
+- `overrides/tv/categories/music.json`, `overrides/tv/categories/sports.json`
+
+Overrides live outside `raw/` on purpose: TVGarden lists every `.json` in `<media>/raw/categories/` as a category.
 
 ### Folder layout
 
@@ -27,7 +29,7 @@ Since 10 Nov 2026 upstream publishes only `<media>/countries/`, `<media>/categor
 On every sync run (`scripts/sync-upstream.js`):
 
 1. The upstream data is copied as-is into the new layout and mirrored into `raw/`.
-2. Every `*.local.json` override is merged into the matching file in both layouts:
+2. Every override in `overrides/` is merged into the matching file in both layouts:
    - Channels present **only in upstream** → kept as-is.
    - Channels present **only in the override** → added (new channels).
    - Channels present in **both** → the override wins (modified channels).
@@ -35,7 +37,7 @@ On every sync run (`scripts/sync-upstream.js`):
 
 ### Adding a new channel
 
-Add an entry to `tv/raw/countries/it.local.json`:
+Add an entry to `overrides/tv/countries/it.json`:
 
 ```json
 [
@@ -52,7 +54,7 @@ Add an entry to `tv/raw/countries/it.local.json`:
 ]
 ```
 Modifying an existing channel
-Add an entry to it.local.json with the same nanoid as the upstream channel you want to override. At the next sync, your version will replace the upstream one in it.json.
+Add an entry to `overrides/tv/countries/it.json` with the same nanoid as the upstream channel you want to override. At the next sync, your version will replace the upstream one in it.json.
 
 Notes
 Do not edit it.json directly — it is overwritten on every sync.

@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tv/raw/countries/it.local.json it.custom.report.txt
+          git add overrides/tv/countries/it.json it.custom.report.txt
           git diff --staged --quiet || git commit -m "chore: diff completo local vs upstream"
           git pull --rebase origin main
           git push origin main

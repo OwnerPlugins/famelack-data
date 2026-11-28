@@ -7,8 +7,10 @@
 // Questo script:
 //   1. copia la nuova struttura dell'upstream così com'è (tv/, radio/, webcams/);
 //   2. la rispecchia anche in <media>/raw/... per compatibilità con il plugin;
-//   3. applica ogni override <media>/raw/<sub>/<nome>.local.json sia a
+//   3. applica ogni override overrides/<media>/<sub>/<nome>.json sia a
 //      <media>/raw/<sub>/<nome>.json sia a <media>/<sub>/<nome>.json
+//      (gli override stanno fuori da raw/ perché TVGarden elenca come categoria
+//      ogni .json presente in <media>/raw/categories)
 //      (a parità di nanoid vince la voce locale, le voci solo locali vengono aggiunte);
 //   4. aggiorna channelCount in countries_metadata.json per i paesi con override.
 //
@@ -69,11 +71,12 @@ for (const media of MEDIA) {
   }
 
   // 3) Override locali
-  const overrides = walk(path.join(media, 'raw')).filter(f => f.endsWith('.local.json'));
+  const ovDir = path.join('overrides', media);
+  const overrides = walk(ovDir).filter(f => f.endsWith('.json'));
   const countsChanged = {};
   for (const ov of overrides) {
     const local = readJson(ov);
-    const relRaw = path.relative(path.join(media, 'raw'), ov).replace(/\.local\.json$/, '.json');
+    const relRaw = path.relative(ovDir, ov);
     for (const target of [path.join(media, 'raw', relRaw), path.join(media, relRaw)]) {
       const base = fs.existsSync(target) ? readJson(target) : [];
       const localById = new Map(local.map(c => [c.nanoid, c]));
