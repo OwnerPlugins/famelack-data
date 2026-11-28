@@ -6,20 +6,32 @@ The dataset is kept up to date automatically with the upstream repository. All o
 
 ## How this fork handles customizations
 
-To avoid conflicts during automatic syncs, **personal changes are never applied directly to `it.json`** (or to any other upstream file). Instead, they are stored in a dedicated override file:
-tv/raw/countries/it.local.json
+To avoid conflicts during automatic syncs, **personal changes are never applied directly to upstream files**. Instead, they are stored in override files next to the file they modify, named `<name>.local.json`, for example:
+
+- `tv/raw/countries/it.local.json`
+- `radio/raw/countries/it.local.json` (also `de`, `fr`, `uk`)
+- `webcams/raw/countries/it.local.json`
+- `tv/raw/categories/music.local.json`, `tv/raw/categories/sports.local.json`
+
+### Folder layout
+
+Since 10 Nov 2026 upstream publishes only `<media>/countries/`, `<media>/categories/` and `<media>/*_metadata.json` (the old `raw/` and `compressed/` folders were removed). This fork keeps **both**:
+
+- `<media>/countries/…`, `<media>/categories/…` — the new upstream layout
+- `<media>/raw/countries/…`, `<media>/raw/categories/…` — a compatible copy for clients still using the old paths
+
+`compressed/` is no longer updated.
 
 ### How it works
 
-On every sync run:
+On every sync run (`scripts/sync-upstream.js`):
 
-1. `tv/raw/countries/it.json` is fetched fresh from upstream.
-2. The override file `tv/raw/countries/it.local.json` is read.
-3. A merge is performed:
+1. The upstream data is copied as-is into the new layout and mirrored into `raw/`.
+2. Every `*.local.json` override is merged into the matching file in both layouts:
    - Channels present **only in upstream** → kept as-is.
-   - Channels present **only in `it.local.json`** → added to the output (new channels).
-   - Channels present in **both** → the version from `it.local.json` wins (modified channels).
-4. The merged result is written back to `tv/raw/countries/it.json`.
+   - Channels present **only in the override** → added (new channels).
+   - Channels present in **both** → the override wins (modified channels).
+3. `channelCount` in `countries_metadata.json` is updated for countries with overrides.
 
 ### Adding a new channel
 
