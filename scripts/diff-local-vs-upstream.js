@@ -1,7 +1,7 @@
 const fs = require('fs');
 const { execSync } = require('child_process');
 
-const upstreamUrl = 'https://raw.githubusercontent.com/famelack/famelack-data/main/tv/raw/countries/it.json';
+const upstreamUrl = 'https://raw.githubusercontent.com/famelack/famelack-data/main/tv/countries/it.json';
 
 const upstream = JSON.parse(execSync(`curl -fsSL ${upstreamUrl}`).toString());
 const mine     = JSON.parse(fs.readFileSync('tv/raw/countries/it.local.json', 'utf8'));

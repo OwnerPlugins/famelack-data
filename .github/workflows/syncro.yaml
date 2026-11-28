@@ -31,17 +31,15 @@ jobs:
       - name: Aggiungi remote upstream
         run: |
           git remote add upstream https://github.com/famelack/famelack-data.git || true
-          git fetch upstream main
+          git fetch --depth 1 upstream main
 
-      - name: Merge upstream mantenendo i miei file
-        run: |
-          git merge upstream/main --no-edit -X ours || true
-
-      - name: Merge it.json (upstream fresco + it.local.json)
-        run: node scripts/merge-country.js it
+      # L'upstream ha cambiato struttura (raw/ e compressed/ eliminate il 10/11/2026):
+      # niente piu' git merge, i dati vengono copiati e gli override *.local.json riapplicati.
+      - name: Sync dati upstream + override locali
+        run: node scripts/sync-upstream.js
 
       - name: Commit & push
         run: |
           git add -A
-          git diff --staged --quiet || git commit -m "chore: sync upstream + aggiornamento it.json"
+          git diff --staged --quiet || git commit -m "chore: sync upstream + override locali"
           git push origin main
