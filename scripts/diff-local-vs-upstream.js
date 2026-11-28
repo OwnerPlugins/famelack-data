@@ -4,7 +4,7 @@ const { execSync } = require('child_process');
 const upstreamUrl = 'https://raw.githubusercontent.com/famelack/famelack-data/main/tv/countries/it.json';
 
 const upstream = JSON.parse(execSync(`curl -fsSL ${upstreamUrl}`).toString());
-const mine     = JSON.parse(fs.readFileSync('tv/raw/countries/it.local.json', 'utf8'));
+const mine     = JSON.parse(fs.readFileSync('overrides/tv/countries/it.json', 'utf8'));
 
 const upstreamById = new Map(upstream.map(c => [c.nanoid, c]));
 
@@ -63,7 +63,7 @@ if (custom.length === 0) {
   console.log('>>> Se sei sicuro di non avere override, puoi svuotarlo manualmente con [].');
 } else {
   fs.writeFileSync(
-    'tv/raw/countries/it.local.json',
+    'overrides/tv/countries/it.json',
     JSON.stringify(custom, null, 2) + '\n'
   );
   console.log(`\n>>> it.local.json ridotto a ${custom.length} canali.`);

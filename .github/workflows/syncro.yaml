@@ -34,7 +34,7 @@ jobs:
           git fetch --depth 1 upstream main
 
       # L'upstream ha cambiato struttura (raw/ e compressed/ eliminate il 10/11/2026):
-      # niente piu' git merge, i dati vengono copiati e gli override *.local.json riapplicati.
+      # niente piu' git merge, i dati vengono copiati e gli override in overrides/ riapplicati.
       - name: Sync dati upstream + override locali
         run: node scripts/sync-upstream.js
 
