@@ -31,7 +31,7 @@ jobs:
       - name: Aggiungi remote upstream
         run: |
           git remote add upstream https://github.com/famelack/famelack-data.git || true
-          git fetch --depth 1 upstream main
+          git fetch upstream main
 
       # L'upstream ha cambiato struttura (raw/ e compressed/ eliminate il 10/11/2026):
       # niente piu' git merge, i dati vengono copiati e gli override in overrides/ riapplicati.
@@ -42,4 +42,7 @@ jobs:
         run: |
           git add -A
           git diff --staged --quiet || git commit -m "chore: sync upstream + override locali"
+          # Segna i commit upstream come acquisiti senza toccare i file (-s ours):
+          # i dati sono gia' stati copiati sopra, cosi' GitHub non mostra piu' "N commits behind".
+          git merge -s ours --no-edit -m "chore: allinea storia con upstream (dati gia' sincronizzati)" upstream/main
           git push origin main
