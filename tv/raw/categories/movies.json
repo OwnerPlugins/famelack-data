@@ -156,6 +156,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2dDtYKwPPHApXm",
+    "name": "AlternaTV",
+    "sources": {
+      "streams": [
+        "https://tv.alterna.ar/web/live.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GyD5jgzfEEiUYG",
     "name": "Asia Flix TV",
     "sources": {
@@ -271,18 +285,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RkE4eVl7ofwaod",
-    "name": "Bollywood HD Russia",
+    "nanoid": "enzlbWUJPkIQyG",
+    "name": "Bom Cine",
     "sources": {
       "streams": [
-        "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
+        "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
       ]
     },
     "languages": [
-      "hin",
-      "rus"
+      "spa"
     ],
-    "country": "ru",
+    "country": "es",
     "isGeoBlocked": false
   },
   {
@@ -362,8 +375,7 @@
     "name": "Cine Friki",
     "sources": {
       "streams": [
-        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
-        "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8"
+        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
       ]
     },
     "languages": [
@@ -427,48 +439,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XOcStQc2ybV7B5",
-    "name": "Cine+",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR"
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0MmC6OrcELni3T",
-    "name": "Cine+ Hit",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw=="
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rM6bcXK61HFKzi",
-    "name": "Cine+ Legend",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ=="
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
     "isGeoBlocked": false
   },
   {
@@ -542,11 +512,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gUswhqxHZdKrP1",
-    "name": "City Eden KinoAction",
+    "nanoid": "FQwfx6NTcjE41o",
+    "name": "City Eden KinoDrama",
     "sources": {
       "streams": [
-        "https://cityeden.catcast.tv/content/41333/index.m3u8"
+        "https://cityeden.catcast.tv/content/45269/index.m3u8"
       ]
     },
     "languages": [
@@ -556,11 +526,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FQwfx6NTcjE41o",
-    "name": "City Eden KinoDrama",
+    "nanoid": "N0XF0zTYtjf6Vc",
+    "name": "City Eden KinoKomediya",
     "sources": {
       "streams": [
-        "https://cityeden.catcast.tv/content/45269/index.m3u8"
+        "https://cityeden.catcast.tv/content/41331/index.m3u8"
       ]
     },
     "languages": [
@@ -602,7 +572,6 @@
     "name": "Cosmos Tv",
     "sources": {
       "streams": [
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
@@ -617,9 +586,8 @@
     "name": "Dom kino",
     "sources": {
       "streams": [
-        "https://streaming.thestream.cyou/live/44.m3u8",
-        "https://s7.merlive.am/Domkino/index.m3u8",
-        "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
+        "https://streaming.thestream.cyou/live/44.m3u8"
       ]
     },
     "languages": [
@@ -633,8 +601,8 @@
     "name": "Dorama",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv",
-        "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
+        "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
       ]
     },
     "languages": [
@@ -662,8 +630,8 @@
     "name": "Ebony TV by Lionsgate",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
         "https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8",
+        "https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.tv/playlist.m3u8",
         "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
       ]
     },
@@ -1008,8 +976,8 @@
     "sources": {
       "streams": [
         "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
-        "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1461/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
+        "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -1048,7 +1016,7 @@
   },
   {
     "nanoid": "aZ7OPQQXDiuZF3",
-    "name": "GREAT! movies UK",
+    "name": "GREAT! movies",
     "sources": {
       "streams": [
         "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
@@ -1063,7 +1031,7 @@
   },
   {
     "nanoid": "fROG7Xv2Vlx2Vb",
-    "name": "GREAT! romance UK",
+    "name": "GREAT! romance",
     "sources": {
       "streams": [
         "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8",
@@ -1145,6 +1113,20 @@
       "rus"
     ],
     "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tD1CNioAcMdOEa",
+    "name": "IBM Soul TV",
+    "sources": {
+      "streams": [
+        "https://playtv4k.live/live/ibmsoultv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gn",
     "isGeoBlocked": false
   },
   {
@@ -1308,7 +1290,6 @@
     "name": "KinoHit",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/Kinoxit/index.m3u8",
         "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -1337,7 +1318,6 @@
     "name": "Kinopremyera",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/Kinopremera/index.m3u8",
         "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -1352,7 +1332,6 @@
     "name": "Kinoseriya",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/Kinoseria/index.m3u8",
         "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv"
       ]
     },
@@ -1649,20 +1628,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "M5xMH8eJsKVp5N",
-    "name": "Mosfilm Gold Collection",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/mosfilm/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "yQxSfN4to8TdvK",
     "name": "Movie Punjab",
     "sources": {
@@ -1807,20 +1772,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "KrxHSrLkP7q4Xt",
-    "name": "Nashe Lubimoe Kino",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/lubimoekino/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QAej6WE8pi9D6A",
     "name": "Nashe Novoe Kino",
     "sources": {
@@ -1942,8 +1893,8 @@
     "name": "OuterSphere",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8",
         "https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8",
+        "https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8",
         "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
       ]
     },
@@ -2052,6 +2003,20 @@
       "spa"
     ],
     "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QmvgLyo0N1bfDV",
+    "name": "Primired",
+    "sources": {
+      "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -2196,20 +2161,6 @@
       "hin"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IpaHHz42Qd0COs",
-    "name": "Shot TV",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/SHOTTV/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -2429,11 +2380,24 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "xcwWLcxQLXFJjD",
+    "name": "Squirrel",
+    "sources": {
+      "streams": [
+        "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "bGtZkBQX1pajI4",
     "name": "Star Cinema",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/starsinema/index.m3u8",
         "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8"
       ]
     },
@@ -2563,27 +2527,13 @@
     "name": "TokuSHOUTsu: Jackie Chan Movie Marathon",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/jRUM1T_-_W4"
+        "https://www.youtube-nocookie.com/embed/KN6MklPSaMA"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0777Rydu6yXF9D",
-    "name": "TV 21",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/21TV/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -2613,81 +2563,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ny7Wt1WBD8NyDP",
-    "name": "Viasat Kino",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=104&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ni90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5NzA2MyZzdD1IMENxaGExNldkUTV0YWFSaW04QWlR"
-      ]
-    },
-    "languages": [
-      "eng",
-      "rus"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8S6XWyiADx3IBB",
-    "name": "Viasat Kino Action",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=105&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g0Ny90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDU5OTA0MiZzdD1tVWRSQVFvbDY4SHVMTEc2MENpeTFn"
-      ]
-    },
-    "languages": [
-      "eng",
-      "lat",
-      "rus"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3KIbg37PQUOdm7",
-    "name": "Viasat Kino Comedy",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ=="
-      ]
-    },
-    "languages": [
-      "eng",
-      "lat",
-      "rus"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "DrX3v9SZK4N49f",
-    "name": "Viasat Kino World",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ=="
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZcTlJjeaCc55j6",
-    "name": "Viasat Serial",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw=="
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ua",
     "isGeoBlocked": false
   },
   {
@@ -2746,6 +2621,20 @@
     ],
     "country": "us",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gELbUwheaDhRt3",
+    "name": "wedo movies",
+    "sources": {
+      "streams": [
+        "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dfqMGJsXUTK2qA",

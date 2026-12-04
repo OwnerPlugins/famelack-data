@@ -56,6 +56,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2dDtYKwPPHApXm",
+    "name": "AlternaTV",
+    "sources": {
+      "streams": [
+        "https://tv.alterna.ar/web/live.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y2dtfZFJHxfB6A",
     "name": "AMP 2",
     "sources": {
@@ -127,6 +141,35 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sdiObwInEYoWku",
+    "name": "Balchi TV",
+    "sources": {
+      "streams": [
+        "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "nld",
+      "pap"
+    ],
+    "country": "aw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Pkjc3NERB4CaPa",
+    "name": "BAM-TV",
+    "sources": {
+      "streams": [
+        "https://bamlive.tv/hls/bamtv.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "il2nOFg4MhHcyB",
     "name": "BBC Four HD",
     "sources": {
@@ -175,7 +218,8 @@
     "name": "Bonaire.tv",
     "sources": {
       "streams": [
-        "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8"
+        "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
+        "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
       ]
     },
     "languages": [
@@ -228,20 +272,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QtyIEE9DZnKUAu",
-    "name": "Canal 17 RTVD",
-    "sources": {
-      "streams": [
-        "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "tF5n1NaStHSPlK",
     "name": "Canal Diplomatico",
     "sources": {
@@ -274,7 +304,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pzcyZedaox8"
+        "https://www.youtube-nocookie.com/embed/vDOj43U4Vqw"
       ]
     },
     "languages": [
@@ -328,6 +358,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "be6ZS4x2szwsMw",
+    "name": "China en Vivo",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OAc1RsWsrgVUky",
     "name": "China Travel",
     "sources": {
@@ -337,6 +382,21 @@
     },
     "languages": [
       "eng",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pTyNc8E7UKOuse",
+    "name": "Chine Merveille",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
       "zho"
     ],
     "country": "cn",
@@ -382,6 +442,21 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vz6EEN2EgmYxPX",
+    "name": "Close-Up China",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "zho"
+    ],
+    "country": "cn",
     "isGeoBlocked": false
   },
   {
@@ -500,6 +575,20 @@
       "ben"
     ],
     "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Nn8WBmQg6cr8z7",
+    "name": "Dream Channel",
+    "sources": {
+      "streams": [
+        "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cm",
     "isGeoBlocked": false
   },
   {
@@ -821,7 +910,7 @@
   },
   {
     "nanoid": "3HS4vn9Gi1z8xM",
-    "name": "JTBS Classic Main",
+    "name": "JTBS Classic",
     "sources": {
       "streams": [
         "https://jtbsclassic.dpdns.org/live.m3u8"
@@ -932,6 +1021,20 @@
     ],
     "country": "cn",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q2WVJLyDSF7ycS",
+    "name": "Live 7 TV",
+    "sources": {
+      "streams": [
+        "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "VOTDSHArm72ENB",
@@ -1353,6 +1456,7 @@
     "name": "Russia-K +2",
     "sources": {
       "streams": [
+        "https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8",
         "https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
       ]
     },
@@ -1367,6 +1471,7 @@
     "name": "Russia-K +4",
     "sources": {
       "streams": [
+        "https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8",
         "https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
       ]
     },
@@ -1381,6 +1486,7 @@
     "name": "Russia-K +7",
     "sources": {
       "streams": [
+        "https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8",
         "https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
       ]
     },
@@ -1658,20 +1764,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BCqlMDAwIJgW3B",
-    "name": "UAA TV",
-    "sources": {
-      "streams": [
-        "https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
     "isGeoBlocked": false
   },
   {

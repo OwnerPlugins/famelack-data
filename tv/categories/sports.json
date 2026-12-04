@@ -102,7 +102,8 @@
     "name": "A Spor",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
+        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/DwFLd1Mg0eE"
@@ -119,9 +120,9 @@
     "name": "ACC Digital Network",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8",
         "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
-        "https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8"
+        "https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8",
+        "https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8"
       ]
     },
     "languages": [
@@ -142,6 +143,20 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4s7DR2xoK2mJie",
+    "name": "ACL Cornhole TV",
+    "sources": {
+      "streams": [
+        "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -347,20 +362,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "jRkBANo97reQeO",
-    "name": "Boks TV",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/BoxTV/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gIVpxumuFFQfY2",
     "name": "Canal Showsport",
     "sources": {
@@ -401,20 +402,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "ASHioV3EjpMKWq",
-    "name": "CDN Deportes",
-    "sources": {
-      "streams": [
-        "https://hls.tvabierta.net/hls/036.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "0vPnZheEHBV86R",
@@ -465,7 +452,7 @@
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8"
+        "https://fta.ektv.in/live/280/master.m3u8"
       ]
     },
     "languages": [
@@ -667,7 +654,7 @@
   },
   {
     "nanoid": "o43oJ2WkvihUHr",
-    "name": "Eurovision Sport Europe",
+    "name": "Eurovision Sport",
     "sources": {
       "streams": [
         "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
@@ -681,7 +668,7 @@
   },
   {
     "nanoid": "Ps5SHG9loIy0eR",
-    "name": "F1 Channel US",
+    "name": "F1 Channel",
     "sources": {
       "streams": [
         "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
@@ -814,8 +801,8 @@
     "name": "FON TV",
     "sources": {
       "streams": [
-        "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8",
-        "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
+        "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+        "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -829,7 +816,7 @@
     "name": "Formula 1 AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -843,7 +830,7 @@
     "name": "Formula 2 AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -968,6 +955,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "zSqcM4N6tJjo6K",
+    "name": "Futbol TV",
+    "sources": {
+      "streams": [
+        "https://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    "languages": [
+      "uzb"
+    ],
+    "country": "uz",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3PWIwG9FFIlO5Y",
     "name": "Game+",
     "sources": {
@@ -993,6 +994,20 @@
       "ces"
     ],
     "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XM7JIFylNrPk0k",
+    "name": "Golf Channel",
+    "sources": {
+      "streams": [
+        "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1240,20 +1255,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "KzmWxIa22Fy5vF",
-    "name": "Match! Strana",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/matchstrana/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "trjvtLbixg6iUs",
     "name": "MLB",
     "sources": {
@@ -1397,31 +1398,31 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "19bVQttgqOEZ2W",
-    "name": "NHL AntenaPlay",
+    "nanoid": "xH0pevHQ3pK5Cx",
+    "name": "NFL Network",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dZNlCzQICHPeq8",
-    "name": "NHL Network",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8"
+        "https://tvsen6.aynaott.com/nfl/index.m3u8"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "19bVQttgqOEZ2W",
+    "name": "NHL AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ro",
     "isGeoBlocked": false
   },
   {
@@ -1624,7 +1625,7 @@
   },
   {
     "nanoid": "PgSQJkjlJAZPaq",
-    "name": "RACER International FAST",
+    "name": "RACER International",
     "sources": {
       "streams": [
         "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
@@ -1683,18 +1684,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zDikndhUvyLg4v",
-    "name": "Real Madrid TV English",
+    "nanoid": "0LyDCyOi0Q8ryz",
+    "name": "Real Madrid TV",
     "sources": {
       "streams": [
-        "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
+        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "spa"
     ],
     "country": "es",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "znLSEaZWfm2KZE",
@@ -1842,20 +1843,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "o9OWxkR5oqRjwv",
-    "name": "Sony Sports Ten 3 Hindi",
-    "sources": {
-      "streams": [
-        "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      ]
-    },
-    "languages": [
-      "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "eYcafCQpoKdrr4",
     "name": "Sport",
     "sources": {
@@ -1932,8 +1919,7 @@
     "sources": {
       "streams": [
         "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8",
-        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-        "https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8"
+        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1957,6 +1943,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oLoSSYv4KBle3X",
+    "name": "Sports First TV",
+    "sources": {
+      "streams": [
+        "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "NNZoTrNIt96y7c",
     "name": "SportsCast Africa",
     "sources": {
@@ -1975,7 +1975,6 @@
     "name": "SportsGrid",
     "sources": {
       "streams": [
-        "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
         "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8",
         "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8"
       ]
@@ -2032,6 +2031,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "J7BmdiABqVkDMa",
+    "name": "T Sports",
+    "sources": {
+      "streams": [
+        "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
+      ]
+    },
+    "languages": [
+      "ben"
+    ],
+    "country": "bd",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "8y46OzXMIQWutZ",
     "name": "T Sports 7",
     "sources": {
@@ -2079,8 +2092,7 @@
     "sources": {
       "streams": [
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8",
-        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
-        "https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8"
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2349,6 +2361,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "soL3KkiQkZCz10",
+    "name": "Vinx TV",
+    "sources": {
+      "streams": [
+        "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hpYinYTd4zpJZX",
     "name": "Volleyball",
     "sources": {
@@ -2367,7 +2393,7 @@
     "name": "WCW",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/w6FT1c6P7hQ"
+        "https://www.youtube-nocookie.com/embed/27jKyxEDr1k"
       ]
     },
     "languages": [
@@ -2375,6 +2401,20 @@
     ],
     "country": "us",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eiMNDNqakzRMns",
+    "name": "Willow",
+    "sources": {
+      "streams": [
+        "https://tvsen5.aynaott.com/willowhd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "d0G4zB6FBlCOOM",
@@ -2469,7 +2509,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6pRXvg8R0x4"
+        "https://www.youtube-nocookie.com/embed/NYpIROw3UKA"
       ]
     },
     "languages": [
@@ -2483,7 +2523,7 @@
     "name": "WWE Vault",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NFQ48Wbg2YU"
+        "https://www.youtube-nocookie.com/embed/pbGE8gbOUCw"
       ]
     },
     "languages": [

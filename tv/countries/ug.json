@@ -70,11 +70,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "S1KgpgFLSsbIi2",
-    "name": "Dream TV",
+    "nanoid": "aEZCkCXctG9oEJ",
+    "name": "Doxa TV",
     "sources": {
       "streams": [
-        "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8"
+        "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8"
       ]
     },
     "languages": [
@@ -85,15 +85,16 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2vE7EJChsrCtLB",
-    "name": "FORT TV",
+    "nanoid": "S1KgpgFLSsbIi2",
+    "name": "Dream TV",
     "sources": {
       "streams": [
-        "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8"
+        "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "lug"
     ],
     "country": "ug",
     "isGeoBlocked": false
@@ -112,6 +113,20 @@
     ],
     "country": "ug",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2Dc3BhDqpSErYO",
+    "name": "KBS TV",
+    "sources": {
+      "streams": [
+        "https://kbstv.co.ug/live/abr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ug",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "eDifINkplnvw0I",
@@ -138,6 +153,20 @@
     },
     "languages": [
       "eng",
+      "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vtm9qgTdrRIlOl",
+    "name": "Spark TV",
+    "sources": {
+      "streams": [
+        "https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8"
+      ]
+    },
+    "languages": [
       "lug"
     ],
     "country": "ug",

@@ -18,7 +18,6 @@
     "name": "24 TV",
     "sources": {
       "streams": [
-        "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
         "https://tv.ensonhaber.com/tv24/tv24.m3u8"
       ],
       "youtube": [
@@ -32,25 +31,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Lrea5Bd65wnCJm",
-    "name": "360",
-    "sources": {
-      "streams": [
-        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Ohf3AgefWfM8Ln",
     "name": "A Haber",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/VGXOgMifvpk"
@@ -95,7 +81,8 @@
     "name": "A Spor",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
+        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/DwFLd1Mg0eE"
@@ -127,20 +114,6 @@
     "sources": {
       "streams": [
         "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3GgXVbdK2cjuBg",
-    "name": "Alanya Posta TV",
-    "sources": {
-      "streams": [
-        "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -252,8 +225,7 @@
     "name": "ATV",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ykRVR5Vc2WU"
@@ -344,8 +316,7 @@
     "name": "Bloomberg HT",
     "sources": {
       "streams": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
-        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ]
     },
     "languages": [
@@ -528,7 +499,7 @@
     "name": "Çocuklar Duymasın",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/MBtYtr3_tGk"
+        "https://www.youtube-nocookie.com/embed/wB93DYC1u6E"
       ]
     },
     "languages": [
@@ -657,7 +628,7 @@
     "name": "EKOTÜRK TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vLg3tFOXizY"
+        "https://www.youtube-nocookie.com/embed/3GMB5JLnQio"
       ]
     },
     "languages": [
@@ -721,20 +692,6 @@
     ],
     "country": "tr",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "WHkVQZYPgkweaG",
-    "name": "Erzurum Web TV",
-    "sources": {
-      "streams": [
-        "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "4WXm2uY8kIBqU4",
@@ -1025,20 +982,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fLm0qdcJhJPt7r",
-    "name": "Kanal 3",
-    "sources": {
-      "streams": [
-        "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2Cw7nBUx9FOzBJ",
     "name": "Kanal 7 Avrupa",
     "sources": {
@@ -1262,6 +1205,20 @@
     ],
     "country": "tr",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "QlCU4oQfFd9uaB",
+    "name": "Kayi TV",
+    "sources": {
+      "streams": [
+        "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "3wl0iIzYmV2xgp",
@@ -1519,6 +1476,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "rJDPZS4cWYItW4",
+    "name": "Moj TV",
+    "sources": {
+      "streams": [
+        "https://mojhls.wns.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WfBeWY1RnvDWYZ",
     "name": "Muhteşem Yüzyıl",
     "sources": {
@@ -1760,6 +1731,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4uzKD8gUrU9s8R",
+    "name": "Rehber TV",
+    "sources": {
+      "streams": [
+        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "h0LixAqfar2ZLy",
     "name": "Ruha TV",
     "sources": {
@@ -1816,6 +1801,35 @@
     ],
     "country": "tr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZdIRSKAffdWiUt",
+    "name": "Show Turk",
+    "sources": {
+      "streams": [
+        "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "415mzJdt7wNzLf",
+    "name": "Show TV",
+    "sources": {
+      "streams": [
+        "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "1GHn7hBwkPvtBl",
@@ -2152,8 +2166,7 @@
     "name": "TRT Muzik",
     "sources": {
       "streams": [
-        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-        "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
       ]
     },
     "languages": [
@@ -2225,20 +2238,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3FSzos0dAYiYAN",
-    "name": "TV 4",
-    "sources": {
-      "streams": [
-        "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kNlSvYLttCaBWF",
     "name": "TV 8.5",
     "sources": {
@@ -2258,6 +2257,20 @@
     "sources": {
       "streams": [
         "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UjJLXGxInD7yE1",
+    "name": "TV 42",
+    "sources": {
+      "streams": [
+        "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8"
       ]
     },
     "languages": [
@@ -2300,20 +2313,6 @@
     "sources": {
       "streams": [
         "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8UTFNpq46IxrH2",
-    "name": "TV Den",
-    "sources": {
-      "streams": [
-        "https://canli.tvden.com.tr/hls/live.m3u8"
       ]
     },
     "languages": [

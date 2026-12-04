@@ -28,17 +28,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NO93OnRttnQFAp",
-    "name": "Animal Planet",
+    "nanoid": "2dDtYKwPPHApXm",
+    "name": "AlternaTV",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/animalplanet/index.m3u8"
+        "https://tv.alterna.ar/web/live.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "spa"
     ],
-    "country": "ru",
+    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -103,7 +103,6 @@
     "sources": {
       "streams": [
         "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
-        "https://fuse-backstage-xumo.amagi.tv/playlist.m3u8",
         "https://fusexl-vizio.amagi.tv/playlist.m3u8"
       ]
     },
@@ -176,20 +175,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8qbHNd2Zc2MjWY",
-    "name": "CCTV-9",
-    "sources": {
-      "streams": [
-        "https://xykt-fix.github.io/Y77.m3u8"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "u673t64oVwJcTF",
     "name": "CGTN Documentary",
     "sources": {
@@ -206,6 +191,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "be6ZS4x2szwsMw",
+    "name": "China en Vivo",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OAc1RsWsrgVUky",
     "name": "China Travel",
     "sources": {
@@ -215,6 +215,36 @@
     },
     "languages": [
       "eng",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pTyNc8E7UKOuse",
+    "name": "Chine Merveille",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vz6EEN2EgmYxPX",
+    "name": "Close-Up China",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
       "zho"
     ],
     "country": "cn",
@@ -266,20 +296,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "e5yFtaZLgEF4ai",
-    "name": "Curiosity NOW US",
-    "sources": {
-      "streams": [
-        "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "37KaLwlp7l7x5S",
     "name": "Danger TV",
     "sources": {
@@ -299,9 +315,9 @@
     "name": "Dateline 24/7",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/240e3917-5be6-4a26-a1a2-878c9d40b5cf/master.m3u8",
         "https://d1si3n1st4nkgb.cloudfront.net/10502/88896029/hls/master.m3u8?ads.xumo_channelId=88896029",
-        "https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8"
+        "https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8",
+        "https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007"
       ]
     },
     "languages": [
@@ -312,7 +328,7 @@
   },
   {
     "nanoid": "0rdsN692AZWVnA",
-    "name": "Deadly Women UK",
+    "name": "Deadly Women",
     "sources": {
       "streams": [
         "https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8"
@@ -369,7 +385,7 @@
   },
   {
     "nanoid": "n8oW0usQhgVDsW",
-    "name": "Documentary+ US",
+    "name": "Documentary+",
     "sources": {
       "streams": [
         "https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8",
@@ -426,7 +442,7 @@
   },
   {
     "nanoid": "QsnZdQrvWuaOtn",
-    "name": "Get.factual UK",
+    "name": "Get.factual",
     "sources": {
       "streams": [
         "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
@@ -545,20 +561,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "vWHREmfFSnsmrs",
-    "name": "Istoriya",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/History2/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "YhG2yKqVnyrY83",
     "name": "Italiana",
     "sources": {
@@ -602,7 +604,7 @@
   },
   {
     "nanoid": "ECyw9lmqQ9xfIM",
-    "name": "Love Pets US",
+    "name": "Love Pets",
     "sources": {
       "streams": [
         "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8",
@@ -760,20 +762,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "jDb8tgaBS3dpwH",
-    "name": "National Geographic",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/NationalGeographic/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AbcJxYxf3cyf3H",
     "name": "Nature Time",
     "sources": {
@@ -902,6 +890,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mFFUoffryCMwcN",
+    "name": "Reelz",
+    "sources": {
+      "streams": [
+        "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GW0gwGPjDJCVmB",
     "name": "Reelz Famous & Infamous",
     "sources": {
@@ -993,20 +995,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QsXCfOILBScZAN",
-    "name": "Tayny Galaktiki",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/tainigalaktiki/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "71Pdcutjm0Hj5T",
     "name": "The Explorers",
     "sources": {
@@ -1032,34 +1020,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "q0xMFXPI9xsar7",
-    "name": "Top Secret",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/sovershennosekretno/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ExqfRu5vFNM6yj",
-    "name": "Total Crime CA",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
     "isGeoBlocked": false
   },
   {
@@ -1102,20 +1062,6 @@
       "bul"
     ],
     "country": "bg",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PfbaswQwxPL2la",
-    "name": "Viasat History",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ=="
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
     "isGeoBlocked": false
   },
   {
@@ -1162,14 +1108,17 @@
   },
   {
     "nanoid": "94qqqNSYE94h74",
-    "name": "Wedo Big Stories",
+    "name": "wedotv Big Stories",
     "sources": {
       "streams": [
-        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
+        "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+        "https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "deu",
+      "eng",
+      "ita"
     ],
     "country": "ch",
     "isGeoBlocked": false

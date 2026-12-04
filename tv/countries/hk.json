@@ -18,7 +18,7 @@
   },
   {
     "nanoid": "jzFKU5qfcCYERI",
-    "name": "NewsWorld FAST",
+    "name": "NewsWorld",
     "sources": {
       "streams": [
         "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8"
@@ -43,6 +43,21 @@
     ],
     "country": "hk",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fY95vrYP3HAi8i",
+    "name": "RTHK TV 31",
+    "sources": {
+      "streams": [
+        "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
+        "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "hk",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "3BsCNdHaOVE1Yl",

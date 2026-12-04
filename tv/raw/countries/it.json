@@ -28,6 +28,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "cZgEqGkrohLvpi",
+    "name": "50 Canale",
+    "sources": {
+      "streams": [
+        "https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "XwatyYfDCBPOZF",
     "name": "51 Radio TV",
     "sources": {
@@ -938,6 +952,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "99nLbZS1PkL0qS",
+    "name": "La Nuova TV",
+    "sources": {
+      "streams": [
+        "https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "5LLVHmQ8JEsCfJ",
     "name": "La TR3 Marsala",
     "sources": {
@@ -1475,20 +1503,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1vFqQwnHb55YkM",
-    "name": "Radio Iglesias Sardegna",
-    "sources": {
-      "streams": [
-        "https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "DDTD9YdlPl6Ady",
     "name": "Radio Italia Trend TV",
     "sources": {
@@ -1608,6 +1622,7 @@
     "name": "Rai 1",
     "sources": {
       "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8",
         "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8"
       ]
     },
@@ -2148,8 +2163,7 @@
     "sources": {
       "streams": [
         "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8",
-        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-        "https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8"
+        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2640,11 +2654,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ZRUGfZkdI2SKM1",
-    "name": "TV Prato",
+    "nanoid": "V3YAUI31wWkMua",
+    "name": "TV Qui Modena",
     "sources": {
       "streams": [
-        "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8"
+        "https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2654,11 +2668,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "V3YAUI31wWkMua",
-    "name": "TV Qui Modena",
+    "nanoid": "kVRqkfw56FIDW8",
+    "name": "TV Yes Italia",
     "sources": {
       "streams": [
-        "https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8"
+        "https://stream1.aswifi.it/radioyes/live/index.m3u8"
       ]
     },
     "languages": [

@@ -173,18 +173,19 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4E09xz1EeHsYD2",
-    "name": "Cartoon Network CEE Russia",
+    "nanoid": "n1fwFhAYUAT4DX",
+    "name": "Cartoon Network Latin America Brazil",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/CartoonNetwork/index.m3u8"
+        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "por"
     ],
-    "country": "ru",
-    "isGeoBlocked": false
+    "country": "br",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "tIGqdwnTT3ZqJq",
@@ -523,20 +524,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HMnAQkRBUvy7iD",
-    "name": "Marvel HQ: Marvel's Future Avengers",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/yABPtUc7KOg"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GEzXSmIDYp7kSV",
     "name": "MAX Anime",
     "sources": {
@@ -651,25 +638,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dlSxOcHpkY3viD",
-    "name": "NickOnline Bob Esponja",
-    "sources": {
-      "streams": [
-        "https://bob.x1colegal.com/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "B7oUuXqbWsfBhP",
     "name": "OGGY",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IEYoMSDOiaA"
+        "https://www.youtube-nocookie.com/embed/RlF6ADwMu5M"
       ]
     },
     "languages": [
@@ -683,7 +656,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/g2EoALwg1BY"
+        "https://www.youtube-nocookie.com/embed/b48n06DuL9s"
       ]
     },
     "languages": [
@@ -694,7 +667,7 @@
   },
   {
     "nanoid": "VUygLVykVOKbWL",
-    "name": "Placid East HD",
+    "name": "Placid",
     "sources": {
       "streams": [
         "https://toy.vcdn.fyi/placid/index.m3u8"
@@ -779,20 +752,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e2QKMdwgfK4Vxo",
-    "name": "Simon Super Lapin",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/wiwRy5bsEhI"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jVAavKgp3OBX31",
     "name": "Solnce",
     "sources": {
@@ -819,27 +778,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7ciyDUkvEk2Lrd",
-    "name": "Sony Yay!",
-    "sources": {
-      "streams": [
-        "https://r2.amml.in/sony-yay/live.m3u8"
-      ]
-    },
-    "languages": [
-      "ben",
-      "hin",
-      "kan",
-      "mal",
-      "mar",
-      "ori",
-      "tam",
-      "tel"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -914,20 +852,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Ul1MxG7pzChnBN",
-    "name": "Teenage Mutant Ninja Turtles: TMNT",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Xeye9s3uxbs"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "7ou9OY1nQUGsSq",
     "name": "Tiguerito TV",
     "sources": {
@@ -942,11 +866,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "G46gOqUszQhmuM",
+    "name": "TL+",
+    "sources": {
+      "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vxuvNL1pu9DfjK",
     "name": "TokuSHOUTsu: Speed Racer",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UzItZLuKQxo"
+        "https://www.youtube-nocookie.com/embed/gkpoiHdRAfg"
       ]
     },
     "languages": [
@@ -967,6 +905,20 @@
       "rus"
     ],
     "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Kg3R1Lj4qPRvoo",
+    "name": "Toon Time",
+    "sources": {
+      "streams": [
+        "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

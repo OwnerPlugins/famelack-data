@@ -29,20 +29,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VZhk7cz2JcEXl3",
-    "name": "Avto24",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/avto24/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gype1Rdsg8nVpE",
     "name": "Canal Motor",
     "sources": {
@@ -320,6 +306,20 @@
       "pol"
     ],
     "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ofmwnOLtEC4UGj",
+    "name": "wedotv Cars",
+    "sources": {
+      "streams": [
+        "https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
     "isGeoBlocked": false
   }
 ]
