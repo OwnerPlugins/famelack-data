@@ -57,20 +57,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vLJxCfSjAO72Wd",
-    "name": "Belmedia TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/M4fyQIr3xAk"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "XHxGpxMeodxqTd",
     "name": "C Malayalam TV",
     "sources": {
@@ -389,20 +375,6 @@
     "sources": {
       "streams": [
         "https://videostream.jpbgdigital.com/CKPGTV.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZjrdyB3hSZu0bK",
-    "name": "CP24",
-    "sources": {
-      "streams": [
-        "https://tvsen6.aynaott.com/cp24/index.m3u8"
       ]
     },
     "languages": [
@@ -738,6 +710,34 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "rpQ8RA1mbZgwRB",
+    "name": "Ici Radio-Canada Télé Estrie (CKSH-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "F9aDzRqkUxfvHV",
+    "name": "Ici Radio-Canada Télé Manitoba (CBWFT-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "MxGLQzbmn1eRI9",
     "name": "Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT)",
     "sources": {
@@ -766,11 +766,25 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "PY9x4pkcZHp0a4",
-    "name": "Ici Radio-Canada Télé Ottawa/Gatineau (CBOFT-DT)",
+    "nanoid": "qpj1oGnAfj0tNs",
+    "name": "Ici Radio-Canada Télé Québec (CBVT-DT)",
     "sources": {
       "streams": [
-        "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8"
+        "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "v8YRKpn8C7SA8f",
+    "name": "Ici Radio-Canada Télé Saguenay/Lac-St-Jean (CKTV-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8"
       ]
     },
     "languages": [
@@ -1971,7 +1985,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Zd87T4wdo4Y"
+        "https://www.youtube-nocookie.com/embed/DbiQ_7XzheY"
       ]
     },
     "languages": [
@@ -1985,7 +1999,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9dA-18MzuC8"
+        "https://www.youtube-nocookie.com/embed/aEVqkTWsqxQ"
       ]
     },
     "languages": [
@@ -2140,7 +2154,7 @@
     "name": "TV Témis",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Rm8HsXiok3I"
+        "https://www.youtube-nocookie.com/embed/PCIt8YvZ5g4"
       ]
     },
     "languages": [

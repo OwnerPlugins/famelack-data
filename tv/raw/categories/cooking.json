@@ -115,6 +115,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "wntm45mKoFnf41",
+    "name": "El Gourmet Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y8AFU7NIgn2ZOP",
     "name": "El Gourmet South",
     "sources": {
@@ -133,8 +147,8 @@
     "name": "Food Food",
     "sources": {
       "streams": [
-        "https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8",
         "https://cdn.pishow.tv/ott/live/267/master.m3u8",
+        "https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8",
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8"
       ]
     },
@@ -163,11 +177,25 @@
     "name": "Food Network",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/db2gOpGNp9Y"
+        "https://www.youtube-nocookie.com/embed/ND6X32iwAys"
       ]
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YVqA4f9Dt2VFIt",
+    "name": "Food Network Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/food_network/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -231,20 +259,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1egBeflBxWtgjC",
-    "name": "Kuhnya",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "hJ1WjFjWrTiHfY",
     "name": "Kulinar TV",
     "sources": {
@@ -301,20 +315,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "AU79Q982Hd3lD2",
-    "name": "Tastemade en Espanol",
-    "sources": {
-      "streams": [
-        "https://tastemadees16us-xumo.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "YllG7rP25m7zOt",
     "name": "Tastemade Travel",
     "sources": {
@@ -345,20 +345,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "n24WKhfbAy2vvs",
-    "name": "Telecafe",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "2gvbHx7OrU70G2",

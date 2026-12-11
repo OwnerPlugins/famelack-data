@@ -277,7 +277,6 @@
     "sources": {
       "streams": [
         "https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-        "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
         "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
       ]
     },
@@ -539,6 +538,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/XfZetbS9084"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mzjymqouzmZDHl",
+    "name": "Celeb TV UK",
+    "sources": {
+      "streams": [
+        "https://tv.phil.rocks/live/stream.m3u8"
       ]
     },
     "languages": [
@@ -921,7 +934,6 @@
     "name": "English Club TV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8",
         "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
       ]
     },
@@ -955,34 +967,6 @@
     },
     "languages": [
       "spa"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5XRuthBGUS2u1H",
-    "name": "Eurosport 1 UK",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZOr9nYpwGquRjo",
-    "name": "Eurosport 2 UK",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "uk",
     "isGeoBlocked": false
@@ -1369,6 +1353,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vet8OV4cWOOk7Z",
+    "name": "IBC Bakthi",
+    "sources": {
+      "streams": [
+        "https://ibc.massstream.net/IBC2/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KgPGrtRlf7Ua6o",
+    "name": "IBC Tamil",
+    "sources": {
+      "streams": [
+        "https://ibc.massstream.net/IBC/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zArqxM7ctlhm8i",
     "name": "Ideal World",
     "sources": {
@@ -1377,6 +1389,21 @@
       ]
     },
     "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fR7MSuP0ZbsNrr",
+    "name": "iHypnosis TV",
+    "sources": {
+      "streams": [
+        "https://tv.ihypnosis.org.uk/live/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ces",
       "eng"
     ],
     "country": "uk",
@@ -2434,7 +2461,7 @@
     "name": "Shaun the Sheep Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/K47K4HP7NjA"
+        "https://www.youtube-nocookie.com/embed/GQEwfiHngzg"
       ]
     },
     "languages": [
@@ -2449,20 +2476,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/53SxFKpbKDE"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CkqK0vHvwZKLiX",
-    "name": "Sky News Weather",
-    "sources": {
-      "streams": [
-        "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2792,7 +2805,6 @@
     "name": "Top Gear",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8",
         "https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8",
         "https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8"
       ]
@@ -3186,7 +3198,7 @@
     "name": "WildBrain Kids",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PNXhT9T-PNY"
+        "https://www.youtube-nocookie.com/embed/R8GiSWgB8Wg"
       ]
     },
     "languages": [
@@ -3215,6 +3227,7 @@
     "sources": {
       "streams": [
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },
@@ -3243,7 +3256,6 @@
     "name": "World War TV",
     "sources": {
       "streams": [
-        "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
         "https://amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv/playlist/amg00841-aenetworksukane-worldwartv-samsunguk/playlist.m3u8"
       ]
     },

@@ -141,21 +141,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sdiObwInEYoWku",
-    "name": "Balchi TV",
-    "sources": {
-      "streams": [
-        "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "nld",
-      "pap"
-    ],
-    "country": "aw",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Pkjc3NERB4CaPa",
     "name": "BAM-TV",
     "sources": {
@@ -272,6 +257,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "QtyIEE9DZnKUAu",
+    "name": "Canal 17 RTVD",
+    "sources": {
+      "streams": [
+        "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "tF5n1NaStHSPlK",
     "name": "Canal Diplomatico",
     "sources": {
@@ -304,7 +303,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vDOj43U4Vqw"
+        "https://www.youtube-nocookie.com/embed/0BAtdIIVDJU"
       ]
     },
     "languages": [
@@ -506,6 +505,7 @@
     "name": "DD Bharati",
     "sources": {
       "streams": [
+        "https://cdn.pishow.tv/ott/live/10/master.m3u8",
         "https://fta.ektv.in/live/335/master.m3u8",
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
       ],
@@ -823,6 +823,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "LAnpImlQKPRvkC",
+    "name": "HTVC Pure Vietnamese",
+    "sources": {
+      "streams": [
+        "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+      ]
+    },
+    "languages": [
+      "vie"
+    ],
+    "country": "vn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9zPq4BsfegnAtl",
     "name": "Hyder TV",
     "sources": {
@@ -834,20 +848,6 @@
       "hin"
     ],
     "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WDEjDpDWifIyr0",
-    "name": "Imai TV",
-    "sources": {
-      "streams": [
-        "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tam"
-    ],
-    "country": "lk",
     "isGeoBlocked": false
   },
   {
@@ -1324,17 +1324,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DKHLUT1IqpMkXM",
-    "name": "Presumiendo Mexico",
+    "nanoid": "ciCA6ddv9ePCi9",
+    "name": "Patefona TV",
     "sources": {
       "streams": [
-        "https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8"
+        "https://tv.patefona.com/tv/live.m3u8"
       ]
     },
     "languages": [
-      "spa"
+      "eng",
+      "rus"
     ],
-    "country": "mx",
+    "country": "il",
     "isGeoBlocked": false
   },
   {
@@ -1440,7 +1441,6 @@
     "name": "Russia-K",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8",
         "https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8"
       ]
@@ -1757,7 +1757,8 @@
     "name": "TVR Cultural",
     "sources": {
       "streams": [
-        "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
+        "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-cultural-sd/index.m3u8"
       ]
     },
     "languages": [

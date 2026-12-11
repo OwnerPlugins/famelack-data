@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "AIqYrCIPBEiM2N",
-    "name": "365 days TV",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "tn94bXCcZQXp4I",
     "name": "Al Arabiya Programs",
     "sources": {
@@ -42,18 +28,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3sxG7fzO8BuxxG",
-    "name": "Arsenal",
+    "nanoid": "ToqlJvEl39Hjn4",
+    "name": "Animal Planet Latin America",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
+        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "spa"
     ],
-    "country": "ru",
-    "isGeoBlocked": false
+    "country": "us",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "5ZGnLxWOqASmvp",
@@ -117,9 +103,9 @@
     "name": "BBC Earth US",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8",
         "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
-        "https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8"
+        "https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8",
+        "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8"
       ]
     },
     "languages": [
@@ -147,7 +133,6 @@
     "name": "BritBox Mysteries",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
         "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
         "https://pb-ippotemhtglhp.akamaized.net/playlist.m3u8"
       ]
@@ -233,6 +218,20 @@
       "zho"
     ],
     "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UYW2WtzuwJvxrr",
+    "name": "City Eden KinoDok",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/38354/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -487,9 +486,9 @@
     "name": "History Hit",
     "sources": {
       "streams": [
+        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8",
-        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
-        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
+        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
       ]
     },
     "languages": [
@@ -497,6 +496,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "mlcGRJO5HKODge",
+    "name": "History Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/history/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "IweKaw5SjiSSz1",
@@ -572,20 +585,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RefcIuSWqtTcds",
-    "name": "kabel eins Doku",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/dokuX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
     "isGeoBlocked": false
   },
   {
@@ -1076,20 +1075,6 @@
       "bul"
     ],
     "country": "bg",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lHhrFobodop0gc",
-    "name": "viju Nature",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {

@@ -280,20 +280,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VpgtgckDtqTAhJ",
-    "name": "Canal 2 NexTV Rafaela",
-    "sources": {
-      "streams": [
-        "https://edge.enhdtv.com/nexthd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "KMxUj9qmliXrXn",
     "name": "Canal 3 Arroyito",
     "sources": {
@@ -327,20 +313,6 @@
     "sources": {
       "streams": [
         "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "orfuIaNTEmG6BY",
-    "name": "Canal 3 Pinamar",
-    "sources": {
-      "streams": [
-        "https://intelincloud01.com.ar/hls/cn3/index.m3u8"
       ]
     },
     "languages": [
@@ -452,7 +424,7 @@
     "name": "Canal 6 ERTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/uq03fXavQqI"
+        "https://www.youtube-nocookie.com/embed/rkEIkqn7QxQ"
       ]
     },
     "languages": [
@@ -617,20 +589,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Gu6k19yrwk0QaT",
-    "name": "Canal 13 San Juan",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/wlJfVfoqfaA"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1qHKipk7DPiuoD",
     "name": "Canal 20 Villa Maria",
     "sources": {
@@ -680,7 +638,7 @@
         "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dLekkWwTB7M"
+        "https://www.youtube-nocookie.com/embed/3DojTKjy3ik"
       ]
     },
     "languages": [
@@ -737,20 +695,6 @@
     "sources": {
       "streams": [
         "https://streamconex.com:19360/puan/puan.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MaonGrlqkdtlLv",
-    "name": "Canal 79 Santa Clara del Mar",
-    "sources": {
-      "streams": [
-        "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
       ]
     },
     "languages": [
@@ -863,20 +807,6 @@
     "sources": {
       "streams": [
         "https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gIVpxumuFFQfY2",
-    "name": "Canal Showsport",
-    "sources": {
-      "streams": [
-        "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
       ]
     },
     "languages": [
@@ -1044,6 +974,7 @@
     "name": "Cosmos Tv",
     "sources": {
       "streams": [
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
@@ -1096,11 +1027,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WyQIvG6nRolbpZ",
+    "name": "Disney Channel Latin America Panregional HD",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por",
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aDVjvDueowqzIg",
     "name": "Disney Jr. Latin America South",
     "sources": {
       "streams": [
-        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+        "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8"
       ]
     },
     "languages": [
@@ -1138,6 +1085,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wntm45mKoFnf41",
+    "name": "El Gourmet Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y8AFU7NIgn2ZOP",
     "name": "El Gourmet South",
     "sources": {
@@ -1156,7 +1117,7 @@
     "name": "El Observador 107.9",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NV0PEGXWUvU"
+        "https://www.youtube-nocookie.com/embed/abKl4zvnZfQ"
       ]
     },
     "languages": [
@@ -1198,7 +1159,7 @@
     "name": "El Once TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Xr483Beccvw"
+        "https://www.youtube-nocookie.com/embed/pwOkF10Dz2o"
       ]
     },
     "languages": [
@@ -1222,11 +1183,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "X9ATJYyXN8dAHC",
+    "name": "El Trece Internacional Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/eltrece/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "rvSLmYJvnwZ691",
     "name": "El Tres TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gmpkYEZjL9E"
+        "https://www.youtube-nocookie.com/embed/viUdojEfKEg"
       ]
     },
     "languages": [
@@ -1245,6 +1220,20 @@
     },
     "languages": [
       "eng",
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MktnxFIU1yN5RA",
+    "name": "Film & Arts",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8"
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "ar",
@@ -1453,20 +1442,6 @@
     "sources": {
       "streams": [
         "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "83vfpPczQc0o3d",
-    "name": "Neo TV",
-    "sources": {
-      "streams": [
-        "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8"
       ]
     },
     "languages": [
@@ -1730,11 +1705,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tYDv8J7NY0ZCLo",
+    "name": "Sion TV",
+    "sources": {
+      "streams": [
+        "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xizVh4f6gDU2kH",
     "name": "Solive TV",
     "sources": {
       "streams": [
         "https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SSoOSkjRFo0LeQ",
+    "name": "Space",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/space/index.m3u8"
       ]
     },
     "languages": [
@@ -1762,7 +1765,21 @@
     "name": "Telediario Digital",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6KHuWQSNdpA"
+        "https://www.youtube-nocookie.com/embed/4djbtB4O0uM"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QpYKoJRe3gz2P0",
+    "name": "Telefe",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/telefe/index.m3u8"
       ]
     },
     "languages": [
@@ -1818,7 +1835,7 @@
     "name": "Televisión Pública",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Dr1obrM-Mac"
+        "https://www.youtube-nocookie.com/embed/AeKp5wFkjNc"
       ]
     },
     "languages": [
@@ -1916,8 +1933,7 @@
     "name": "TyC Sports",
     "sources": {
       "streams": [
-        "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-        "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8"
+        "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1974,7 +1990,7 @@
     "name": "Urbana Play 104.3 FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ISlo5AHa83g"
+        "https://www.youtube-nocookie.com/embed/nkOvL-lSYjg"
       ]
     },
     "languages": [

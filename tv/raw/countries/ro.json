@@ -370,6 +370,9 @@
     "nanoid": "Aw91unFPHKA4b2",
     "name": "Euronews Romania",
     "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/IW7WOYL9zm8"
       ]
@@ -442,34 +445,6 @@
     "sources": {
       "streams": [
         "https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "DS0ehq9kdFE5AD",
-    "name": "Formula 1 AntenaPlay",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IMncHMrJjF21TQ",
-    "name": "Formula 2 AntenaPlay",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -718,6 +693,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oihBZjU4iojgJW",
+    "name": "Metropola TV",
+    "sources": {
+      "streams": [
+        "https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "U81csRB9YHDFcc",
     "name": "Mireasa",
     "sources": {
@@ -727,6 +716,62 @@
     },
     "languages": [
       "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FOsU86TnzYmDGQ",
+    "name": "MISA TV",
+    "sources": {
+      "streams": [
+        "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uFc4JRQCXBgXRD",
+    "name": "MISA TV Czech",
+    "sources": {
+      "streams": [
+        "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yJ3aMpGOP5xWgf",
+    "name": "MISA TV English",
+    "sources": {
+      "streams": [
+        "https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ebMqZekNSUI3t1",
+    "name": "MISA TV Hungarian",
+    "sources": {
+      "streams": [
+        "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "hun"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -774,6 +819,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Zk2kWtZvUBHis1",
+    "name": "National TV",
+    "sources": {
+      "streams": [
+        "https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9xUJv2oeOBDuxS",
     "name": "NBA AntenaPlay",
     "sources": {
@@ -806,7 +865,7 @@
     "name": "NHL AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -985,6 +1044,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pOHRct9Et3AyRM",
+    "name": "Rapsodia TV",
+    "sources": {
+      "streams": [
+        "https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lqwB4yNlkBI0X1",
+    "name": "RepublikaNews TV",
+    "sources": {
+      "streams": [
+        "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ANI4hASUhHAk6D",
     "name": "Rock TV",
     "sources": {
@@ -1050,6 +1137,20 @@
     },
     "languages": [
       "eng",
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cEMV3sTofwZv22",
+    "name": "Smart TV",
+    "sources": {
+      "streams": [
+        "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
       "ron"
     ],
     "country": "ro",
@@ -1182,6 +1283,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wnXZGbTAyHEypM",
+    "name": "TraLaLa DSN",
+    "sources": {
+      "streams": [
+        "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "XUYPIY4ntZdroJ",
     "name": "TraLaLa TV",
     "sources": {
@@ -1287,7 +1402,8 @@
     "name": "TVR 1",
     "sources": {
       "streams": [
-        "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8"
+        "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
       ]
     },
     "languages": [
@@ -1301,7 +1417,8 @@
     "name": "TVR 2",
     "sources": {
       "streams": [
-        "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8"
+        "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8",
+        "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
       ]
     },
     "languages": [
@@ -1315,7 +1432,8 @@
     "name": "TVR 3",
     "sources": {
       "streams": [
-        "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8"
+        "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
       ]
     },
     "languages": [
@@ -1357,7 +1475,8 @@
     "name": "TVR Cultural",
     "sources": {
       "streams": [
-        "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
+        "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-cultural-sd/index.m3u8"
       ]
     },
     "languages": [
@@ -1428,7 +1547,8 @@
     "name": "TVR Sport",
     "sources": {
       "streams": [
-        "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8"
+        "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8"
       ]
     },
     "languages": [
