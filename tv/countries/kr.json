@@ -60,8 +60,8 @@
     "name": "Arirang TV",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
         "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
         "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
       ],
       "youtube": [
@@ -445,6 +445,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "klJTuuuc9Rkoag",
+    "name": "HLKJ-DTV",
+    "sources": {
+      "streams": [
+        "https://media.jibs.co.kr/stream/1/play.m3u8"
+      ]
+    },
+    "languages": [
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vUHuDdpPOMwJOv",
     "name": "Home & Shopping",
     "sources": {
@@ -491,7 +505,7 @@
     "name": "JTBC News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9K9DUTTi6gc"
+        "https://www.youtube-nocookie.com/embed/hr89BvhZ2co"
       ]
     },
     "languages": [
@@ -505,7 +519,7 @@
     "name": "KBS News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5oMmbNkd38M"
+        "https://www.youtube-nocookie.com/embed/Qub3Y1dtXBU"
       ]
     },
     "languages": [
@@ -673,7 +687,7 @@
     "name": "SBS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/7w7uFTL9pJo"
+        "https://www.youtube-nocookie.com/embed/apjgJqAM1lM"
       ]
     },
     "languages": [
@@ -925,7 +939,7 @@
     "name": "서울경제TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ciA-0rInLwQ"
+        "https://www.youtube-nocookie.com/embed/fIHnmEmNeYg"
       ]
     },
     "languages": [

@@ -139,36 +139,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DHR1El8JiIdfUH",
-    "name": "BTB 3",
-    "sources": {
-      "streams": [
-        "https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vifXiIDfcyAksy",
-    "name": "BTB Info",
-    "sources": {
-      "streams": [
-        "https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8",
-        "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QPykxNCJ0OXJFT",
     "name": "Buzzfeed Unsolved",
     "sources": {
@@ -315,7 +285,7 @@
     "name": "HORYZONT TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-wL7_x8Uch8"
+        "https://www.youtube-nocookie.com/embed/KPcGhs9SW4I"
       ]
     },
     "languages": [
@@ -421,6 +391,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1drSMGCbYleNjw",
+    "name": "PanerexTV",
+    "sources": {
+      "streams": [
+        "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
     ],
     "country": "pl",
     "isGeoBlocked": false
@@ -678,6 +662,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hjCXHjX41BNCM8",
+    "name": "Telewizja Gorzów",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/5aQ7m7hDLcg"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xRlZY9SU28m6kQ",
     "name": "Telewizja Imperium",
     "sources": {
@@ -724,7 +722,7 @@
     "name": "Telewizja Olsztyn",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/wS9TrZ8uvRQ"
+        "https://www.youtube-nocookie.com/embed/sP7h88u8oIY"
       ]
     },
     "languages": [
@@ -850,15 +848,16 @@
     "name": "TOP Barca",
     "sources": {
       "streams": [
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
         "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
+        "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "pl",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "viSqDXiMLM8FN0",
@@ -879,8 +878,8 @@
     "name": "TV Puls",
     "sources": {
       "streams": [
-        "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
-        "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8"
+        "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
+        "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
       ]
     },
     "languages": [
@@ -895,6 +894,20 @@
     "sources": {
       "streams": [
         "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zMypLTHEp0Mc0j",
+    "name": "TVK SMNT",
+    "sources": {
+      "streams": [
+        "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
       ]
     },
     "languages": [
@@ -979,7 +992,7 @@
     "name": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kOjlJijMGng"
+        "https://www.youtube-nocookie.com/embed/Q-OUAL70USw"
       ]
     },
     "languages": [

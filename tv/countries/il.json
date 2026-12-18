@@ -98,6 +98,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BYyWc810Nco1O9",
+    "name": "A+ Kids",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "bxBN5jknhS0mp6",
     "name": "Angel TV Hebrew",
     "sources": {
@@ -117,6 +131,20 @@
     "sources": {
       "streams": [
         "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zv14uE2RmNcbXF",
+    "name": "Beautyz",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -161,7 +189,22 @@
     "sources": {
       "streams": [
         "https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
+        "https://vod2live.univtec.com/manifest/3a2d8c0f-b192-46fe-bf19-776c38952fc1.m3u8",
         "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "STy5frde9udMDk",
+    "name": "Channel 24",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -185,11 +228,54 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "fqHFORbMltR5lg",
+    "name": "Daily Drama Channel",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "AEI25V9YUrQuzG",
     "name": "Economy Channel",
     "sources": {
       "streams": [
         "https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LNH1XStU6Atu8V",
+    "name": "Eretz Nehederet",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ktlYRPxBcG9QHV",
+    "name": "FOMO",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -207,6 +293,37 @@
       ]
     },
     "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cQo9e1nv3dH8hW",
+    "name": "FreeTV Movies 10 Stars",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yyLnM250L7SPom",
+    "name": "FreeTV Movies Feel Good",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
       "heb"
     ],
     "country": "il",
@@ -241,12 +358,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IP3OhGLS9zmwc7",
+    "name": "I24 News English",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/CoMu1qfxIXY"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ye1tX7fV9TIdI5",
     "name": "i24NEWS Arabic",
     "sources": {
       "streams": [
-        "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8",
-        "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8",
+        "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8"
       ]
     },
     "languages": [
@@ -355,6 +486,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "UmcRq72YoJy6Dg",
+    "name": "Karaoke Channel",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y1iibzqBP4JtcH",
     "name": "Keshet 12",
     "sources": {
@@ -374,6 +520,20 @@
     "sources": {
       "streams": [
         "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VbZ8w3CB16yED3",
+    "name": "Logi",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -418,7 +578,7 @@
         "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/cpQ8Yj9D-7M"
+        "https://www.youtube-nocookie.com/embed/lyKHtdM0164"
       ]
     },
     "languages": [
@@ -499,11 +659,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "s6KqEYALMNuA7D",
+    "name": "Pele",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Hxae52Aj0AzH2Z",
     "name": "Reality Channel",
     "sources": {
       "streams": [
         "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PwxX5MC0nS0V8n",
+    "name": "Savri Maranan",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -555,6 +743,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BCB3d3cZbppqn7",
+    "name": "Vamos",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "1NBj5Vy5zIOOtQ",
     "name": "Viva Istanbul",
     "sources": {
@@ -574,6 +776,48 @@
     "sources": {
       "streams": [
         "https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o2WccnI2GeknPt",
+    "name": "Yalduti",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "STzHn0h1yGhErj",
+    "name": "Yalduti Songs",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qkuXLWkZ7LQFpL",
+    "name": "Yoyo",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8"
       ]
     },
     "languages": [

@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uDJIeJvQnvBamA",
-    "name": "Aupur Television",
-    "sources": {
-      "streams": [
-        "https://canal.aupurtv.co/live/stream/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DhFWPxFh4aKhyC",
     "name": "Avivamiento TV",
     "sources": {
@@ -126,6 +112,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Q8tff6lSni8zyo",
+    "name": "Canal 1",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/canaluno/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "G9r4ymgFpyAcFs",
     "name": "Canal 2 Alpavision Neiva",
     "sources": {
@@ -166,6 +166,48 @@
     ],
     "country": "co",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dIQhSN2tH9x7qG",
+    "name": "Canal 55 Telemorisco TV",
+    "sources": {
+      "streams": [
+        "https://canal.mediaserver.com.co/live/telemorisco.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4tOQsHNAnrUk50",
+    "name": "Canal Calima TV",
+    "sources": {
+      "streams": [
+        "https://movil.ejeserver.com/live/calimatv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JcgQyl0SfFRJ2o",
+    "name": "Canal Capital",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "pxpERTjTLU5biZ",
@@ -266,20 +308,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IQeHwKhnf3rNNm",
-    "name": "Canal Telesantiago",
-    "sources": {
-      "streams": [
-        "https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8wch0b4bAAxnPo",
     "name": "Canal Womtv",
     "sources": {
@@ -340,7 +368,21 @@
     "name": "CityTv",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/bUFWXxn7s8E"
+        "https://www.youtube-nocookie.com/embed/R-bwcmeD8yI"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KMuEXVZqnyIgNC",
+    "name": "Citytv Bogota",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/citytv/index.m3u8"
       ]
     },
     "languages": [
@@ -468,6 +510,20 @@
     "sources": {
       "streams": [
         "https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fuoWYW0JiwVTwp",
+    "name": "Hogar TV",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/hogartv/index.m3u8"
       ]
     },
     "languages": [
@@ -674,11 +730,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "vIdlh7SNXt3y4k",
-    "name": "Panche Television",
+    "nanoid": "uhLgXXhXSYkGEa",
+    "name": "Parranda Vallenata",
     "sources": {
       "streams": [
-        "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8"
+        "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8"
       ]
     },
     "languages": [
@@ -688,11 +744,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uhLgXXhXSYkGEa",
-    "name": "Parranda Vallenata",
+    "nanoid": "VXfd4r5kwF2Gpd",
+    "name": "Radionica",
     "sources": {
       "streams": [
-        "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8"
+        "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8"
       ]
     },
     "languages": [
@@ -736,6 +792,20 @@
     "sources": {
       "streams": [
         "https://eu1.servers10.com:8081/8090/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VK29x7pV2p8Gh9",
+    "name": "Rumba TV",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8"
       ]
     },
     "languages": [
@@ -871,11 +941,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wSVf29nNzyqfLG",
+    "name": "TDI Colombia",
+    "sources": {
+      "streams": [
+        "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "HgBlAsHZW8C65f",
     "name": "Tele Mocoa Canal 10",
     "sources": {
       "streams": [
         "https://live.amelbatv.co:81/telemocoalive/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uxS8FJ2xMmx0S8",
+    "name": "Tele San Jacinto",
+    "sources": {
+      "streams": [
+        "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8"
       ]
     },
     "languages": [
@@ -976,6 +1074,20 @@
     "sources": {
       "streams": [
         "https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qVBHq3BGZcqAEf",
+    "name": "TV Ipiales",
+    "sources": {
+      "streams": [
+        "https://server.asilivehd.com/live/tvipiale.m3u8"
       ]
     },
     "languages": [

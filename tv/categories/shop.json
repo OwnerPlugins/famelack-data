@@ -1,10 +1,24 @@
 [
   {
+    "nanoid": "rtbi6hxyaPNSIn",
+    "name": "1001 Noites",
+    "sources": {
+      "streams": [
+        "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ugGAivxJyE8GHx",
     "name": "AAC Television",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NsvS7icjyA0"
+        "https://www.youtube-nocookie.com/embed/tRqOuQmq3SY"
       ]
     },
     "languages": [
@@ -46,7 +60,7 @@
     "name": "CoinVaultTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6whPH1jpBxw"
+        "https://www.youtube-nocookie.com/embed/oOh9wy4-Ubc"
       ]
     },
     "languages": [
@@ -95,20 +109,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SZKqh8My275jx3",
-    "name": "FairON",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/paqJNG9jEvE"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "at",
     "isGeoBlocked": false
   },
   {
@@ -277,20 +277,6 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hPYkUwXZsiqjFa",
-    "name": "HSN West",
-    "sources": {
-      "streams": [
-        "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -563,20 +549,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5UAjqF3w6vHQFH",
-    "name": "Magnificent Movies Network",
-    "sources": {
-      "streams": [
-        "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "zp392zIs8jMyat",
     "name": "momo購物一台 CH48",
     "sources": {
@@ -687,20 +659,6 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OLmlejUUhCqlk2",
-    "name": "QVC",
-    "sources": {
-      "streams": [
-        "https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
     "isGeoBlocked": false
   },
   {
@@ -958,7 +916,7 @@
     "name": "SHOP CH Thailand",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/p1Xin16BMIs"
+        "https://www.youtube-nocookie.com/embed/ojFUQvRnmsQ"
       ]
     },
     "languages": [
@@ -990,8 +948,8 @@
     "sources": {
       "streams": [
         "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8",
-        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8",
-        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/master.m3u8"
+        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/master.m3u8",
+        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8"
       ]
     },
     "languages": [
@@ -1075,8 +1033,8 @@
     "name": "TJC",
     "sources": {
       "streams": [
-        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8",
-        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8"
+        "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+        "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
       ]
     },
     "languages": [

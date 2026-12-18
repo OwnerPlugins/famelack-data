@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "n4RrCqsrdFtghH",
-    "name": "Afroculture TV",
-    "sources": {
-      "streams": [
-        "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "ci",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5Fpx8ElfBBDQAX",
     "name": "Benie TV",
     "sources": {
@@ -103,6 +89,20 @@
     "sources": {
       "streams": [
         "https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ci",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wWsqlzmnqewLvX",
+    "name": "TV Al Bayane",
+    "sources": {
+      "streams": [
+        "https://api.albayane.ci/streams/tv/playlist.m3u8"
       ]
     },
     "languages": [

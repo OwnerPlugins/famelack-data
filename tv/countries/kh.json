@@ -32,7 +32,22 @@
     "name": "Bayon TV",
     "sources": {
       "streams": [
-        "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
+        "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
+        "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6E7iTwjCqI3s7i",
+    "name": "BTV News",
+    "sources": {
+      "streams": [
+        "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -103,6 +118,20 @@
     "sources": {
       "streams": [
         "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dytKAoNeSNBKGD",
+    "name": "iTV HD",
+    "sources": {
+      "streams": [
+        "https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8"
       ]
     },
     "languages": [
