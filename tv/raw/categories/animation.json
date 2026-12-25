@@ -42,7 +42,7 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dRgjZbfo8uQDfK",
@@ -288,22 +288,8 @@
     "name": "Cartoon Network East",
     "sources": {
       "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "S22cKhXbKTFWj2",
-    "name": "Cartoon Network HD East",
-    "sources": {
-      "streams": [
-        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
       ]
     },
     "languages": [
@@ -318,7 +304,7 @@
     "name": "Cartoon Network Latin America Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
+        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
         "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
         "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8"
       ]
@@ -404,13 +390,27 @@
     "name": "Cartoonito Latin America Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
+        "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
       ]
     },
     "languages": [
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "euoqhEvgqL5O6I",
+    "name": "Cartoonito Latin America Mexico",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -429,7 +429,7 @@
   },
   {
     "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional HD",
+    "name": "Disney Channel Latin America Panregional",
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
@@ -885,7 +885,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_hWuPjEUD90"
+        "https://www.youtube-nocookie.com/embed/B3LBJVwmjbs"
       ]
     },
     "languages": [
@@ -971,7 +971,7 @@
     "name": "Shout! Studios: Speed Racer",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/GwoF4dEczT0"
+        "https://www.youtube-nocookie.com/embed/oQKL-oyMoos"
       ]
     },
     "languages": [
@@ -1129,6 +1129,7 @@
     "name": "TL+ Santa Ana",
     "sources": {
       "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ]
     },
@@ -1185,7 +1186,7 @@
     "name": "Tooncast Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8"
+        "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1292,6 +1293,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fXsdQWEbr7JGKR",
+    "name": "Yu-Gi-Oh! en espanol",
+    "sources": {
+      "streams": [
+        "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false

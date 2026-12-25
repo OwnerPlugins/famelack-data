@@ -70,6 +70,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BZTfB30dD0HbG3",
+    "name": "BYU TV",
+    "sources": {
+      "streams": [
+        "https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8",
+        "https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8",
+        "https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "KXpoKCIRUIeAgz",
     "name": "Dove Channel",
     "sources": {
@@ -114,20 +130,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "ggcf2Kivh7SJo6",
-    "name": "HBO Family",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "EfMysIwBQHxW6i",
@@ -263,6 +265,7 @@
     "name": "TL+ Santa Ana",
     "sources": {
       "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ]
     },

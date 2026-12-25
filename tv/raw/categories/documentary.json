@@ -28,25 +28,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gNsbZRkxwyvoaB",
-    "name": "Animal Planet",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ToqlJvEl39Hjn4",
     "name": "Animal Planet Latin America",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+        "https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8"
       ]
     },
     "languages": [
@@ -217,20 +204,6 @@
       "zho"
     ],
     "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UYW2WtzuwJvxrr",
-    "name": "City Eden KinoDok",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/38354/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -471,14 +444,27 @@
     "name": "History",
     "sources": {
       "streams": [
-        "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
-        "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+        "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8"
       ]
     },
     "languages": [
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qMJB7pGTyoAXHg",
+    "name": "History",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -514,9 +500,9 @@
     "name": "History Hit",
     "sources": {
       "streams": [
+        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8",
-        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
-        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
+        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
       ]
     },
     "languages": [
@@ -586,20 +572,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "yqcFmXWh5loO3v",
-    "name": "Investigation Discovery",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "FlqGAqnBqpvJeH",
     "name": "INWILD",
     "sources": {
@@ -642,6 +614,44 @@
     ],
     "country": "iq",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lQWrqWxPSBgWUI",
+    "name": "Love Nature",
+    "sources": {
+      "streams": [
+        "https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8",
+        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+        "https://bamus-klowdtv.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "ces",
+      "eng",
+      "hun",
+      "rus",
+      "spa",
+      "tur",
+      "zho"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "j56bM55OvfqWlx",
+    "name": "Love Nature 4K",
+    "sources": {
+      "streams": [
+        "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ron"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "ECyw9lmqQ9xfIM",
@@ -731,6 +741,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Wwhvqcf42TbssO",
+    "name": "M3U World 4K",
+    "sources": {
+      "streams": [
+        "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ben"
+    ],
+    "country": "bd",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2IhVNnNGaDMY0V",
     "name": "MagellanTV Now",
     "sources": {
@@ -745,20 +769,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "AQcwe6Z9P7sz9G",
-    "name": "MRTV Farmer",
-    "sources": {
-      "streams": [
-        "https://mrtvott.com/cache/MRTV-FARMER/master.m3u8"
-      ]
-    },
-    "languages": [
-      "mya"
-    ],
-    "country": "mm",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "yWqRPjIHcgYftM",
@@ -947,20 +957,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "C9r0nQTewOjHW3",
-    "name": "RL PRO TV",
-    "sources": {
-      "streams": [
-        "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "cd",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Slt5syXsekpkl9",
     "name": "RT Documentary English",
     "sources": {
@@ -1050,6 +1046,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BTeDWeKiaGSnnq",
+    "name": "Throng Discover",
+    "sources": {
+      "streams": [
+        "https://tv.tensorust.com/live/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "JLRlLiosJOhAzH",
     "name": "UMSA TVU Internacional",
     "sources": {
@@ -1061,20 +1071,6 @@
       "spa"
     ],
     "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bSjiMWKUM2FoOp",
-    "name": "Urban Docs",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -1117,6 +1113,20 @@
       "bul"
     ],
     "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fOwZvfkhUzyVje",
+    "name": "VICE TV",
+    "sources": {
+      "streams": [
+        "https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
