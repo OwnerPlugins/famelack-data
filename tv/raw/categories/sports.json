@@ -106,7 +106,7 @@
         "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DwFLd1Mg0eE"
+        "https://www.youtube-nocookie.com/embed/w2UJlPU9DRo"
       ]
     },
     "languages": [
@@ -157,20 +157,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EgspbzPRaIJYXi",
-    "name": "ADO TV",
-    "sources": {
-      "streams": [
-        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "bj",
     "isGeoBlocked": false
   },
   {
@@ -305,20 +291,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nQCeLKMFKRdDlu",
-    "name": "Band Sports",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ryl2lCtBRetuci",
     "name": "beIN SPORTS Türkiye",
     "sources": {
@@ -337,6 +309,7 @@
     "name": "Belarus-5",
     "sources": {
       "streams": [
+        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
         "https://streaming.thestream.cyou/live/7001.m3u8"
       ]
     },
@@ -345,6 +318,62 @@
     ],
     "country": "by",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "abQWaJcqGv5Yif",
+    "name": "Bicolor+",
+    "sources": {
+      "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2T8EZiGUplAx6m",
+    "name": "Bicolor+ Premium",
+    "sources": {
+      "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "98XXNVnndknFeR",
+    "name": "Bicolor+ Premium 2",
+    "sources": {
+      "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Zp9X63qTtHznBx",
+    "name": "Bicolor+ Premium 3",
+    "sources": {
+      "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "M4nYho03XLslkh",
@@ -472,8 +501,7 @@
     "name": "Dong Nai TV 2",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=255",
-        "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8"
+        "https://freem3u.xyz/api/live/play.m3u8?vid=255"
       ]
     },
     "languages": [
@@ -537,48 +565,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EnDHGsbpKQ0zqW",
-    "name": "ESPN",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QwgWUvfupxMcj0",
-    "name": "ESPN 3",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jJQ0IKu6eTLMPC",
-    "name": "ESPN 4",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -1098,21 +1084,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "wry8kPUipkC3Ee",
-    "name": "KTV Sport",
-    "sources": {
-      "streams": [
-        "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
-      "eng"
-    ],
-    "country": "kw",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "u6GFOdoySx8qXc",
     "name": "KTV Sport Plus",
     "sources": {
@@ -1285,20 +1256,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BMZOTmAL1Mkney",
-    "name": "MRTV Sports",
-    "sources": {
-      "streams": [
-        "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8"
-      ]
-    },
-    "languages": [
-      "mya"
-    ],
-    "country": "mm",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "i781he5y7cbuXf",
     "name": "MUTV",
     "sources": {
@@ -1447,7 +1404,6 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
-        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1878,6 +1834,7 @@
     "sources": {
       "streams": [
         "https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8",
+        "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
         "https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1885,7 +1842,7 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "L6xHaqwHEm1G78",
@@ -1973,6 +1930,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FKwCdU6RG0k0cZ",
+    "name": "SuperTennis",
+    "sources": {
+      "streams": [
+        "https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
     "isGeoBlocked": false
   },
   {
@@ -2079,6 +2050,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "CogDGXOfoZLTPT",
+    "name": "The Cowboy Channel Canada",
+    "sources": {
+      "streams": [
+        "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vtSycR8Kbn52EY",
     "name": "TJK TV",
     "sources": {
@@ -2138,6 +2123,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ze4RtbCsxvd8VM",
+    "name": "TUDN",
+    "sources": {
+      "streams": [
+        "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "aE41LbUT8Fnd7w",
     "name": "Turf Movil",
     "sources": {
@@ -2149,20 +2148,6 @@
       "spa"
     ],
     "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "46bhWZVm1EdjmB",
-    "name": "TV Cartago Digital",
-    "sources": {
-      "streams": [
-        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
     "isGeoBlocked": false
   },
   {
@@ -2340,7 +2325,7 @@
     "name": "WCW",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/27jKyxEDr1k"
+        "https://www.youtube-nocookie.com/embed/34fM2oQgyd4"
       ]
     },
     "languages": [
@@ -2442,7 +2427,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_p1nuZLOFR8"
+        "https://www.youtube-nocookie.com/embed/8J3GmIHEdAo"
       ]
     },
     "languages": [
