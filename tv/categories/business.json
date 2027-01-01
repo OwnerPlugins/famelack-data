@@ -63,8 +63,8 @@
     "name": "Asharq News",
     "sources": {
       "streams": [
-        "https://live-news.asharq.com/asharq.m3u8",
-        "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
+        "https://live-news-v2.asharq.com/asharq.m3u8",
+        "https://live-news.asharq.com/asharq.m3u8"
       ]
     },
     "languages": [
@@ -78,7 +78,7 @@
     "name": "Asharq Radio",
     "sources": {
       "streams": [
-        "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+        "https://live-radio.asharq.com/asharq.m3u8"
       ]
     },
     "languages": [
@@ -106,8 +106,11 @@
     "nanoid": "KsjaxPP1L7V1lh",
     "name": "Biznes TV",
     "sources": {
+      "streams": [
+        "https://biznestv.az/hls/live.m3u8"
+      ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/olB4TNoVeyc"
+        "https://www.youtube-nocookie.com/embed/hkWunRdYuaA"
       ]
     },
     "languages": [
@@ -259,6 +262,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9pIQ8aGJ6RFrBk",
+    "name": "Champion TV",
+    "sources": {
+      "streams": [
+        "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ci",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vrlS9LYggqZr3W",
     "name": "Class CNBC",
     "sources": {
@@ -299,20 +316,6 @@
       "ara"
     ],
     "country": "ae",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "G00HUpBKHxckzh",
-    "name": "CNBC Asia",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=9855"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "sg",
     "isGeoBlocked": false
   },
   {
@@ -433,7 +436,7 @@
     "name": "Ekhon TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/VfTpNyBbvEQ"
+        "https://www.youtube-nocookie.com/embed/hEDDX2t--QY"
       ]
     },
     "languages": [
@@ -531,20 +534,6 @@
       "fra"
     ],
     "country": "tg",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "P5bFOw2oYq7Xcs",
-    "name": "ON Info TV",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=189"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {

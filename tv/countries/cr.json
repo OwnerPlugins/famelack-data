@@ -100,18 +100,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Rbhi1IeYnyJ3gG",
-    "name": "Cedros TV",
+    "nanoid": "LzDCMK6w2Gbji4",
+    "name": "Canal 6",
     "sources": {
       "streams": [
-        "https://eu1.servers10.com:8081/cedrostv/index.m3u8"
+        "https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8"
       ]
     },
     "languages": [
       "spa"
     ],
     "country": "cr",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "bK2TlT0v8UWAuh",
@@ -232,6 +232,34 @@
     "sources": {
       "streams": [
         "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0qduamfMKf5AXL",
+    "name": "GAM TV",
+    "sources": {
+      "streams": [
+        "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WGsDfHy5YE0QGF",
+    "name": "GAMTV.cr",
+    "sources": {
+      "streams": [
+        "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8"
       ]
     },
     "languages": [
@@ -495,6 +523,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "FY9JMfvI9sWSMw",
+    "name": "TeleBrunca",
+    "sources": {
+      "streams": [
+        "https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0dNDSI0p6Xtcvm",
     "name": "TeleMas",
     "sources": {
@@ -551,6 +593,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "46bhWZVm1EdjmB",
+    "name": "TV Cartago Digital",
+    "sources": {
+      "streams": [
+        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Y3sTV1ejuknKgG",
     "name": "TV Sur Canal 14",
     "sources": {
@@ -598,20 +654,6 @@
     "sources": {
       "streams": [
         "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KTfqjR2nJysy7l",
-    "name": "VM Latino",
-    "sources": {
-      "streams": [
-        "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8"
       ]
     },
     "languages": [

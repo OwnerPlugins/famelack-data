@@ -119,7 +119,8 @@
     "name": "Discover Pakistan",
     "sources": {
       "streams": [
-        "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
+        "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+        "https://live.msnetworks.net/discover-pk/master.m3u8"
       ]
     },
     "languages": [
@@ -173,20 +174,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "dIjGqhlif3Gtti",
-    "name": "HTVC Travel and Life",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=133"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "681XV5aGJin4Gd",
     "name": "INTRAVEL",
     "sources": {
@@ -201,20 +188,6 @@
     ],
     "country": "ph",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "K06jw1yFEpsZGk",
-    "name": "Jamaica Travel Channel",
-    "sources": {
-      "streams": [
-        "https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "jm",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "IpMm8lGTn8YwfA",
@@ -485,31 +458,18 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uuk3W8viG5PTVL",
-    "name": "Орел и Решка",
+    "nanoid": "svD8Xbtw5sD0Pb",
+    "name": "WIMN-TV",
     "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/WEQ5LvXDkag"
+      "streams": [
+        "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "eng",
+      "spa"
     ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "llFPiUxpykzPFc",
-    "name": "大陸尋奇",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/5H0bJf3gcH8"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "tw",
+    "country": "pr",
     "isGeoBlocked": false
   }
 ]

@@ -74,6 +74,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mAl50UnEXvw3NE",
+    "name": "Afontovo",
+    "sources": {
+      "streams": [
+        "https://stream.afontovo.ru/hd.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hCnlUCWzC85Pyo",
     "name": "AIST TV",
     "sources": {
@@ -410,20 +424,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "T76t7Uyj8zzgCE",
-    "name": "ANTENNA Korean Cinema",
-    "sources": {
-      "streams": [
-        "https://live.antenna-tv.com/koreyskoe/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Sc7uj3ZGQrB1cf",
     "name": "ANTENNA Mafia & Gangsters",
     "sources": {
@@ -652,6 +652,7 @@
     "name": "Carousel",
     "sources": {
       "streams": [
+        "https://stream.russian-tv.com/stream?channel=karusel",
         "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8"
       ]
@@ -661,6 +662,20 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "ZNnuqalDOTlBV9",
+    "name": "Channel 4",
+    "sources": {
+      "streams": [
+        "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yVNR591w218Gmb",
@@ -778,6 +793,118 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "Lk2MXbqIFnMEMM",
+    "name": "City Eden Classic Music",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/47400/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gUswhqxHZdKrP1",
+    "name": "City Eden KinoAction",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41333/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8Ucx5FG7ngDLh5",
+    "name": "City Eden KinoDetektiv",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41327/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xjnk7dNYRv7edj",
+    "name": "City Eden KinoKlassika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34185/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hYJqIp24qMnNqd",
+    "name": "City Eden KinoMistika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/40783/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9QIFKg7aQ0UqIc",
+    "name": "City Eden Play",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34100/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CZ0c6ZasjBnZ4w",
+    "name": "City Eden TeleNovella",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/46209/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JIOxlnAu1GPh23",
+    "name": "City Eden TV",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34246/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qOPKbSdUtm3BNM",
     "name": "Dagestan",
     "sources": {
@@ -852,7 +979,6 @@
     "name": "Enisey",
     "sources": {
       "streams": [
-        "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
         "https://tshift-1.telecoma.tv/enisei/index.m3u8"
       ]
     },
@@ -1835,6 +1961,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "kJxhW4T0WgcTGG",
+    "name": "Rossiya 1 Vainah",
+    "sources": {
+      "streams": [
+        "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7cwJKMK6fPevgm",
     "name": "RT",
     "sources": {
@@ -1916,8 +2056,8 @@
     "sources": {
       "streams": [
         "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
-        "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
-        "https://streaming.thestream.cyou/live/46.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8",
+        "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -3006,20 +3146,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "K5EAZFvuWObb4f",
-    "name": "VIVA Russia",
-    "sources": {
-      "streams": [
-        "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pnRdmB03EI7cgW",
     "name": "Vmeste-RF",
     "sources": {
@@ -3228,20 +3354,6 @@
     "sources": {
       "streams": [
         "https://kino-1.catcast.tv/content/37739/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "uuk3W8viG5PTVL",
-    "name": "Орел и Решка",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/WEQ5LvXDkag"
       ]
     },
     "languages": [

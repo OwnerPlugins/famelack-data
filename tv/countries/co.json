@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DhFWPxFh4aKhyC",
-    "name": "Avivamiento TV",
-    "sources": {
-      "streams": [
-        "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "KstfcDMjN0CcgR",
     "name": "Bendicion Channel",
     "sources": {
@@ -88,7 +74,8 @@
     "name": "BUM Television",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/visiondorada.m3u8"
+        "https://movil.ejeserver.com/live/visiondorada.m3u8",
+        "https://video.ejeserver.com/live/visiondorada.m3u8"
       ]
     },
     "languages": [
@@ -112,20 +99,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Q8tff6lSni8zyo",
-    "name": "Canal 1",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/canaluno/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "G9r4ymgFpyAcFs",
     "name": "Canal 2 Alpavision Neiva",
     "sources": {
@@ -144,7 +117,22 @@
     "name": "Canal 8 TV+",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/canal8tv.m3u8"
+        "https://movil.ejeserver.com/live/canal8tv.m3u8",
+        "https://video.ejeserver.com/live/canal8tv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "t77vURUv4tfKdi",
+    "name": "Canal 9 Cosespu",
+    "sources": {
+      "streams": [
+        "https://video2.lhdserver.es/canal9cosespu/live.m3u8"
       ]
     },
     "languages": [
@@ -166,34 +154,6 @@
     ],
     "country": "co",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4tOQsHNAnrUk50",
-    "name": "Canal Calima TV",
-    "sources": {
-      "streams": [
-        "https://movil.ejeserver.com/live/calimatv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JcgQyl0SfFRJ2o",
-    "name": "Canal Capital",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "pxpERTjTLU5biZ",
@@ -242,7 +202,8 @@
     "name": "Canal Mas Television",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/teledoradahd.m3u8"
+        "https://movil.ejeserver.com/live/teledoradahd.m3u8",
+        "https://video.ejeserver.com/live/teledoradahd.m3u8"
       ]
     },
     "languages": [
@@ -256,7 +217,8 @@
     "name": "Canal Nets",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/nets.m3u8"
+        "https://movil.ejeserver.com/live/nets.m3u8",
+        "https://video.ejeserver.com/live/nets.m3u8"
       ]
     },
     "languages": [
@@ -326,7 +288,7 @@
     "name": "Caracol Televisión",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HyuGqSkoeJg"
+        "https://www.youtube-nocookie.com/embed/a9ViFiLX8oM"
       ]
     },
     "languages": [
@@ -340,21 +302,7 @@
     "name": "CityTv",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4goyIJW3Yb0"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KMuEXVZqnyIgNC",
-    "name": "Citytv Bogota",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/citytv/index.m3u8"
+        "https://www.youtube-nocookie.com/embed/HRGYgdnSeHk"
       ]
     },
     "languages": [
@@ -383,7 +331,8 @@
     "name": "CNC Bugavision",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/cncbuga.m3u8"
+        "https://movil.ejeserver.com/live/cncbuga.m3u8",
+        "https://video.ejeserver.com/live/cncbuga.m3u8"
       ]
     },
     "languages": [
@@ -411,7 +360,8 @@
     "name": "CNC Santander de Quilichao",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/cncsantander.m3u8"
+        "https://movil.ejeserver.com/live/cncsantander.m3u8",
+        "https://video.ejeserver.com/live/cncsantander.m3u8"
       ]
     },
     "languages": [
@@ -491,20 +441,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fuoWYW0JiwVTwp",
-    "name": "Hogar TV",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/hogartv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "To0FjldsY7t6YT",
     "name": "Huila TV",
     "sources": {
@@ -547,11 +483,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "O6968Ntoz01eFU",
-    "name": "Marsella TV",
+    "nanoid": "2RNOyGKRiGPXuw",
+    "name": "MasMusica FM",
     "sources": {
       "streams": [
-        "https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8"
+        "https://movil.ejeserver.com/live/masmusica.m3u8",
+        "https://video.ejeserver.com/live/masmusica.m3u8"
       ]
     },
     "languages": [
@@ -561,14 +498,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2RNOyGKRiGPXuw",
-    "name": "MasMusica FM",
+    "nanoid": "Lzh8NoZwGUGsG2",
+    "name": "MCI Television",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/masmusica.m3u8"
+        "https://video.ejeserver.com/live/mcitelevision.m3u8"
       ]
     },
     "languages": [
+      "eng",
       "spa"
     ],
     "country": "co",
@@ -660,6 +598,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "p54OBJMG5m0fdl",
+    "name": "Oasis TV",
+    "sources": {
+      "streams": [
+        "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vKTgEIEZsbKfyA",
     "name": "Origen Channel",
     "sources": {
@@ -736,20 +688,6 @@
     "sources": {
       "streams": [
         "https://eu1.servers10.com:8081/8090/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "VK29x7pV2p8Gh9",
-    "name": "Rumba TV",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8"
       ]
     },
     "languages": [
@@ -927,11 +865,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aJPAtWT0lETbk1",
-    "name": "Telebolivar",
+    "nanoid": "MxyspCwEnnjjmM",
+    "name": "TeleAndes",
     "sources": {
       "streams": [
-        "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8"
+        "https://eu1.servers10.com:8081/teleandes/index.m3u8"
       ]
     },
     "languages": [
